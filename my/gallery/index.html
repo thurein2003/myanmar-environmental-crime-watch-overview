@@ -1,0 +1,304 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="my"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>သစ်ပင်ဓာတ်ပုံများ · မြန်မာ့ပတ်ဝန်းကျင်ဆိုင်ရာ မှုခင်းစောင့်ကြည့်ရေး</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="gallery">
+
+<a class="skip" href="#main">အကြောင်းအရာသို့ သွားရန်</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/my/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>မြန်မာ<span>ပတ်ဝန်းကျင်ဆိုင်ရာ<br>မှုခင်းစောင့်ကြည့်ရေး</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/my/overview/"><i data-lucide="layout-dashboard"></i>ခြုံငုံကြည့်ရန်</a>
+<a  href="/myanmar-environmental-crime-watch-overview/my/timber/"><i data-lucide="trees"></i>သစ်</a><a  href="/myanmar-environmental-crime-watch-overview/my/wildlife/"><i data-lucide="paw-print"></i>တောရိုင်းတိရစ္ဆာန်</a>
+<a aria-current="page" href="/myanmar-environmental-crime-watch-overview/my/gallery/"><i data-lucide="images"></i>သစ်ပင်ဓာတ်ပုံများ</a>
+<small>သုတေသန</small>
+<a  href="/myanmar-environmental-crime-watch-overview/my/news/"><i data-lucide="newspaper"></i>သတင်းများ</a><a  href="/myanmar-environmental-crime-watch-overview/my/map/"><i data-lucide="map"></i>ဖြစ်ရပ်မြေပုံ</a><a  href="/myanmar-environmental-crime-watch-overview/my/analytics/"><i data-lucide="chart-no-axes-column"></i>ခွဲခြမ်းစိတ်ဖြာမှု</a><a  href="/myanmar-environmental-crime-watch-overview/my/explorer/"><i data-lucide="database"></i>ဒေတာကြည့်ရန်</a>
+<small>လုပ်ငန်းခွင်</small>
+<a  href="/myanmar-environmental-crime-watch-overview/my/sources/"><i data-lucide="radio-tower"></i>ရင်းမြစ်များ</a><a  href="/myanmar-environmental-crime-watch-overview/my/about/"><i data-lucide="book-open"></i>လုပ်ဆောင်ပုံ</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>ဧည့်သည်</strong><span>ကြည့်ရှုရန်သာ</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="မီနူး" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> အများပြည်သူ ကြည့်ရှုရန်သာ</div>
+<form action="/myanmar-environmental-crime-watch-overview/my/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="သတင်းအားလုံးတွင် ရှာရန်" placeholder="သတင်းရှာရန်…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/gallery/"><button type="submit" class="plain"><i data-lucide="languages"></i>English</button></form>
+<button class="plain" aria-label="အရောင်ပြောင်းရန်" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{"Kachin": "\u1000\u1001\u103b\u1004\u103a", "Shan": "\u101b\u103e\u1019\u103a\u1038", "Rakhine": "\u101b\u1001\u102d\u102f\u1004\u103a", "Kayin": "\u1000\u101b\u1004\u103a", "Chin": "\u1001\u103b\u1004\u103a\u1038", "Kayah": "\u1000\u101a\u102c\u1038", "Mon": "\u1019\u103d\u1014\u103a", "Magway": "\u1019\u1000\u103d\u1031\u1038", "Sagaing": "\u1005\u1005\u103a\u1000\u102d\u102f\u1004\u103a\u1038", "Bago": "\u1015\u1032\u1001\u1030\u1038", "Yangon": "\u101b\u1014\u103a\u1000\u102f\u1014\u103a", "Tanintharyi": "\u1010\u1014\u1004\u103a\u1039\u101e\u102c\u101b\u102e", "Mandalay": "\u1019\u1014\u1039\u1010\u101c\u1031\u1038", "Ayeyarwady": "\u1027\u101b\u102c\u101d\u1010\u102e", "Naypyidaw": "\u1014\u1031\u1015\u103c\u100a\u103a\u1010\u1031\u102c\u103a", "Naypyitaw": "\u1014\u1031\u1015\u103c\u100a\u103a\u1010\u1031\u102c\u103a", "Unassigned": "\u1019\u101e\u1010\u103a\u1019\u103e\u1010\u103a\u101b\u101e\u1031\u1038", "Myanmar connection": "\u1019\u103c\u1014\u103a\u1019\u102c\u1014\u103e\u1004\u1037\u103a\u1006\u1000\u103a\u1005\u1015\u103a", "Timber": "\u101e\u1005\u103a", "Wildlife": "\u1010\u1031\u102c\u101b\u102d\u102f\u1004\u103a\u1038\u1010\u102d\u101b\u1005\u1039\u1006\u102c\u1014\u103a", "China": "\u1010\u101b\u102f\u1010\u103a", "India": "\u1021\u102d\u1014\u1039\u1012\u102d\u101a", "Thailand": "\u1011\u102d\u102f\u1004\u103a\u1038", "Laos": "\u101c\u102c\u1021\u102d\u102f", "Bangladesh": "\u1018\u1004\u103a\u1039\u1002\u101c\u102c\u1038\u1012\u1031\u1037\u101b\u103e\u103a", "Bay of Bengal": "\u1018\u1004\u103a\u1039\u1002\u101c\u102c\u1038\u1015\u1004\u103a\u101c\u101a\u103a\u1021\u1031\u102c\u103a", "Andaman Sea": "\u1000\u1015\u1039\u1015\u101c\u102e\u1015\u1004\u103a\u101c\u101a\u103a", "Unverified": "\u1021\u1010\u100a\u103a\u1019\u1015\u103c\u102f\u101b\u101e\u1031\u1038", "Verified": "\u1021\u1010\u100a\u103a\u1015\u103c\u102f\u1015\u103c\u102e\u1038", "Corroborated": "\u1011\u1015\u103a\u1006\u1004\u1037\u103a\u1021\u1010\u100a\u103a\u1015\u103c\u102f\u1015\u103c\u102e\u1038", "Disputed": "\u1000\u103d\u1032\u101c\u103d\u1032\u1014\u1031\u101e\u100a\u103a", "Reported": "\u101e\u1010\u1004\u103a\u1038\u1016\u1031\u102c\u103a\u1015\u103c\u1015\u103c\u102e\u1038", "Read more \u2192": "\u1006\u1000\u103a\u1016\u1010\u103a\u101b\u1014\u103a \u2192", "Map unavailable": "\u1019\u103c\u1031\u1015\u102f\u1036\u1000\u103c\u100a\u1037\u103a\u104d \u1019\u101b\u1015\u102b", "Categories": "\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103b\u102c\u1038", "Review status": "\u1005\u102d\u1005\u1005\u103a\u1019\u103e\u102f\u1021\u1001\u103c\u1031\u1021\u1014\u1031", "Publication year": "\u1011\u102f\u1010\u103a\u101d\u1031\u101e\u100a\u1037\u103a\u1014\u103e\u1005\u103a", "States and regions": "\u1015\u103c\u100a\u103a\u1014\u101a\u103a\u1014\u103e\u1004\u1037\u103a \u1010\u102d\u102f\u1004\u103a\u1038\u1012\u1031\u101e\u1000\u103c\u102e\u1038\u1019\u103b\u102c\u1038", "Reporting timeline": "\u101e\u1010\u1004\u103a\u1038\u1016\u1031\u102c\u103a\u1015\u103c\u1001\u103b\u102d\u1014\u103a", "Articles by year": "\u1014\u103e\u1005\u103a\u1021\u101c\u102d\u102f\u1000\u103a\u101e\u1010\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "Articles by publisher": "\u1011\u102f\u1010\u103a\u101d\u1031\u101e\u1030\u1021\u101c\u102d\u102f\u1000\u103a \u101e\u1010\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "Wildlife mentions": "\u1010\u1031\u102c\u101b\u102d\u102f\u1004\u103a\u1038\u1010\u102d\u101b\u1005\u1039\u1006\u102c\u1014\u103a \u1016\u1031\u102c\u103a\u1015\u103c\u1019\u103e\u102f\u1019\u103b\u102c\u1038", "Undated": "\u101b\u1000\u103a\u1005\u103d\u1032\u1019\u1015\u102b", "Elephant": "\u1006\u1004\u103a", "Pangolin": "\u101e\u1004\u103a\u1038\u1001\u103d\u1031\u1001\u103b\u1015\u103a", "Tiger": "\u1000\u103b\u102c\u1038", "Primary source": "\u1019\u1030\u101b\u1004\u103a\u1038\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a", "Secondary source": "\u1012\u102f\u1010\u102d\u101a\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a", "Other source": "\u1021\u1001\u103c\u102c\u1038\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a", "Unclassified": "\u1019\u1001\u103d\u1032\u101b\u101e\u1031\u1038", "All source types": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1021\u102c\u1038\u101c\u102f\u1036\u1038", "Source type": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038", "Linked material by source type": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1021\u101c\u102d\u102f\u1000\u103a \u1001\u103b\u102d\u1010\u103a\u1006\u1000\u103a\u1011\u102c\u1038\u101e\u100a\u1037\u103a \u1021\u1000\u103c\u1031\u102c\u1004\u103a\u1038\u1021\u101b\u102c", "FAO FRA / WDI annual forest-area estimates": "FAO FRA / WDI \u1014\u103e\u1005\u103a\u1005\u1009\u103a \u101e\u1005\u103a\u1010\u1031\u102c\u1027\u101b\u102d\u101a\u102c \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "Historical benchmarks \u00b7 mixed methods": "\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a\u1019\u103b\u102c\u1038 \u00b7 \u1014\u100a\u103a\u1038\u101c\u1019\u103a\u1038\u1021\u1019\u103b\u102d\u102f\u1038\u1019\u103b\u102d\u102f\u1038", "Annual estimate": "\u1014\u103e\u1005\u103a\u1005\u1009\u103a \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "million hectares": "\u101f\u1000\u103a\u1010\u102c\u101e\u1014\u103a\u1038", "No satellite data": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c \u1019\u101b\u103e\u102d\u1015\u102b", "Satellite map: cumulative loss through": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1019\u103c\u1031\u1015\u102f\u1036\u1010\u103d\u1004\u103a \u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f\u1000\u102c\u101c \u2014", "Regional table: annual loss in": "\u1012\u1031\u101e\u1007\u101a\u102c\u1038\u101b\u103e\u102d \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f\u1014\u103e\u1005\u103a \u2014", "Latest complete satellite data is": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1014\u103e\u1005\u103a\u1015\u103c\u100a\u1037\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c\u1014\u103e\u1005\u103a\u1019\u103e\u102c \u2014", "No complete annual satellite data are available for": "\u1024\u1014\u103e\u1005\u103a\u1021\u1010\u103d\u1000\u103a \u1014\u103e\u1005\u103a\u1015\u103c\u100a\u1037\u103a\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c \u1019\u101b\u101b\u103e\u102d\u101e\u1031\u1038\u1015\u102b \u2014", "There is no annual spatial satellite tree-cover loss layer before 2001. Historical points below are national benchmarks, not mapped incident locations.": "\u1042\u1040\u1040\u1041 \u1019\u1010\u102d\u102f\u1004\u103a\u1019\u102e \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u1014\u1031\u101b\u102c\u1021\u101c\u102d\u102f\u1000\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1021\u101c\u103d\u103e\u102c\u1019\u101b\u103e\u102d\u1015\u102b\u104b \u1021\u1031\u102c\u1000\u103a\u1015\u102b\u1021\u1001\u103b\u1000\u103a\u1019\u103b\u102c\u1038\u1019\u103e\u102c \u1014\u102d\u102f\u1004\u103a\u1004\u1036\u1021\u1006\u1004\u1037\u103a\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a\u1019\u103b\u102c\u1038\u1016\u103c\u1005\u103a\u1015\u103c\u102e\u1038 \u1019\u103c\u1031\u1015\u102f\u1036\u1015\u1031\u102b\u103a\u1016\u103c\u1005\u103a\u1005\u1009\u103a\u1014\u1031\u101b\u102c\u1019\u103b\u102c\u1038 \u1019\u101f\u102f\u1010\u103a\u1015\u102b\u104b", "Satellite tree-cover loss layer is turned off. Historical points below are national benchmarks, not mapped incident locations.": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1021\u101c\u103d\u103e\u102c\u1000\u102d\u102f \u1015\u102d\u1010\u103a\u1011\u102c\u1038\u101e\u100a\u103a\u104b \u1021\u1031\u102c\u1000\u103a\u1015\u102b\u1021\u1001\u103b\u1000\u103a\u1019\u103b\u102c\u1038\u1019\u103e\u102c \u1014\u102d\u102f\u1004\u103a\u1004\u1036\u1021\u1006\u1004\u1037\u103a\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a\u1019\u103b\u102c\u1038\u1016\u103c\u1005\u103a\u1015\u103c\u102e\u1038 \u1019\u103c\u1031\u1015\u102f\u1036\u1015\u1031\u102b\u103a\u1016\u103c\u1005\u103a\u1005\u1009\u103a\u1014\u1031\u101b\u102c\u1019\u103b\u102c\u1038 \u1019\u101f\u102f\u1010\u103a\u1015\u102b\u104b", "Annual regional satellite loss is available from 2001.": "\u1015\u103c\u100a\u103a\u1014\u101a\u103a/\u1010\u102d\u102f\u1004\u103a\u1038\u1021\u101c\u102d\u102f\u1000\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1019\u103e\u1010\u103a\u1010\u1019\u103a\u1038\u1000\u102d\u102f \u1042\u1040\u1040\u1041 \u1001\u102f\u1014\u103e\u1005\u103a\u1019\u103e \u101b\u101b\u103e\u102d\u1014\u102d\u102f\u1004\u103a\u101e\u100a\u103a\u104b", "Myanmar total": "\u1019\u103c\u1014\u103a\u1019\u102c\u1014\u102d\u102f\u1004\u103a\u1004\u1036 \u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038", "Forest area": "\u101e\u1005\u103a\u1010\u1031\u102c\u1027\u101b\u102d\u101a\u102c", "Annual tree-cover loss": "\u1014\u103e\u1005\u103a\u1005\u1009\u103a\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f", "Historical benchmark": "\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a", "FAO estimate": "FAO \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "Latest estimate": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038 \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "No annual forest-area estimate for this year": "\u1024\u1014\u103e\u1005\u103a\u1021\u1010\u103d\u1000\u103a \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u101e\u1005\u103a\u1010\u1031\u102c\u1027\u101b\u102d\u101a\u102c \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a \u1019\u101b\u103e\u102d\u1015\u102b\u104b", "No satellite data before 2001": "\u1042\u1040\u1040\u1041 \u1019\u1010\u102d\u102f\u1004\u103a\u1019\u102e \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c \u1019\u101b\u103e\u102d\u1015\u102b\u104b", "Latest complete annual loss": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1014\u103e\u1005\u103a\u1015\u103c\u100a\u1037\u103a \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f", "Annual satellite loss": "\u1014\u103e\u1005\u103a\u1005\u1009\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f", "Pink shows cumulative tree-cover loss from 2001": "\u1015\u1014\u103a\u1038\u101b\u1031\u102c\u1004\u103a\u101e\u100a\u103a \u1042\u1040\u1040\u1041 \u1019\u103e \u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038\u1000\u102d\u102f \u1015\u103c\u101e\u100a\u103a\u104b", "Forest map layer": "\u101e\u1005\u103a\u1010\u1031\u102c\u1019\u103c\u1031\u1015\u102f\u1036\u1021\u101c\u103d\u103e\u102c", "Forest change classes \u00b7 2002\u20132014": "\u101e\u1005\u103a\u1010\u1031\u102c\u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u1019\u103e\u102f \u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103b\u102c\u1038 \u00b7 \u1042\u1040\u1040\u1042\u2013\u1042\u1040\u1041\u1044", "Cumulative tree-cover loss \u00b7 2001\u20132025": "\u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u00b7 \u1042\u1040\u1040\u1041\u2013\u1042\u1040\u1042\u1045", "No satellite overlay": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1019\u103c\u1031\u1015\u102f\u1036\u1021\u101c\u103d\u103e\u102c \u1019\u1015\u103c\u101b\u1014\u103a", "Intact forest": "\u1019\u1015\u103b\u1000\u103a\u1005\u102e\u1038\u101e\u1031\u1038\u101e\u1031\u102c \u101e\u1005\u103a\u1010\u1031\u102c", "Degraded forest": "\u1015\u103b\u1000\u103a\u1005\u102e\u1038\u101a\u102d\u102f\u101a\u103d\u1004\u103a\u1038\u101e\u1031\u102c \u101e\u1005\u103a\u1010\u1031\u102c", "New degraded forest": "\u1021\u101e\u1005\u103a\u101a\u102d\u102f\u101a\u103d\u1004\u103a\u1038\u101c\u102c\u101e\u1031\u102c \u101e\u1005\u103a\u1010\u1031\u102c", "Non-forest": "\u101e\u1005\u103a\u1010\u1031\u102c\u1019\u101f\u102f\u1010\u103a\u101e\u1031\u102c\u1019\u103c\u1031", "New non-forest": "\u101e\u1005\u103a\u1010\u1031\u102c\u1019\u103e \u1021\u1001\u103c\u102c\u1038\u1019\u103c\u1031\u1021\u1016\u103c\u1005\u103a \u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u101e\u100a\u1037\u103a\u1014\u1031\u101b\u102c", "Plantations": "\u101e\u1005\u103a\u1010\u1031\u102c\u1005\u102d\u102f\u1000\u103a\u1001\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "New plantations": "\u1021\u101e\u1005\u103a\u1010\u100a\u103a\u1011\u1031\u102c\u1004\u103a\u101e\u1031\u102c \u1005\u102d\u102f\u1000\u103a\u1001\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "Water": "\u101b\u1031\u1011\u102f", "New water": "\u1021\u101e\u1005\u103a\u1015\u1031\u102b\u103a\u101c\u102c\u101e\u1031\u102c \u101b\u1031\u1011\u102f", "Snow or ice": "\u1014\u103e\u1004\u103a\u1038 \u101e\u102d\u102f\u1037\u1019\u101f\u102f\u1010\u103a \u101b\u1031\u1001\u1032", "Forest classes show a fixed 2002\u20132014 assessment. Shifting cultivation is not a separate class; related changes are grouped under degraded forest.": "\u101e\u1005\u103a\u1010\u1031\u102c\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103c\u1031\u1015\u102f\u1036\u101e\u100a\u103a \u1042\u1040\u1040\u1042\u2013\u1042\u1040\u1041\u1044 \u1005\u1005\u103a\u1010\u1019\u103a\u1038\u1000\u102d\u102f\u101e\u102c \u1015\u103c\u101e\u100a\u103a\u104b \u101b\u103d\u103e\u1031\u1037\u1015\u103c\u1031\u102c\u1004\u103a\u1038\u1010\u1031\u102c\u1004\u103a\u101a\u102c\u1000\u102d\u102f \u101e\u102e\u1038\u1001\u103c\u102c\u1038\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1021\u1016\u103c\u1005\u103a \u1019\u1001\u103d\u1032\u1011\u102c\u1038\u1018\u1032 \u1006\u1000\u103a\u1005\u1015\u103a\u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u1019\u103e\u102f\u1019\u103b\u102c\u1038\u1000\u102d\u102f \u101a\u102d\u102f\u101a\u103d\u1004\u103a\u1038\u101e\u1031\u102c\u101e\u1005\u103a\u1010\u1031\u102c\u1021\u102f\u1015\u103a\u1005\u102f\u1010\u103d\u1004\u103a \u1011\u100a\u1037\u103a\u1011\u102c\u1038\u101e\u100a\u103a\u104b", "No satellite overlay selected.": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1019\u103c\u1031\u1015\u102f\u1036\u1021\u101c\u103d\u103e\u102c\u1000\u102d\u102f \u1019\u101b\u103d\u1031\u1038\u1011\u102c\u1038\u1015\u102b\u104b", "Source types in reports": "\u101e\u1010\u1004\u103a\u1038\u1015\u102b \u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038", "Classify the linked item": "\u101c\u1004\u1037\u103a\u1001\u103a\u1001\u103b\u102d\u1010\u103a\u1011\u102c\u1038\u101e\u100a\u1037\u103a \u1021\u1000\u103c\u1031\u102c\u1004\u103a\u1038\u1021\u101b\u102c\u1000\u102d\u102f \u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1001\u103d\u1032\u101b\u1014\u103a", "Save source type": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038 \u101e\u102d\u1019\u103a\u1038\u101b\u1014\u103a", "Source types": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103b\u102c\u1038"}</script>
+
+
+<div class="pagehead"><div><h1>သစ်ပင်ဓာတ်ပုံများ</h1><p>သစ်ပင်ခြောက်မျိုး၏ ကိုးကားဓာတ်ပုံများ ဖြစ်ပါသည်။ ဖြစ်ရပ်မှတ်တမ်း ဓာတ်ပုံများ မဟုတ်ပါ။</p></div>
+<a href="/myanmar-environmental-crime-watch-overview/my/timber/" class="btn secondary"><i data-lucide="trees"></i> သစ်ဆိုင်ရာသတင်းများ</a></div>
+<section class="photo-grid">
+
+<article class="photo-card">
+<button class="photo-button" data-photo="teak" aria-label="ကျွန်းရွက်ကြီးများ" aria-haspopup="dialog"><img src="/myanmar-environmental-crime-watch-overview/static/trees/teak-leaves.jpg" alt="ကျွန်းရွက်ကြီးများ" width="720" height="510"><i data-lucide="expand"></i></button>
+<div class="photo-text">
+<h2>Teak <span lang="my">ကျွန်း</span></h2><em>Tectona grandis</em>
+<div class="photo-actions"><button class="plain view-photo" data-photo="teak">ပုံကြည့်ရန် <i data-lucide="maximize-2"></i></button><a href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=teak#tree-guide">သတင်းများ <i data-lucide="arrow-up-right"></i></a></div>
+</div></article>
+<dialog id="photo-teak" class="lightbox" aria-labelledby="name-teak">
+<div class="viewer">
+<div class="photo-stage">
+<div aria-live="polite">
+
+<figure >
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/teak-leaves.jpg" alt="ကျွန်းရွက်ကြီးများ" loading="lazy">
+<figcaption>ကျွန်းရွက်ကြီးများ
+<small><a href="https://commons.wikimedia.org/wiki/File:Leaves_of_Tectona_grandis_(Teak).jpg" rel="noreferrer" target="_blank">Amrith Raj · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noreferrer">CC BY-SA 3.0</a></small>
+</figcaption></figure>
+<figure hidden>
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/teak-fruit.jpg" alt="အစုလိုက်တွဲကျနေသော ကျွန်းသီးများ" loading="lazy">
+<figcaption>အစုလိုက်တွဲကျနေသော ကျွန်းသီးများ
+<small><a href="https://commons.wikimedia.org/wiki/File:Starr_010304-0485_Tectona_grandis.jpg" rel="noreferrer" target="_blank">Forest &amp; Kim Starr · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noreferrer">CC BY 3.0</a></small>
+</figcaption></figure></div>
+<div class="thumbnails"><button aria-pressed="true"><img src="/myanmar-environmental-crime-watch-overview/static/trees/teak-leaves.jpg" alt="ကျွန်းရွက်ကြီးများ" loading="lazy"></button><button aria-pressed="false"><img src="/myanmar-environmental-crime-watch-overview/static/trees/teak-fruit.jpg" alt="အစုလိုက်တွဲကျနေသော ကျွန်းသီးများ" loading="lazy"></button></div>
+</div>
+<div class="viewer-copy">
+<form method="dialog"><button autofocus class="plain" aria-label="ပိတ်ရန်"><i data-lucide="x"></i></button></form>
+<small>သစ်ပင်အကိုးအကား</small>
+<h2 id="name-teak">Teak · <span lang="my">ကျွန်း</span></h2><em>Tectona grandis</em>
+
+<div class="tree-profile">
+
+<span>မျိုးရင်း</span> Lamiaceae
+<span>ပေါက်ရောက်ရာ ဂေဟစနစ်</span> စိုစွတ်သော အပူပိုင်းဒေသ
+<span>မူလပေါက်ရောက်ရာဒေသ</span> အိန္ဒိယမှ အရှေ့တောင်အာရှ ကုန်းမကြီးအထိ
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A864923-1" rel="noreferrer" target="_blank">Kew · အပင်အချက်အလက် ↗</a>
+</div>
+
+<p>ကျွန်းသစ်ကို Teakwood သို့မဟုတ် Burmese teak ဟု ခေါ်လေ့ရှိသည်။ အမည်တစ်ခုတည်းဖြင့် သစ်၏မူလဒေသ သို့မဟုတ် စိုက်ခင်းမှ ရရှိခြင်းကို မသတ်မှတ်နိုင်ပါ။</p>
+
+<a class="btn" href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=teak#tree-guide">သစ်ဆိုင်ရာသတင်းများ <i data-lucide="arrow-right"></i></a>
+</div></div>
+</dialog>
+
+<article class="photo-card">
+<button class="photo-button" data-photo="padauk" aria-label="ပိတောက်ရွက်နှင့် အဝါရောင်ပိတောက်ပန်းများ" aria-haspopup="dialog"><img src="/myanmar-environmental-crime-watch-overview/static/trees/padauk-flowers.jpg" alt="ပိတောက်ရွက်နှင့် အဝါရောင်ပိတောက်ပန်းများ" width="720" height="510"><i data-lucide="expand"></i></button>
+<div class="photo-text">
+<h2>Padauk <span lang="my">ပိတောက်</span></h2><em>Pterocarpus macrocarpus</em>
+<div class="photo-actions"><button class="plain view-photo" data-photo="padauk">ပုံကြည့်ရန် <i data-lucide="maximize-2"></i></button><a href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=padauk#tree-guide">သတင်းများ <i data-lucide="arrow-up-right"></i></a></div>
+</div></article>
+<dialog id="photo-padauk" class="lightbox" aria-labelledby="name-padauk">
+<div class="viewer">
+<div class="photo-stage">
+<div aria-live="polite">
+
+<figure >
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/padauk-flowers.jpg" alt="ပိတောက်ရွက်နှင့် အဝါရောင်ပိတောက်ပန်းများ" loading="lazy">
+<figcaption>ပိတောက်ရွက်နှင့် အဝါရောင်ပိတောက်ပန်းများ
+<small><a href="https://commons.wikimedia.org/wiki/File:PterocarpusMacrocarpus.jpg" rel="noreferrer" target="_blank">James J. Ludemann · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noreferrer">CC BY 3.0</a></small>
+</figcaption></figure>
+<figure hidden>
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/padauk-grain.jpg" alt="ပိတောက်သား၏ အသားကြော" loading="lazy">
+<figcaption>ပိတောက်သား၏ အသားကြော
+<small><a href="https://commons.wikimedia.org/wiki/File:Burma-Padauk_Holz.JPG" rel="noreferrer" target="_blank">Philipp Zinger · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></small>
+</figcaption></figure></div>
+<div class="thumbnails"><button aria-pressed="true"><img src="/myanmar-environmental-crime-watch-overview/static/trees/padauk-flowers.jpg" alt="ပိတောက်ရွက်နှင့် အဝါရောင်ပိတောက်ပန်းများ" loading="lazy"></button><button aria-pressed="false"><img src="/myanmar-environmental-crime-watch-overview/static/trees/padauk-grain.jpg" alt="ပိတောက်သား၏ အသားကြော" loading="lazy"></button></div>
+</div>
+<div class="viewer-copy">
+<form method="dialog"><button autofocus class="plain" aria-label="ပိတ်ရန်"><i data-lucide="x"></i></button></form>
+<small>သစ်ပင်အကိုးအကား</small>
+<h2 id="name-padauk">Padauk · <span lang="my">ပိတောက်</span></h2><em>Pterocarpus macrocarpus</em>
+
+<div class="tree-profile">
+
+<span>မျိုးရင်း</span> Fabaceae
+<span>ပေါက်ရောက်ရာ ဂေဟစနစ်</span> ရာသီအလိုက် ခြောက်သွေ့သော အပူပိုင်းဒေသ
+<span>မူလပေါက်ရောက်ရာဒေသ</span> အရှေ့တောင်အာရှ ကုန်းမကြီး
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A516502-1" rel="noreferrer" target="_blank">Kew · အပင်အချက်အလက် ↗</a>
+</div>
+
+<p>Padauk သည် မျိုးစိတ်များစွာအတွက် သုံးသည့် ကုန်သွယ်ရေးအမည်ဖြစ်သည်။ မြန်မာပိတောက်ဟု သတ်မှတ်ထားခြင်း သို့မဟုတ် ရုက္ခဗေဒအမည် ပါရှိခြင်းကို စစ်ဆေးပါ။</p>
+
+<a class="btn" href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=padauk#tree-guide">သစ်ဆိုင်ရာသတင်းများ <i data-lucide="arrow-right"></i></a>
+</div></div>
+</dialog>
+
+<article class="photo-card">
+<button class="photo-button" data-photo="tamalan" aria-label="တမလန်းရွက်များကြားမှ နေရောင်" aria-haspopup="dialog"><img src="/myanmar-environmental-crime-watch-overview/static/trees/tamalan-canopy.jpg" alt="တမလန်းရွက်များကြားမှ နေရောင်" width="720" height="510"><i data-lucide="expand"></i></button>
+<div class="photo-text">
+<h2>Tamalan <span lang="my">တမလန်း</span></h2><em>Dalbergia oliveri</em>
+<div class="photo-actions"><button class="plain view-photo" data-photo="tamalan">ပုံကြည့်ရန် <i data-lucide="maximize-2"></i></button><a href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=tamalan#tree-guide">သတင်းများ <i data-lucide="arrow-up-right"></i></a></div>
+</div></article>
+<dialog id="photo-tamalan" class="lightbox" aria-labelledby="name-tamalan">
+<div class="viewer">
+<div class="photo-stage">
+<div aria-live="polite">
+
+<figure >
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/tamalan-canopy.jpg" alt="တမလန်းရွက်များကြားမှ နေရောင်" loading="lazy">
+<figcaption>တမလန်းရွက်များကြားမှ နေရောင်
+<small><a href="https://commons.wikimedia.org/wiki/File:Dalbergia_oliveri_at_Kepong_Botanical_Garden_20230625_112857.jpg" rel="noreferrer" target="_blank">Wiki Farazi · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noreferrer">CC0</a></small>
+</figcaption></figure>
+<figure hidden>
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/tamalan-tree.jpg" alt="ရေကန်ဘေးရှိ တမလန်းပင်" loading="lazy">
+<figcaption>ရေကန်ဘေးရှိ တမလန်းပင်
+<small><a href="https://commons.wikimedia.org/wiki/File:Dalbergia_oliveri_at_Kepong_Botanical_Garden_20230625_112920.jpg" rel="noreferrer" target="_blank">Wiki Farazi · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noreferrer">CC0</a></small>
+</figcaption></figure></div>
+<div class="thumbnails"><button aria-pressed="true"><img src="/myanmar-environmental-crime-watch-overview/static/trees/tamalan-canopy.jpg" alt="တမလန်းရွက်များကြားမှ နေရောင်" loading="lazy"></button><button aria-pressed="false"><img src="/myanmar-environmental-crime-watch-overview/static/trees/tamalan-tree.jpg" alt="ရေကန်ဘေးရှိ တမလန်းပင်" loading="lazy"></button></div>
+</div>
+<div class="viewer-copy">
+<form method="dialog"><button autofocus class="plain" aria-label="ပိတ်ရန်"><i data-lucide="x"></i></button></form>
+<small>သစ်ပင်အကိုးအကား</small>
+<h2 id="name-tamalan">Tamalan · <span lang="my">တမလန်း</span></h2><em>Dalbergia oliveri</em>
+
+<div class="tree-profile">
+
+<span>မျိုးရင်း</span> Fabaceae
+<span>ပေါက်ရောက်ရာ ဂေဟစနစ်</span> ရာသီအလိုက် ခြောက်သွေ့သော အပူပိုင်းဒေသ
+<span>မူလပေါက်ရောက်ရာဒေသ</span> အိန္ဒိယအရှေ့မြောက်ပိုင်းမှ ယူနန်နှင့် မလေးရှားကျွန်းဆွယ်အထိ
+<a href="https://powo.science.kew.org/taxon/490372-1" rel="noreferrer" target="_blank">Kew · အပင်အချက်အလက် ↗</a>
+</div>
+
+<p>တမလန်းကို Rosewood အဖြစ်လည်း ရောင်းဝယ်သည်။ တမလန်း သို့မဟုတ် ၎င်း၏ ရုက္ခဗေဒအမည် မပါလျှင် Rosewood ဖော်ပြချက်ကို သီးခြားထားပါ။</p>
+
+<a class="btn" href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=tamalan#tree-guide">သစ်ဆိုင်ရာသတင်းများ <i data-lucide="arrow-right"></i></a>
+</div></div>
+</dialog>
+
+<article class="photo-card">
+<button class="photo-button" data-photo="pyinkado" aria-label="ပျဉ်းကတိုးအခေါက်ရှိ အမြောင်းနက်များ" aria-haspopup="dialog"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinkado-bark.jpg" alt="ပျဉ်းကတိုးအခေါက်ရှိ အမြောင်းနက်များ" width="720" height="510"><i data-lucide="expand"></i></button>
+<div class="photo-text">
+<h2>Pyinkado <span lang="my">ပျဉ်းကတိုး</span></h2><em>Xylia xylocarpa</em>
+<div class="photo-actions"><button class="plain view-photo" data-photo="pyinkado">ပုံကြည့်ရန် <i data-lucide="maximize-2"></i></button><a href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=pyinkado#tree-guide">သတင်းများ <i data-lucide="arrow-up-right"></i></a></div>
+</div></article>
+<dialog id="photo-pyinkado" class="lightbox" aria-labelledby="name-pyinkado">
+<div class="viewer">
+<div class="photo-stage">
+<div aria-live="polite">
+
+<figure >
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinkado-bark.jpg" alt="ပျဉ်းကတိုးအခေါက်ရှိ အမြောင်းနက်များ" loading="lazy">
+<figcaption>ပျဉ်းကတိုးအခေါက်ရှိ အမြောင်းနက်များ
+<small><a href="https://commons.wikimedia.org/wiki/File:Bark_of_Xylia_xylocarpa.jpg" rel="noreferrer" target="_blank">S. K. Gawali · Wikimedia Commons ↗</a> · Public domain</small>
+</figcaption></figure>
+<figure hidden>
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinkado-flowers.jpg" alt="ပျဉ်းကတိုးရွက်နှင့် ပန်းခိုင်လုံးများ" loading="lazy">
+<figcaption>ပျဉ်းကတိုးရွက်နှင့် ပန်းခိုင်လုံးများ
+<small><a href="https://commons.wikimedia.org/wiki/File:Xylia_xylocarpa_-_Burma_Ironwood_flowers_at_Peravoor_2018_(15).jpg" rel="noreferrer" target="_blank">Vinayaraj · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></small>
+</figcaption></figure></div>
+<div class="thumbnails"><button aria-pressed="true"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinkado-bark.jpg" alt="ပျဉ်းကတိုးအခေါက်ရှိ အမြောင်းနက်များ" loading="lazy"></button><button aria-pressed="false"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinkado-flowers.jpg" alt="ပျဉ်းကတိုးရွက်နှင့် ပန်းခိုင်လုံးများ" loading="lazy"></button></div>
+</div>
+<div class="viewer-copy">
+<form method="dialog"><button autofocus class="plain" aria-label="ပိတ်ရန်"><i data-lucide="x"></i></button></form>
+<small>သစ်ပင်အကိုးအကား</small>
+<h2 id="name-pyinkado">Pyinkado · <span lang="my">ပျဉ်းကတိုး</span></h2><em>Xylia xylocarpa</em>
+
+<div class="tree-profile">
+
+<span>မျိုးရင်း</span> Fabaceae
+<span>ပေါက်ရောက်ရာ ဂေဟစနစ်</span> စိုစွတ်သော အပူပိုင်းဒေသ
+<span>မူလပေါက်ရောက်ရာဒေသ</span> အိန္ဒိယမှ အရှေ့တောင်အာရှ ကုန်းမကြီးအထိ
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A941653-1" rel="noreferrer" target="_blank">Kew · အပင်အချက်အလက် ↗</a>
+</div>
+
+<p>ပျဉ်းကတိုးကို Ironwood ဟုလည်း ခေါ်သော်လည်း အခြားသစ်များအတွက်ပါ သုံးသည်။ သစ်တောမှတ်တမ်းဟောင်းများတွင် Xylia dolabriformis ဟု တွေ့နိုင်သည်။</p>
+
+<a class="btn" href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=pyinkado#tree-guide">သစ်ဆိုင်ရာသတင်းများ <i data-lucide="arrow-right"></i></a>
+</div></div>
+</dialog>
+
+<article class="photo-card">
+<button class="photo-button" data-photo="yemane" aria-label="အဝါနှင့် လိမ္မော်ရောင် ယမနေပန်း" aria-haspopup="dialog"><img src="/myanmar-environmental-crime-watch-overview/static/trees/yemane-flower.jpg" alt="အဝါနှင့် လိမ္မော်ရောင် ယမနေပန်း" width="720" height="510"><i data-lucide="expand"></i></button>
+<div class="photo-text">
+<h2>Yemane <span lang="my">ယမနေ</span></h2><em>Gmelina arborea</em>
+<div class="photo-actions"><button class="plain view-photo" data-photo="yemane">ပုံကြည့်ရန် <i data-lucide="maximize-2"></i></button><a href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=yemane#tree-guide">သတင်းများ <i data-lucide="arrow-up-right"></i></a></div>
+</div></article>
+<dialog id="photo-yemane" class="lightbox" aria-labelledby="name-yemane">
+<div class="viewer">
+<div class="photo-stage">
+<div aria-live="polite">
+
+<figure >
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/yemane-flower.jpg" alt="အဝါနှင့် လိမ္မော်ရောင် ယမနေပန်း" loading="lazy">
+<figcaption>အဝါနှင့် လိမ္မော်ရောင် ယမနေပန်း
+<small><a href="https://commons.wikimedia.org/wiki/File:Gmelina_arborea_flower.jpg" rel="noreferrer" target="_blank">Nativeplants garden · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></small>
+</figcaption></figure>
+<figure hidden>
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/yemane-leaves.jpg" alt="ယမနေရွက်နှင့် ပန်းဖူးများ" loading="lazy">
+<figcaption>ယမနေရွက်နှင့် ပန်းဖူးများ
+<small><a href="https://commons.wikimedia.org/wiki/File:Gmelina_arborea_leaves_I_IMG_3458.jpg" rel="noreferrer" target="_blank">J.M.Garg · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noreferrer">CC BY-SA 3.0</a></small>
+</figcaption></figure></div>
+<div class="thumbnails"><button aria-pressed="true"><img src="/myanmar-environmental-crime-watch-overview/static/trees/yemane-flower.jpg" alt="အဝါနှင့် လိမ္မော်ရောင် ယမနေပန်း" loading="lazy"></button><button aria-pressed="false"><img src="/myanmar-environmental-crime-watch-overview/static/trees/yemane-leaves.jpg" alt="ယမနေရွက်နှင့် ပန်းဖူးများ" loading="lazy"></button></div>
+</div>
+<div class="viewer-copy">
+<form method="dialog"><button autofocus class="plain" aria-label="ပိတ်ရန်"><i data-lucide="x"></i></button></form>
+<small>သစ်ပင်အကိုးအကား</small>
+<h2 id="name-yemane">Yemane · <span lang="my">ယမနေ</span></h2><em>Gmelina arborea</em>
+
+<div class="tree-profile">
+
+<span>မျိုးရင်း</span> Lamiaceae
+<span>ပေါက်ရောက်ရာ ဂေဟစနစ်</span> ရာသီအလိုက် ခြောက်သွေ့သော အပူပိုင်းဒေသ
+<span>မူလပေါက်ရောက်ရာဒေသ</span> ပါကစ္စတန်မှ ယူနန်တောင်ပိုင်းနှင့် အရှေ့တောင်အာရှ ကုန်းမကြီးမြောက်ပိုင်းအထိ
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77159191-1" rel="noreferrer" target="_blank">Kew · အပင်အချက်အလက် ↗</a>
+</div>
+
+<p>Yamane ဟုလည်း ရေးသည်။ သတင်းတွင် Gmelina ဟုသာ ဖော်ပြလျှင် သိပ္ပံအမည်အပြည့်အစုံကို စစ်ဆေးပါ။</p>
+
+<a class="btn" href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=yemane#tree-guide">သစ်ဆိုင်ရာသတင်းများ <i data-lucide="arrow-right"></i></a>
+</div></div>
+</dialog>
+
+<article class="photo-card">
+<button class="photo-button" data-photo="pyinma" aria-label="ပန်းရောင်ပျဉ်းမပန်းနှင့် အရွက်များ" aria-haspopup="dialog"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinma-flowers.jpg" alt="ပန်းရောင်ပျဉ်းမပန်းနှင့် အရွက်များ" width="720" height="510"><i data-lucide="expand"></i></button>
+<div class="photo-text">
+<h2>Pyinma <span lang="my">ပျဉ်းမ</span></h2><em>Lagerstroemia speciosa</em>
+<div class="photo-actions"><button class="plain view-photo" data-photo="pyinma">ပုံကြည့်ရန် <i data-lucide="maximize-2"></i></button><a href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=pyinma#tree-guide">သတင်းများ <i data-lucide="arrow-up-right"></i></a></div>
+</div></article>
+<dialog id="photo-pyinma" class="lightbox" aria-labelledby="name-pyinma">
+<div class="viewer">
+<div class="photo-stage">
+<div aria-live="polite">
+
+<figure >
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinma-flowers.jpg" alt="ပန်းရောင်ပျဉ်းမပန်းနှင့် အရွက်များ" loading="lazy">
+<figcaption>ပန်းရောင်ပျဉ်းမပန်းနှင့် အရွက်များ
+<small><a href="https://commons.wikimedia.org/wiki/File:Flowers_%26_leaves_I_IMG_1864.jpg" rel="noreferrer" target="_blank">J.M.Garg · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noreferrer">CC BY-SA 3.0</a></small>
+</figcaption></figure>
+<figure hidden>
+<img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinma-tree.jpg" alt="ပန်းပွင့်နေသော ပျဉ်းမပင်" loading="lazy">
+<figcaption>ပန်းပွင့်နေသော ပျဉ်းမပင်
+<small><a href="https://commons.wikimedia.org/wiki/File:Banaba_tree_beautiful_flowers.jpg" rel="noreferrer" target="_blank">Faye0208 · Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></small>
+</figcaption></figure></div>
+<div class="thumbnails"><button aria-pressed="true"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinma-flowers.jpg" alt="ပန်းရောင်ပျဉ်းမပန်းနှင့် အရွက်များ" loading="lazy"></button><button aria-pressed="false"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinma-tree.jpg" alt="ပန်းပွင့်နေသော ပျဉ်းမပင်" loading="lazy"></button></div>
+</div>
+<div class="viewer-copy">
+<form method="dialog"><button autofocus class="plain" aria-label="ပိတ်ရန်"><i data-lucide="x"></i></button></form>
+<small>သစ်ပင်အကိုးအကား</small>
+<h2 id="name-pyinma">Pyinma · <span lang="my">ပျဉ်းမ</span></h2><em>Lagerstroemia speciosa</em>
+
+<div class="tree-profile">
+
+<span>မျိုးရင်း</span> Lythraceae
+<span>ပေါက်ရောက်ရာ ဂေဟစနစ်</span> စိုစွတ်သော အပူပိုင်းဒေသ
+<span>မူလပေါက်ရောက်ရာဒေသ</span> ယူနန်နှင့် အာရှအပူပိုင်းဒေသ
+<a href="https://powo.science.kew.org/taxon/553618-1" rel="noreferrer" target="_blank">Kew · အပင်အချက်အလက် ↗</a>
+</div>
+
+<p>ပျဉ်းမနှင့် ပျဉ်းကတိုးသည် အမည်ဆင်သော်လည်း မတူသောသစ်ပင်များ ဖြစ်သည်။ မူရင်းဘာသာတွင် စာလုံးပေါင်းကို စစ်ဆေးပါ။</p>
+
+<a class="btn" href="/myanmar-environmental-crime-watch-overview/my/timber/?tree=pyinma#tree-guide">သစ်ဆိုင်ရာသတင်းများ <i data-lucide="arrow-right"></i></a>
+</div></div>
+</dialog>
+</section>
+
+<footer>မြန်မာ့ပတ်ဝန်းကျင်ဆိုင်ရာ မှုခင်းစောင့်ကြည့်ရေး <span>အများပြည်သူကြည့်ရှုမှု · မစိစစ်ရသေးသော မှတ်တမ်းများကို ဖျောက်ထားသည်</span></footer>
+</main>
+</div>
+
+</body></html>

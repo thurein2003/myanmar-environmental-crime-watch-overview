@@ -1,0 +1,76 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methodology · Myanmar Environmental Crime Watch</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="about">
+
+<a class="skip" href="#main">Skip navigation</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>Myanmar<span>Environmental<br>Crime Watch</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/overview/"><i data-lucide="layout-dashboard"></i>Overview</a>
+<a  href="/myanmar-environmental-crime-watch-overview/timber/"><i data-lucide="trees"></i>Timber</a><a  href="/myanmar-environmental-crime-watch-overview/wildlife/"><i data-lucide="paw-print"></i>Wildlife</a>
+<a  href="/myanmar-environmental-crime-watch-overview/gallery/"><i data-lucide="images"></i>Tree photos</a>
+<small>Research</small>
+<a  href="/myanmar-environmental-crime-watch-overview/news/"><i data-lucide="newspaper"></i>News feed</a><a  href="/myanmar-environmental-crime-watch-overview/map/"><i data-lucide="map"></i>Incident map</a><a  href="/myanmar-environmental-crime-watch-overview/analytics/"><i data-lucide="chart-no-axes-column"></i>Analytics</a><a  href="/myanmar-environmental-crime-watch-overview/explorer/"><i data-lucide="database"></i>Data explorer</a>
+<small>Workspace</small>
+<a  href="/myanmar-environmental-crime-watch-overview/sources/"><i data-lucide="radio-tower"></i>Sources</a><a aria-current="page" href="/myanmar-environmental-crime-watch-overview/about/"><i data-lucide="book-open"></i>Methodology</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>Guest</strong><span>Read only</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="Menu" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> Public read-only view</div>
+<form action="/myanmar-environmental-crime-watch-overview/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="Search all reports" placeholder="Search reports…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/my/about/"><button type="submit" class="plain"><i data-lucide="languages"></i>မြန်မာ</button></form>
+<button class="plain" aria-label="Switch color theme" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{}</script>
+
+
+<div class="pagehead"><div>
+<h1>Methodology</h1>
+<p>How reports enter the watch and what the numbers mean</p>
+</div>
+</div>
+
+<section class="card prose"><div class="inner">
+<h2>What this watch measures</h2>
+<p>We track timber and wildlife reporting in Myanmar and overseas reports with a Myanmar connection. An article is one publisher URL. A candidate groups potentially related articles. One article may describe multiple events or policy developments. A candidate never establishes criminal liability.</p>
+<h2>From a headline to a decision</h2><p>We check approved feeds and public news archives, normalize text and look for environmental terms and a Myanmar connection. Matching headlines can be grouped if published within three days. Cross-language overlaps and inconsistent quantities go to review. Translated briefs use controlled templates. Open the publisher link to check context.</p>
+<p>Editorial reporting, agency statements and research publications have different evidence bases. Reviewers check the original source, evidence, dates and independence. A wire story reprinted by two outlets counts as a single account. Social observations remain separate.</p>
+<h2>Timber identification</h2>
+<p>Tree names come from headlines, publisher excerpts or source reviews. A report may mention several trees or a broad group such as hardwood. The guide shows botanical references from forestry inventories and Kew. Only a documented identification can establish which species a specimen belongs to.</p>
+<p>Check the source, context, precision and original unit for each item. An auction and a seizure can describe the same timber. Use the candidate ID and review the evidence before adding amounts.</p>
+<h2>Source types</h2>
+<p>Primary sources are original records or direct observations. Secondary sources report or analyze information recorded elsewhere. Other includes datasets and material that does not fit those labels. Type each linked item at the article level because one publisher can provide several kinds of material. Unclassified means nobody has assessed the item yet.</p>
+<h2>Review states</h2>
+<dl><dt>Unverified</dt><dd>Awaiting assessment</dd><dt>Reported</dt><dd>A reviewer accepts an attributed report</dd><dt>Corroborated</dt><dd>Two independently supported accounts</dd><dt>Verified</dt><dd>Lead reviewer checks the underlying evidence and at least two independent accounts</dd><dt>Disputed</dt><dd>Material conflict under review</dd><dt>Rejected</dt><dd>Excluded, including merged records</dd></dl>
+<h2>Coverage and privacy</h2>
+<p>Coverage reflects publisher access, connectivity and language. A gap does not establish the absence of crime. Source counts measure successful requests. Historical searches begin in 2015 and remain incomplete. Regional markers represent places mentioned in headlines. They do not locate habitats, witnesses or routes.</p>
+<p>The map uses public-domain Natural Earth state boundaries and country shapes. Naypyidaw is not separately delineated. Township labels are derived from the Myanmar Analytics Project / USAID via <a href="https://www.geoboundaries.org/">geoBoundaries</a>, 2019, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Boundaries are illustrative.</p>
+<h2>Data dictionary</h2>
+<p>IDs are stable UUIDs. Published is the publisher’s date. Incident date is set only from evidence. Collected is the ingestion timestamp. Region and coordinates refer to a broad administrative polygon. Sources counts distinct publishers, including possible syndication. Resource and enforcement are extracted mentions. Quantity and unit travel together. Values in different units or currencies stay separate. A dash or null means unknown.</p>
+<h2>Corrections</h2><p>Give the workspace administrator the record ID, public evidence and a redacted explanation. Edits are logged and return the record to review. Keep names and private contact details out of review notes and exports.</p>
+</div></section>
+
+
+<script id="charts" type="application/json">""</script>
+
+<footer>Myanmar Environmental Crime Watch <span>Public snapshot · unreviewed records are hidden · 2026-12-23 00:08 MMT</span></footer>
+</main>
+</div>
+
+</body></html>

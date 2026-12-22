@@ -1,0 +1,782 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources · Myanmar Environmental Crime Watch</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="sources">
+
+<a class="skip" href="#main">Skip navigation</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>Myanmar<span>Environmental<br>Crime Watch</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/overview/"><i data-lucide="layout-dashboard"></i>Overview</a>
+<a  href="/myanmar-environmental-crime-watch-overview/timber/"><i data-lucide="trees"></i>Timber</a><a  href="/myanmar-environmental-crime-watch-overview/wildlife/"><i data-lucide="paw-print"></i>Wildlife</a>
+<a  href="/myanmar-environmental-crime-watch-overview/gallery/"><i data-lucide="images"></i>Tree photos</a>
+<small>Research</small>
+<a  href="/myanmar-environmental-crime-watch-overview/news/"><i data-lucide="newspaper"></i>News feed</a><a  href="/myanmar-environmental-crime-watch-overview/map/"><i data-lucide="map"></i>Incident map</a><a  href="/myanmar-environmental-crime-watch-overview/analytics/"><i data-lucide="chart-no-axes-column"></i>Analytics</a><a  href="/myanmar-environmental-crime-watch-overview/explorer/"><i data-lucide="database"></i>Data explorer</a>
+<small>Workspace</small>
+<a aria-current="page" href="/myanmar-environmental-crime-watch-overview/sources/"><i data-lucide="radio-tower"></i>Sources</a><a  href="/myanmar-environmental-crime-watch-overview/about/"><i data-lucide="book-open"></i>Methodology</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>Guest</strong><span>Read only</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="Menu" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> Public read-only view</div>
+<form action="/myanmar-environmental-crime-watch-overview/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="Search all reports" placeholder="Search reports…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/my/sources/"><button type="submit" class="plain"><i data-lucide="languages"></i>မြန်မာ</button></form>
+<button class="plain" aria-label="Switch color theme" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{}</script>
+
+
+<div class="pagehead"><div>
+<h1>Sources</h1>
+<p>36 healthy sources · 106 registered · Twice daily</p>
+</div>
+</div>
+
+
+<section class="card">
+<div class="head"><h2>Myanmar coverage</h2><a href="/myanmar-environmental-crime-watch-overview/sources/?subset=national">8 national feeds <i data-lucide="arrow-right"></i></a></div>
+<div class="inner">
+<p>Choose an area to see regional sources. The Naypyidaw feed carries official announcements. National feeds are listed separately. Candidate counts use the location in the report. An active feed has passed its latest check and may have no matching reports.</p>
+<div class="area-list">
+
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Ayeyarwady#registry" >
+<strong>Ayeyarwady</strong><span class="">1 of 2 active</span>
+<small>4 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Bago#registry" >
+<strong>Bago</strong><span class="">2 of 2 active</span>
+<small>3 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Chin#registry" >
+<strong>Chin</strong><span class="">3 of 3 active</span>
+<small>0 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Kachin#registry" >
+<strong>Kachin</strong><span class="">3 of 6 active</span>
+<small>3 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Kayah#registry" >
+<strong>Kayah</strong><span class="">1 of 1 active</span>
+<small>3 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Kayin#registry" >
+<strong>Kayin</strong><span class="">2 of 6 active</span>
+<small>0 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Magway#registry" >
+<strong>Magway</strong><span class="">2 of 2 active</span>
+<small>1 regional candidate</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Mandalay#registry" >
+<strong>Mandalay</strong><span class="">2 of 2 active</span>
+<small>2 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Mon#registry" >
+<strong>Mon</strong><span class="">2 of 2 active</span>
+<small>0 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Naypyidaw#registry" >
+<strong>Naypyidaw</strong><span class="">1 of 2 active</span>
+<small>0 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Rakhine#registry" >
+<strong>Rakhine</strong><span class="">3 of 5 active</span>
+<small>1 regional candidate</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Sagaing#registry" >
+<strong>Sagaing</strong><span class="">3 of 3 active</span>
+<small>1 regional candidate</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Shan#registry" >
+<strong>Shan</strong><span class="">2 of 8 active</span>
+<small>0 regional candidates</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Tanintharyi#registry" >
+<strong>Tanintharyi</strong><span class="">1 of 3 active</span>
+<small>1 regional candidate</small>
+</a>
+<a href="/myanmar-environmental-crime-watch-overview/sources/?area=Yangon#registry" >
+<strong>Yangon</strong><span class="">1 of 1 active</span>
+<small>2 regional candidates</small>
+</a>
+</div></div></section>
+<form class="filters card" method="get" action="#registry">
+<input name="publisher" type="search" aria-label="Publisher or domain" placeholder="Publisher or domain" value="">
+<select name="area" aria-label="Reporting area"><option value="">All areas</option>
+<option value="Ayeyarwady" >Ayeyarwady</option><option value="Bago" >Bago</option><option value="Chin" >Chin</option><option value="Kachin" >Kachin</option><option value="Kayah" >Kayah</option><option value="Kayin" >Kayin</option><option value="Magway" >Magway</option><option value="Mandalay" >Mandalay</option><option value="Mon" >Mon</option><option value="Naypyidaw" >Naypyidaw</option><option value="Rakhine" >Rakhine</option><option value="Sagaing" >Sagaing</option><option value="Shan" >Shan</option><option value="Tanintharyi" >Tanintharyi</option><option value="Yangon" >Yangon</option></select>
+<select name="subset" aria-label="Source group">
+<option value="">All sources</option>
+<option value="watchlist" >Watchlist (9)</option>
+<option value="national" >National coverage</option>
+<option value="active" >Active only</option>
+<option value="my" >Burmese editions</option>
+<option value="official" >Official agencies</option>
+<option value="social" >Social channels</option>
+</select>
+<button>Filter</button><a href="/myanmar-environmental-crime-watch-overview/sources/">Reset</a>
+</form>
+<section class="card" id="registry"><div class="head"><h2>Source registry · 36 of 106 active</h2><a href="/myanmar-environmental-crime-watch-overview/about/">Reliability method</a></div>
+<div class="scroll"><table><thead><tr><th>Publisher</th><th>Coverage</th><th>Method</th><th>Status</th><th>Last success · MMT</th><th>Articles</th><th>Source types in reports</th><th>Access and limitations</th></tr></thead><tbody>
+<tr><td><a href="https://www.aljazeera.com" rel="noreferrer">Al Jazeera ↗</a><small>Editorial report</small></td>
+<td>QA<small>QA · en · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://arakanbaynews.com" rel="noreferrer">Arakan Bay News ↗</a><small>Editorial report</small></td>
+<td>Rakhine<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://ayartimes.com" rel="noreferrer">Ayeyarwaddy Times ↗</a><small>Editorial report</small></td>
+<td>Ayeyarwady<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Ayeyarwaddy%20Times">3</a></td><td class="role-counts"><span>Unclassified · 3</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://bsky.app" rel="noreferrer">Bluesky ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>API </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Mongabay organizational posts only</td></tr>
+<tr><td><a href="https://www.bvjnews.com" rel="noreferrer">Burma VJ ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://chinworld.org" rel="noreferrer">Chin World ↗</a><small>Editorial report</small></td>
+<td>Chin<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://burmese.dvb.no" rel="noreferrer">DVB Burmese ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://english.dvb.no" rel="noreferrer">Democratic Voice of Burma ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Democratic%20Voice%20of%20Burma">4</a></td><td class="role-counts"><span>Unclassified · 4</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://www.gnlm.com.mm" rel="noreferrer">Global New Light of Myanmar ↗</a><small>State media · check primary evidence</small></td>
+<td>National<small>MM · en · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Global%20New%20Light%20of%20Myanmar">3</a></td><td class="role-counts"><span>Unclassified · 3</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Feed available. Archive requires authorization (401).</td></tr>
+<tr><td><a href="https://monnews.org" rel="noreferrer">Independent Mon News Agency ↗</a><small>Editorial report</small></td>
+<td>Mon<small>MM · en · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://burma.irrawaddy.com" rel="noreferrer">Irrawaddy Burmese ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://kachinnews.com" rel="noreferrer">Kachin News Group ↗</a><small>Editorial report</small></td>
+<td>Kachin<small>MM · en · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Kachin%20News%20Group">1</a></td><td class="role-counts"><span>Unclassified · 1</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://kaladanpress.org" rel="noreferrer">Kaladan Press Network ↗</a><small>Editorial report</small></td>
+<td>Rakhine<small>MM · en · News</small></td>
+<td>RSS <small>11 batches paused</small></td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Archive paused after HTTP 401. RSS remains available.</td></tr>
+<tr><td><a href="https://www.kantarawaddytimes.org" rel="noreferrer">Kantarawaddy Times ↗</a><small>Editorial report</small></td>
+<td>Kayah<small>MM · my · News</small></td>
+<td> Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Kantarawaddy%20Times">3</a></td><td class="role-counts"><span>Unclassified · 3</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://kesan.asia" rel="noreferrer">Karen Environmental and Social Action Network ↗</a><small>Research publication</small></td>
+<td>Kayin<small>MM · en · Research</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://khonumthung.org" rel="noreferrer">Khonumthung Media Group ↗</a><small>Editorial report</small></td>
+<td>Chin<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://mfp-mm.com" rel="noreferrer">Mandalay Free Press ↗</a><small>Editorial report</small></td>
+<td>Mandalay<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://news.mongabay.com" rel="noreferrer">Mongabay ↗</a><small>Editorial report</small></td>
+<td>US<small>US · en · News</small></td>
+<td> Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Mongabay">24</a></td><td class="role-counts"><span>Unclassified · 24</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://myaelattathan.com" rel="noreferrer">Myaelatt Athan ↗</a><small>Editorial report</small></td>
+<td>Bago, Magway, Sagaing<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://myaelattathan.com/en/" rel="noreferrer">Myaelatt Athan English ↗</a><small>Editorial report</small></td>
+<td>Bago, Magway, Sagaing<small>MM · en · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Myaelatt%20Athan%20English">1</a></td><td class="role-counts"><span>Unclassified · 1</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://www.myitkyinanewsjournal.com" rel="noreferrer">Myitkyina Journal ↗</a><small>Editorial report</small></td>
+<td>Kachin<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Myitkyina%20Journal">1</a></td><td class="role-counts"><span>Unclassified · 1</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://www.moi.gov.mm/iprd/taxonomy/term/7" rel="noreferrer">Naypyidaw · Information and Public Relations Department ↗</a><small>Official bulletin · check independent evidence</small></td>
+<td>Naypyidaw<small>MM · my · Official</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://www.nmg-news.net" rel="noreferrer">Network Media Group ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Network%20Media%20Group">2</a></td><td class="role-counts"><span>Unclassified · 2</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://niyomedia.org/en/" rel="noreferrer">Niyo Media ↗</a><small>Editorial report</small></td>
+<td>Shan<small>MM · en · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://niyomedia.org" rel="noreferrer">Niyo Media Burmese ↗</a><small>Editorial report</small></td>
+<td>Shan<small>MM · my · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://rednewsagency.com" rel="noreferrer">Red News Agency ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://sschannel.tv" rel="noreferrer">Shan State Channel ↗</a><small>Editorial report</small></td>
+<td>Shan<small>MM · my · News</small></td>
+<td> Archive</td>
+<td><span class="status Disputed">Error</span></td>
+<td>21 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://thanlwintimes.com" rel="noreferrer">Than Lwin Times ↗</a><small>Editorial report</small></td>
+<td>Kayin, Mon, Tanintharyi<small>MM · en · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://www.theguardian.com/environment" rel="noreferrer">The Guardian ↗</a><small>Editorial report</small></td>
+<td>GB<small>GB · en · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://www.irrawaddy.com" rel="noreferrer">The Irrawaddy ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=The%20Irrawaddy">22</a></td><td class="role-counts"><span>Unclassified · 22</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://www.shannivoice.com" rel="noreferrer">The Voice of Shan Ni ↗</a><small>Editorial report</small></td>
+<td>Kachin, Sagaing<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://burmese.voanews.com" rel="noreferrer">VOA Burmese ↗</a><small>Editorial report</small></td>
+<td>US<small>US · my · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://voiceofmyanmarnews.com" rel="noreferrer">Voice of Myanmar ↗</a><small>Editorial report</small></td>
+<td>Mandalay<small>MM · my · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Feed available. Archive requires authorization (401).</td></tr>
+<tr><td><a href="https://western-news.com" rel="noreferrer">Western News ↗</a><small>Editorial report</small></td>
+<td>Rakhine<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://e360.yale.edu" rel="noreferrer">Yale Environment 360 ↗</a><small>Research publication</small></td>
+<td>US<small>US · en · Research</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://yangonmediagroup.com" rel="noreferrer">Yangon Media Group ↗</a><small>Editorial report</small></td>
+<td>Yangon<small>MM · my · News</small></td>
+<td>RSS </td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://zalen.info" rel="noreferrer">Zalen Media ↗</a><small>Editorial report</small></td>
+<td>Chin<small>MM · my · News</small></td>
+<td>RSS Archive</td>
+<td><span class="status Verified">Active</span></td>
+<td>22 Dec 2026, 20:00</td>
+<td><a href="/myanmar-environmental-crime-watch-overview/news/?source=Zalen%20Media">3</a></td><td class="role-counts"><span>Unclassified · 3</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td></td></tr>
+<tr><td><a href="https://apnews.com" rel="noreferrer">Associated Press ↗</a><small>Editorial report</small></td>
+<td>US<small>US · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://www.bbc.com/burmese" rel="noreferrer">BBC Burmese ↗</a><small>Editorial report</small></td>
+<td>GB<small>GB · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.bbc.com/news" rel="noreferrer">BBC News ↗</a><small>Editorial report</small></td>
+<td>GB<small>GB · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.bangkokpost.com" rel="noreferrer">Bangkok Post ↗</a><small>Editorial report</small></td>
+<td>TH<small>TH · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 451</td></tr>
+<tr><td><a href="https://bforest.gov.bd" rel="noreferrer">Bangladesh Forest Department ↗</a><small>Agency statement</small></td>
+<td>BD<small>BD · bn · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.bnionline.net/en" rel="noreferrer">Burma News International ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://cites.org/eng" rel="noreferrer">CITES ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://www.customs.gov.cn" rel="noreferrer">China Customs ↗</a><small>Agency statement</small></td>
+<td>CN<small>CN · zh · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in cer</td></tr>
+<tr><td><a href="https://www.daweiwatch.com" rel="noreferrer">Dawei Watch ↗</a><small>Editorial report</small></td>
+<td>Tanintharyi<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://www.facebook.com/deltanewsagency/" rel="noreferrer">Delta News Agency · Facebook ↗</a><small>Lead only</small></td>
+<td>Ayeyarwady<small>MM · my · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Manual public leads only · authorization required</td></tr>
+<tr><td><a href="https://www.dmediag.com" rel="noreferrer">Development Media Group ↗</a><small>Editorial report</small></td>
+<td>Rakhine<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://news-eleven.com" rel="noreferrer">Eleven Burmese ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://elevenmyanmar.com" rel="noreferrer">Eleven Media ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.ecd.gov.mm" rel="noreferrer">Environmental Conservation Department ↗</a><small>Agency statement</small></td>
+<td>MM<small>MM · my · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>_ssl.c:999: The handshake operation timed out</td></tr>
+<tr><td><a href="https://eia-international.org" rel="noreferrer">Environmental Investigation Agency ↗</a><small>Research publication</small></td>
+<td>GB<small>GB · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>wp: HTTP 401</td></tr>
+<tr><td><a href="https://www.fao.org" rel="noreferrer">FAO ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.facebook.com" rel="noreferrer">Facebook pages and authorized groups ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+<tr><td><a href="https://federalfmradio.com" rel="noreferrer">Federal FM ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://forestdepartment.gov.mm" rel="noreferrer">Forest Department ↗</a><small>Agency statement</small></td>
+<td>MM<small>MM · my · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>_ssl.c:999: The handshake operation timed out</td></tr>
+<tr><td><a href="https://www.frontiermyanmar.net/en/" rel="noreferrer">Frontier Myanmar ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://www.globalforestwatch.org/blog/" rel="noreferrer">Global Forest Watch ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://globalinitiative.net" rel="noreferrer">Global Initiative Against Transnational Organized Crime ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>wp: No matching archive response</td></tr>
+<tr><td><a href="https://globalwitness.org/en/" rel="noreferrer">Global Witness ↗</a><small>Research publication</small></td>
+<td>GB<small>GB · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.interpol.int" rel="noreferrer">INTERPOL ↗</a><small>Agency statement</small></td>
+<td>Global<small>Global · en · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://iucn.org" rel="noreferrer">IUCN ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.pib.gov.in" rel="noreferrer">India Press Information Bureau ↗</a><small>Agency statement</small></td>
+<td>IN<small>IN · en · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://www.sci.gov.in" rel="noreferrer">India Supreme Court ↗</a><small>Agency statement</small></td>
+<td>IN<small>IN · en · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>wp: Nonstandard archive route</td></tr>
+<tr><td><a href="https://www.instagram.com" rel="noreferrer">Instagram ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+<tr><td><a href="https://www.facebook.com/theKachinNews/" rel="noreferrer">Kachin News Group · Facebook ↗</a><small>Lead only</small></td>
+<td>Kachin<small>MM · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Manual public leads only · authorization required</td></tr>
+<tr><td><a href="https://kachinwaves.com" rel="noreferrer">Kachin Waves ↗</a><small>Editorial report</small></td>
+<td>Kachin<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>The read operation timed out</td></tr>
+<tr><td><a href="https://www.kachinlandnews.com" rel="noreferrer">Kachinland News ↗</a><small>Editorial report</small></td>
+<td>Kachin<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Rate limited (429) · manual review</td></tr>
+<tr><td><a href="https://www.khrg.org" rel="noreferrer">Karen Human Rights Group ↗</a><small>Research publication</small></td>
+<td>Kayin, Tanintharyi<small>MM · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://kicnews.org" rel="noreferrer">Karen Information Center ↗</a><small>Editorial report</small></td>
+<td>Kayin<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://karennews.org" rel="noreferrer">Karen News ↗</a><small>Editorial report</small></td>
+<td>Kayin<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://www.facebook.com/KarenNewsOrg/" rel="noreferrer">Karen News · Facebook ↗</a><small>Lead only</small></td>
+<td>Kayin<small>MM · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Manual public leads only · authorization required</td></tr>
+<tr><td><a href="https://yktnews.com" rel="noreferrer">Khit Thit Media ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1016)</td></tr>
+<tr><td><a href="https://kpl.gov.la" rel="noreferrer">Lao News Agency ↗</a><small>Agency statement</small></td>
+<td>LA<small>LA · lo · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://maun-mm.com" rel="noreferrer">Maun News ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>The read operation timed out</td></tr>
+<tr><td><a href="https://www.mekongeye.com" rel="noreferrer">Mekong Eye ↗</a><small>Editorial report</small></td>
+<td>Global<small>Global · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://eng.mizzima.com" rel="noreferrer">Mizzima ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://www.customs.gov.mm" rel="noreferrer">Myanmar Customs ↗</a><small>Agency statement</small></td>
+<td>MM<small>MM · my · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>feed: HTTP 404 / wp: Nonstandard archive route</td></tr>
+<tr><td><a href="https://www.myanmaritv.com" rel="noreferrer">Myanmar International TV ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://myanmar-now.org/en/" rel="noreferrer">Myanmar Now ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://myanmar-now.org/mm/" rel="noreferrer">Myanmar Now Burmese ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://www.mmsis.gov.mm" rel="noreferrer">Myanmar Statistical Information Service ↗</a><small>Agency statement</small></td>
+<td>MM<small>MM · en · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.narinjara.com" rel="noreferrer">Narinjara News ↗</a><small>Editorial report</small></td>
+<td>Rakhine<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.nptdc.gov.mm" rel="noreferrer">Nay Pyi Taw Development Committee ↗</a><small>Agency statement</small></td>
+<td>Naypyidaw<small>MM · my · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Connection timed out during discovery</td></tr>
+<tr><td><a href="https://newdaymyanmar.com" rel="noreferrer">New Day Myanmar ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://www.ludunwayoo.com" rel="noreferrer">People’s Spring ↗</a><small>Editorial report</small></td>
+<td>National<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://www.rfa.org/burmese/" rel="noreferrer">Radio Free Asia ↗</a><small>Editorial report</small></td>
+<td>US<small>US · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots policy unavailable</td></tr>
+<tr><td><a href="https://www.reddit.com" rel="noreferrer">Reddit ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+<tr><td><a href="https://www.reuters.com" rel="noreferrer">Reuters ↗</a><small>Editorial report</small></td>
+<td>GB<small>GB · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Robots exclusion</td></tr>
+<tr><td><a href="https://burmese.shannews.org" rel="noreferrer">SHAN Burmese ↗</a><small>Editorial report</small></td>
+<td>Shan<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Access denied (403) · manual review</td></tr>
+<tr><td><a href="https://english.shannews.org" rel="noreferrer">Shan Herald Agency for News ↗</a><small>Editorial report</small></td>
+<td>Shan<small>MM · en · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://shanhumanrights.org" rel="noreferrer">Shan Human Rights Foundation ↗</a><small>Research publication</small></td>
+<td>Shan<small>MM · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://burmese.shanhumanrights.org" rel="noreferrer">Shan Human Rights Foundation Burmese ↗</a><small>Research publication</small></td>
+<td>Shan<small>MM · my · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://www.traffic.org" rel="noreferrer">TRAFFIC ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 401</td></tr>
+<tr><td><a href="https://www.tachileik.net" rel="noreferrer">Tachileik News Agency ↗</a><small>Editorial report</small></td>
+<td>Shan<small>MM · my · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>DNS lookup failed during discovery</td></tr>
+<tr><td><a href="https://telegram.org" rel="noreferrer">Telegram public channels ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+<tr><td><a href="https://www.thaipbs.or.th" rel="noreferrer">Thai PBS ↗</a><small>Editorial report</small></td>
+<td>TH<small>TH · th · News</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.pcd.go.th" rel="noreferrer">Thailand Pollution Control Department ↗</a><small>Agency statement</small></td>
+<td>TH<small>TH · th · Official</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>_ssl.c:999: The handshake operation timed out</td></tr>
+<tr><td><a href="https://www.tiktok.com" rel="noreferrer">TikTok ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+<tr><td><a href="https://www.unep.org" rel="noreferrer">UNEP ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Unapproved origin</td></tr>
+<tr><td><a href="https://www.unodc.org" rel="noreferrer">UNODC ↗</a><small>Research publication</small></td>
+<td>Global<small>Global · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://www.worldwildlife.org" rel="noreferrer">WWF ↗</a><small>Research publication</small></td>
+<td>US<small>US · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>HTTP 403</td></tr>
+<tr><td><a href="https://weibo.com" rel="noreferrer">Weibo ↗</a><small>Lead only</small></td>
+<td>CN<small>CN · zh · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+<tr><td><a href="https://www.wcs.org" rel="noreferrer">Wildlife Conservation Society ↗</a><small>Research publication</small></td>
+<td>US<small>US · en · Research</small></td>
+<td> —</td>
+<td>Inactive</td>
+<td>—</td>
+<td>0</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>No feed advertised in page metadata</td></tr>
+<tr><td><a href="https://x.com" rel="noreferrer">X ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+<tr><td><a href="https://www.youtube.com" rel="noreferrer">YouTube ↗</a><small>Lead only</small></td>
+<td>Global<small>Global · multi · Social</small></td>
+<td>Manual </td>
+<td>Lead only</td>
+<td>—</td>
+<td>—</td><td class="role-counts"><span>Unclassified · 0</span><span>Primary source · 0</span><span>Secondary source · 0</span><span>Other source · 0</span></td><td>Permission and platform review required</td></tr>
+
+</tbody></table></div></section>
+<section class="card"><div class="head"><h2>Archive coverage by publication year</h2></div>
+<div class="scroll"><table><tr><th>Year</th><th>Source</th><th>Articles</th></tr><tr><td>2026</td><td>Ayeyarwaddy Times</td><td>1</td></tr><tr><td>2026</td><td>Democratic Voice of Burma</td><td>1</td></tr><tr><td>2026</td><td>Kantarawaddy Times</td><td>1</td></tr><tr><td>2026</td><td>Zalen Media</td><td>1</td></tr><tr><td>2025</td><td>Mongabay</td><td>2</td></tr><tr><td>2023</td><td>Ayeyarwaddy Times</td><td>2</td></tr><tr><td>2023</td><td>Kachin News Group</td><td>1</td></tr><tr><td>2023</td><td>Network Media Group</td><td>2</td></tr><tr><td>2022</td><td>Global New Light of Myanmar</td><td>2</td></tr><tr><td>2022</td><td>Kantarawaddy Times</td><td>1</td></tr><tr><td>2022</td><td>Mongabay</td><td>3</td></tr><tr><td>2022</td><td>Myaelatt Athan English</td><td>1</td></tr><tr><td>2022</td><td>Zalen Media</td><td>1</td></tr><tr><td>2021</td><td>Global New Light of Myanmar</td><td>1</td></tr><tr><td>2021</td><td>Mongabay</td><td>4</td></tr><tr><td>2021</td><td>The Irrawaddy</td><td>2</td></tr><tr><td>2021</td><td>Zalen Media</td><td>1</td></tr><tr><td>2020</td><td>Mongabay</td><td>1</td></tr><tr><td>2020</td><td>The Irrawaddy</td><td>2</td></tr><tr><td>2019</td><td>Kantarawaddy Times</td><td>1</td></tr><tr><td>2019</td><td>Mongabay</td><td>2</td></tr><tr><td>2019</td><td>Myitkyina Journal</td><td>1</td></tr><tr><td>2019</td><td>The Irrawaddy</td><td>1</td></tr><tr><td>2018</td><td>Mongabay</td><td>1</td></tr><tr><td>2018</td><td>The Irrawaddy</td><td>5</td></tr><tr><td>2017</td><td>Mongabay</td><td>4</td></tr><tr><td>2017</td><td>The Irrawaddy</td><td>7</td></tr><tr><td>2016</td><td>Democratic Voice of Burma</td><td>2</td></tr><tr><td>2016</td><td>Mongabay</td><td>4</td></tr><tr><td>2016</td><td>The Irrawaddy</td><td>1</td></tr><tr><td>2015</td><td>Democratic Voice of Burma</td><td>1</td></tr><tr><td>2015</td><td>Mongabay</td><td>3</td></tr><tr><td>2015</td><td>The Irrawaddy</td><td>4</td></tr></table></div></section>
+
+
+<script id="charts" type="application/json">""</script>
+
+<footer>Myanmar Environmental Crime Watch <span>Public snapshot · unreviewed records are hidden · 2026-12-23 00:08 MMT</span></footer>
+</main>
+</div>
+
+</body></html>

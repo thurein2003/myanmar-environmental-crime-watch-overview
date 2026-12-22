@@ -1,0 +1,174 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wildlife · Myanmar Environmental Crime Watch</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="wildlife">
+
+<a class="skip" href="#main">Skip navigation</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>Myanmar<span>Environmental<br>Crime Watch</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/overview/"><i data-lucide="layout-dashboard"></i>Overview</a>
+<a  href="/myanmar-environmental-crime-watch-overview/timber/"><i data-lucide="trees"></i>Timber</a><a aria-current="page" href="/myanmar-environmental-crime-watch-overview/wildlife/"><i data-lucide="paw-print"></i>Wildlife</a>
+<a  href="/myanmar-environmental-crime-watch-overview/gallery/"><i data-lucide="images"></i>Tree photos</a>
+<small>Research</small>
+<a  href="/myanmar-environmental-crime-watch-overview/news/"><i data-lucide="newspaper"></i>News feed</a><a  href="/myanmar-environmental-crime-watch-overview/map/"><i data-lucide="map"></i>Incident map</a><a  href="/myanmar-environmental-crime-watch-overview/analytics/"><i data-lucide="chart-no-axes-column"></i>Analytics</a><a  href="/myanmar-environmental-crime-watch-overview/explorer/"><i data-lucide="database"></i>Data explorer</a>
+<small>Workspace</small>
+<a  href="/myanmar-environmental-crime-watch-overview/sources/"><i data-lucide="radio-tower"></i>Sources</a><a  href="/myanmar-environmental-crime-watch-overview/about/"><i data-lucide="book-open"></i>Methodology</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>Guest</strong><span>Read only</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="Menu" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> Public read-only view</div>
+<form action="/myanmar-environmental-crime-watch-overview/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="Search all reports" placeholder="Search reports…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/my/wildlife/"><button type="submit" class="plain"><i data-lucide="languages"></i>မြန်မာ</button></form>
+<button class="plain" aria-label="Switch color theme" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{}</script>
+
+
+<div class="pagehead"><div>
+<h1>Wildlife</h1>
+<p>15 articles · 15 incident candidates · 0 verified</p>
+</div>
+</div>
+
+<section class="status-summary" aria-label="Visible review status">
+<span>Visible review status</span>
+<span class="status Unverified">Unverified <b>0</b></span><span class="status Reported">Reported <b>15</b></span><span class="status Corroborated">Corroborated <b>0</b></span><span class="status Verified">Verified <b>0</b></span><span class="status Disputed">Disputed <b>0</b></span>
+
+<p>Reported means a reviewer checked that the linked source supports the attributed account. Verified requires a lead reviewer to check primary evidence. Neither status establishes criminal liability.</p>
+</section>
+
+
+
+<form class="filters card">
+<input type="search" name="q" aria-label="Search" placeholder="Keywords or resource" value="">
+
+
+<select name="region" aria-label="Region"><option value="">All regions</option><option value="Rakhine" >Rakhine</option><option value="Chin" >Chin</option><option value="Kachin" >Kachin</option><option value="Sagaing" >Sagaing</option><option value="Shan" >Shan</option><option value="Kayah" >Kayah</option><option value="Naypyidaw" >Naypyidaw</option><option value="Kayin" >Kayin</option><option value="Mon" >Mon</option><option value="Tanintharyi" >Tanintharyi</option><option value="Ayeyarwady" >Ayeyarwady</option><option value="Yangon" >Yangon</option><option value="Bago" >Bago</option><option value="Magway" >Magway</option><option value="Mandalay" >Mandalay</option></select>
+<details class="more-filters" ><summary>More filters</summary><div class="extra-filters">
+<select name="status" aria-label="Verification"><option value="">All statuses</option><option value="Unverified" >Unverified</option><option value="Reported" >Reported</option><option value="Corroborated" >Corroborated</option><option value="Verified" >Verified</option><option value="Disputed" >Disputed</option></select>
+<select name="source" aria-label="Publisher"><option value="">All publishers</option><option >Ayeyarwaddy Times</option><option >Democratic Voice of Burma</option><option >Global New Light of Myanmar</option><option >Kachin News Group</option><option >Kantarawaddy Times</option><option >Mongabay</option><option >Myaelatt Athan English</option><option >Myitkyina Journal</option><option >Network Media Group</option><option >The Irrawaddy</option><option >Zalen Media</option></select>
+<select name="evidence_type" aria-label="Source type">
+<option value="">All source types</option>
+<option value="unclassified" >Unclassified</option><option value="primary" >Primary source</option><option value="secondary" >Secondary source</option><option value="other" >Other source</option>
+</select>
+<select name="language" aria-label="Language"><option value="">All languages</option><option value="en" >en</option><option value="my" >my</option></select>
+<label>From <input name="from" type="date" value=""></label><label>To <input name="to" type="date" value=""></label>
+<select name="sort" aria-label="Sort"><option value="-published">Latest first</option><option value="published">Oldest first</option><option value="category__name">Category</option><option value="status">Status</option><option value="-collected">Recently added</option><option value="location__name">Region</option></select>
+</div></details>
+
+<button>Apply filters</button><a href="/myanmar-environmental-crime-watch-overview/wildlife/">Reset</a></form>
+
+
+<section class="card reference"><img src="/myanmar-environmental-crime-watch-overview/static/asian-elephant.jpg" alt="Asian elephant, reference photograph from Sri Lanka">
+<div class="inner"><h2>Asian elephant · အာရှဆင်</h2>
+<p><em>Elephas maximus</em> · <a href="https://www.worldwildlife.org/species/elephant/asian-elephant/" rel="noreferrer">Endangered · WWF ↗</a></p>
+<p>Reference species only. Generic elephant reports remain unclassified at species level.</p>
+<small><a href="https://commons.wikimedia.org/wiki/File:Elephant_Sri_Lanka.jpg" rel="noreferrer">Photograph by Minilenami</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></div></section>
+<section class="card"><div class="head"><h2>Reported resources</h2><span>0 seizure mentions</span></div><div class="inner">
+<p>No comparable quantities extracted. Missing measurements are excluded.</p>
+<p>Elephant · ဆင် · Species unresolved </p></div></section>
+
+<div class="grid"><section class="card chart"><div class="head"><h2>Publication year</h2></div><div class="plot"><canvas data-chart="Publication year" aria-label="Publication year"></canvas></div><details class="numbers"><summary>View values</summary><p>2016 · 1</p><p>2017 · 5</p><p>2018 · 4</p><p>2022 · 2</p><p>2023 · 2</p><p>2026 · 1</p></details></section><section class="card chart"><div class="head"><h2>Categories</h2></div><div class="plot"><canvas data-chart="Categories" aria-label="Categories"></canvas></div><details class="numbers"><summary>View values</summary><p>Wildlife · 15</p></details></section><section class="card chart"><div class="head"><h2>States and regions</h2></div><div class="plot"><canvas data-chart="States and regions" aria-label="States and regions"></canvas></div><details class="numbers"><summary>View values</summary><p>Unassigned · 9</p><p>Ayeyarwady · 2</p><p>Yangon · 2</p><p>Mandalay · 1</p><p>Bago · 1</p></details></section><section class="card chart"><div class="head"><h2>Review status</h2></div><div class="plot"><canvas data-chart="Review status" aria-label="Review status"></canvas></div><details class="numbers"><summary>View values</summary><p>Reported · 15</p></details></section><section class="card chart"><div class="head"><h2>Reporting timeline</h2></div><div class="plot"><canvas data-chart="Reporting timeline" aria-label="Reporting timeline"></canvas></div><details class="numbers"><summary>View values</summary><p>2016-06 · 1</p><p>2017-01 · 1</p><p>2017-05 · 1</p><p>2017-06 · 2</p><p>2017-11 · 1</p><p>2018-02 · 1</p><p>2018-03 · 1</p><p>2018-10 · 1</p><p>2018-12 · 1</p><p>2022-04 · 1</p><p>2022-07 · 1</p><p>2023-05 · 2</p><p>2026-10 · 1</p></details></section><section class="card chart"><div class="head"><h2>Articles by year</h2></div><div class="plot"><canvas data-chart="Articles by year" aria-label="Articles by year"></canvas></div><details class="numbers"><summary>View values</summary><p>2016 · 1</p><p>2017 · 5</p><p>2018 · 4</p><p>2022 · 2</p><p>2023 · 2</p><p>2026 · 1</p></details></section><section class="card chart"><div class="head"><h2>Articles by publisher</h2></div><div class="plot"><canvas data-chart="Articles by publisher" aria-label="Articles by publisher"></canvas></div><details class="numbers"><summary>View values</summary><p>The Irrawaddy · 8</p><p>Mongabay · 3</p><p>Zalen Media · 1</p><p>Network Media Group · 1</p><p>Ayeyarwaddy Times · 1</p><p>Democratic Voice of Burma · 1</p></details></section><section class="card chart"><div class="head"><h2>Wildlife mentions</h2></div><div class="plot"><canvas data-chart="Wildlife mentions" aria-label="Wildlife mentions"></canvas></div><details class="numbers"><summary>View values</summary><p>Elephant · 9</p></details></section></div>
+
+
+<section class="card"><div class="head"><h2>Reports</h2><span>15 candidates</span></div>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/7e4b8da8-4fe1-4191-994f-98492beac325/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>7 Oct 2026</span></div>
+<strong>Wildlife report · Zalen Media</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Zalen Media <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/fac28278-e0bd-42d9-b96f-44fbf58f74eb/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>29 May 2023</span></div>
+<strong>Wildlife report · Network Media Group</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Network Media Group · Mandalay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/bc26293c-34f8-42b9-b7a9-2e067fb30fee/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>25 May 2023</span></div>
+<strong>Wildlife report · Ayeyarwaddy Times</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Ayeyarwaddy Times · Ayeyarwady <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/caa97bf2-70f1-41a8-8c79-2303c760415e/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>7 Jul 2022</span></div>
+<strong>Myanmar wildlife trade remains opaque, despite focus on border hubs</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/07b79545-0bc1-42aa-8d4b-8fdc135caf75/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>4 Apr 2022</span></div>
+<strong>‘A risky business’: Online illegal wildlife trade continues to soar in Myanmar</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/e4a9d50f-4f9b-4455-b52e-8135115f06f1/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>3 Dec 2018</span></div>
+<strong>Yangon Strives to Rid City of Illegal Wildlife Trade</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy · Yangon <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/2a9d0747-26fd-45f5-ac01-95e72bf5afe3/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>9 Oct 2018</span></div>
+<strong>Crackdown on Illegal Wildlife Trade Focuses on Yangon</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy · Yangon <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/364433a6-4913-464a-a442-f68224477695/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>12 Mar 2018</span></div>
+<strong>Police Arrest Elephant Poaching Ring in Irrawaddy Region</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy · Ayeyarwady <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/f99f3edc-17ed-4e0e-ae37-de56d485147a/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>20 Feb 2018</span></div>
+<strong>10-Year Plan Aims to Save Myanmar’s Wild Elephants from Poachers</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/fdfb0b46-a063-47bf-8b24-7c0b200368bf/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>2 Nov 2017</span></div>
+<strong>Campaign Targets Myanmar Elephant Poaching</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/6572db78-764b-4a61-bac5-537ec228f735/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>7 Jun 2017</span></div>
+<strong>Demand for Elephant Skin Driving up Poaching in Burma</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/4c29edbd-c8a8-4a7c-8de2-fe45238c3a6a/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>6 Jun 2017</span></div>
+<strong>Demand for elephant skin driving up poaching in Myanmar (warning: graphic images)</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+</section>
+
+
+<div class="pager"> Page 1 / 2 <a href="/myanmar-environmental-crime-watch-overview/wildlife/?&amp;page=2">Next →</a></div>
+
+<script id="charts" type="application/json">{"Publication year": {"2016": 1, "2017": 5, "2018": 4, "2022": 2, "2023": 2, "2026": 1}, "Categories": {"Wildlife": 15}, "States and regions": {"Unassigned": 9, "Ayeyarwady": 2, "Yangon": 2, "Mandalay": 1, "Bago": 1}, "Review status": {"Reported": 15}, "Reporting timeline": {"2016-06": 1, "2017-01": 1, "2017-05": 1, "2017-06": 2, "2017-11": 1, "2018-02": 1, "2018-03": 1, "2018-10": 1, "2018-12": 1, "2022-04": 1, "2022-07": 1, "2023-05": 2, "2026-10": 1}, "Articles by year": {"2016": 1, "2017": 5, "2018": 4, "2022": 2, "2023": 2, "2026": 1}, "Articles by publisher": {"The Irrawaddy": 8, "Mongabay": 3, "Zalen Media": 1, "Network Media Group": 1, "Ayeyarwaddy Times": 1, "Democratic Voice of Burma": 1}, "Wildlife mentions": {"Elephant": 9}}</script>
+
+<footer>Myanmar Environmental Crime Watch <span>Public snapshot · unreviewed records are hidden · 2026-12-23 00:08 MMT</span></footer>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,95 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data explorer · Myanmar Environmental Crime Watch</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="explorer">
+
+<a class="skip" href="#main">Skip navigation</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>Myanmar<span>Environmental<br>Crime Watch</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/overview/"><i data-lucide="layout-dashboard"></i>Overview</a>
+<a  href="/myanmar-environmental-crime-watch-overview/timber/"><i data-lucide="trees"></i>Timber</a><a  href="/myanmar-environmental-crime-watch-overview/wildlife/"><i data-lucide="paw-print"></i>Wildlife</a>
+<a  href="/myanmar-environmental-crime-watch-overview/gallery/"><i data-lucide="images"></i>Tree photos</a>
+<small>Research</small>
+<a  href="/myanmar-environmental-crime-watch-overview/news/"><i data-lucide="newspaper"></i>News feed</a><a  href="/myanmar-environmental-crime-watch-overview/map/"><i data-lucide="map"></i>Incident map</a><a  href="/myanmar-environmental-crime-watch-overview/analytics/"><i data-lucide="chart-no-axes-column"></i>Analytics</a><a aria-current="page" href="/myanmar-environmental-crime-watch-overview/explorer/"><i data-lucide="database"></i>Data explorer</a>
+<small>Workspace</small>
+<a  href="/myanmar-environmental-crime-watch-overview/sources/"><i data-lucide="radio-tower"></i>Sources</a><a  href="/myanmar-environmental-crime-watch-overview/about/"><i data-lucide="book-open"></i>Methodology</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>Guest</strong><span>Read only</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="Menu" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> Public read-only view</div>
+<form action="/myanmar-environmental-crime-watch-overview/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="Search all reports" placeholder="Search reports…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/my/explorer/"><button type="submit" class="plain"><i data-lucide="languages"></i>မြန်မာ</button></form>
+<button class="plain" aria-label="Switch color theme" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{}</script>
+
+
+<div class="pagehead"><div>
+<h1>Data explorer</h1>
+<p>67 articles · 67 incident candidates · 0 verified</p>
+</div>
+</div>
+
+<section class="status-summary" aria-label="Visible review status">
+<span>Visible review status</span>
+<span class="status Unverified">Unverified <b>0</b></span><span class="status Reported">Reported <b>67</b></span><span class="status Corroborated">Corroborated <b>0</b></span><span class="status Verified">Verified <b>0</b></span><span class="status Disputed">Disputed <b>0</b></span>
+
+<p>Reported means a reviewer checked that the linked source supports the attributed account. Verified requires a lead reviewer to check primary evidence. Neither status establishes criminal liability.</p>
+</section>
+
+
+
+<form class="filters card">
+<input type="search" name="q" aria-label="Search" placeholder="Keywords or resource" value="">
+<select name="category" aria-label="Category"><option value="">All categories</option><option value="timber" >Timber</option><option value="wildlife" >Wildlife</option></select>
+<select aria-label="Tree or wood group" name="tree"><option value="">All trees & wood groups</option><option value="teak" >Teak · ကျွန်း</option><option value="padauk" >Padauk · ပိတောက်</option><option value="tamalan" >Tamalan · တမလန်း</option><option value="pyinkado" >Pyinkado · ပျဉ်းကတိုး</option><option value="yemane" >Yemane · ယမနေ</option><option value="pyinma" >Pyinma · ပျဉ်းမ</option><option value="kanyin" >Kanyin · ကညင်</option><option value="rosewood" >Rosewood</option><option value="ironwood" >Ironwood</option><option value="hardwood" >Hardwood · သစ်မာ</option><option value="mangrove" >Mangrove · ဒီရေတော</option><option value="unknown" >Tree unspecified</option><option value="mixed" >Mixed timber</option></select>
+<select aria-label="Wood form" name="wood_form"><option value="">All wood forms</option><option value="logs" >Logs</option><option value="sawn" >Sawn wood</option><option value="veneer" >Veneer</option><option value="plywood" >Plywood</option><option value="charcoal" >Charcoal</option><option value="fuelwood" >Fuelwood</option><option value="standing" >Standing trees</option><option value="finished" >Finished products</option></select>
+<select name="region" aria-label="Region"><option value="">All regions</option><option value="Rakhine" >Rakhine</option><option value="Chin" >Chin</option><option value="Kachin" >Kachin</option><option value="Sagaing" >Sagaing</option><option value="Shan" >Shan</option><option value="Kayah" >Kayah</option><option value="Naypyidaw" >Naypyidaw</option><option value="Kayin" >Kayin</option><option value="Mon" >Mon</option><option value="Tanintharyi" >Tanintharyi</option><option value="Ayeyarwady" >Ayeyarwady</option><option value="Yangon" >Yangon</option><option value="Bago" >Bago</option><option value="Magway" >Magway</option><option value="Mandalay" >Mandalay</option></select>
+<details class="more-filters" ><summary>More filters</summary><div class="extra-filters">
+<select name="status" aria-label="Verification"><option value="">All statuses</option><option value="Unverified" >Unverified</option><option value="Reported" >Reported</option><option value="Corroborated" >Corroborated</option><option value="Verified" >Verified</option><option value="Disputed" >Disputed</option></select>
+<select name="source" aria-label="Publisher"><option value="">All publishers</option><option >Ayeyarwaddy Times</option><option >Democratic Voice of Burma</option><option >Global New Light of Myanmar</option><option >Kachin News Group</option><option >Kantarawaddy Times</option><option >Mongabay</option><option >Myaelatt Athan English</option><option >Myitkyina Journal</option><option >Network Media Group</option><option >The Irrawaddy</option><option >Zalen Media</option></select>
+<select name="evidence_type" aria-label="Source type">
+<option value="">All source types</option>
+<option value="unclassified" >Unclassified</option><option value="primary" >Primary source</option><option value="secondary" >Secondary source</option><option value="other" >Other source</option>
+</select>
+<select name="language" aria-label="Language"><option value="">All languages</option><option value="en" >en</option><option value="my" >my</option></select>
+<label>From <input name="from" type="date" value=""></label><label>To <input name="to" type="date" value=""></label>
+<select name="sort" aria-label="Sort"><option value="-published">Latest first</option><option value="published">Oldest first</option><option value="category__name">Category</option><option value="status">Status</option><option value="-collected">Recently added</option><option value="location__name">Region</option></select>
+</div></details>
+<details><summary>Columns</summary><div class="choices"><label><input type="checkbox" name="column" value="id" checked>id</label><label><input type="checkbox" name="column" value="category" checked>category</label><label><input type="checkbox" name="column" value="published" checked>published</label><label><input type="checkbox" name="column" value="incident_date" checked>incident_date</label><label><input type="checkbox" name="column" value="region" checked>region</label><label><input type="checkbox" name="column" value="resource" checked>resource</label><label><input type="checkbox" name="column" value="status" checked>status</label><label><input type="checkbox" name="column" value="sources" checked>sources</label><label><input type="checkbox" name="column" value="quantity" >quantity</label><label><input type="checkbox" name="column" value="unit" >unit</label><label><input type="checkbox" name="column" value="language" >language</label><label><input type="checkbox" name="column" value="collected" >collected</label><label><input type="checkbox" name="column" value="longitude" >longitude</label><label><input type="checkbox" name="column" value="latitude" >latitude</label><label><input type="checkbox" name="column" value="enforcement" >enforcement</label><label><input type="checkbox" name="column" value="currency" >currency</label><label><input type="checkbox" name="column" value="seizure_value" >seizure_value</label><label><input type="checkbox" name="column" value="timber_names" >timber_names</label><label><input type="checkbox" name="column" value="timber_burmese" >timber_burmese</label><label><input type="checkbox" name="column" value="timber_botanical_reference" >timber_botanical_reference</label><label><input type="checkbox" name="column" value="timber_forms" >timber_forms</label><label><input type="checkbox" name="column" value="timber_evidence" >timber_evidence</label><label><input type="checkbox" name="column" value="timber_items" >timber_items</label><label><input type="checkbox" name="column" value="source_types" >source_types</label></div></details>
+<button>Apply filters</button><a href="/myanmar-environmental-crime-watch-overview/explorer/">Reset</a></form>
+
+
+
+
+
+
+<section class="card"><div class="head"><h2>Incident records</h2><div class="line"><a href="/myanmar-environmental-crime-watch-overview/explorer/?&amp;format=csv">CSV</a><a href="/myanmar-environmental-crime-watch-overview/explorer/?&amp;format=xlsx">XLSX</a><a href="/myanmar-environmental-crime-watch-overview/explorer/?&amp;format=json">JSON</a><a href="/myanmar-environmental-crime-watch-overview/explorer/?&amp;format=geojson">GEOJSON</a></div></div>
+<div class="scroll"><table><tr><th>id</th><th>category</th><th>published</th><th>incident_date</th><th>region</th><th>resource</th><th>status</th><th>sources</th></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/2a9d0747-26fd-45f5-ac01-95e72bf5afe3/">2a9d0747-26fd-45f5-ac01-95e72bf5afe3</a></td><td>Wildlife</td><td>Oct. 9, 2018</td><td>—</td><td>Yangon</td><td>—</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/c25a02b6-548e-4f4b-88bb-075511d2b7ef/">c25a02b6-548e-4f4b-88bb-075511d2b7ef</a></td><td>Timber</td><td>July 30, 2018</td><td>—</td><td>—</td><td>—</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/177ccb72-a0bb-4247-898a-1a24fbeefbef/">177ccb72-a0bb-4247-898a-1a24fbeefbef</a></td><td>Timber</td><td>April 3, 2018</td><td>—</td><td>Rakhine</td><td>Teak</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/364433a6-4913-464a-a442-f68224477695/">364433a6-4913-464a-a442-f68224477695</a></td><td>Wildlife</td><td>March 12, 2018</td><td>—</td><td>Ayeyarwady</td><td>Elephant</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/f99f3edc-17ed-4e0e-ae37-de56d485147a/">f99f3edc-17ed-4e0e-ae37-de56d485147a</a></td><td>Wildlife</td><td>Feb. 20, 2018</td><td>—</td><td>—</td><td>Elephant</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/fdfb0b46-a063-47bf-8b24-7c0b200368bf/">fdfb0b46-a063-47bf-8b24-7c0b200368bf</a></td><td>Wildlife</td><td>Nov. 2, 2017</td><td>—</td><td>—</td><td>Elephant</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/5ae33a93-7454-4406-9122-ef970efac760/">5ae33a93-7454-4406-9122-ef970efac760</a></td><td>Timber</td><td>Nov. 1, 2017</td><td>—</td><td>—</td><td>—</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/6572db78-764b-4a61-bac5-537ec228f735/">6572db78-764b-4a61-bac5-537ec228f735</a></td><td>Wildlife</td><td>June 7, 2017</td><td>—</td><td>—</td><td>Elephant</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/4c29edbd-c8a8-4a7c-8de2-fe45238c3a6a/">4c29edbd-c8a8-4a7c-8de2-fe45238c3a6a</a></td><td>Wildlife</td><td>June 6, 2017</td><td>—</td><td>—</td><td>Elephant</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/c6216455-f8ed-4e8a-9533-e6fce37bfef8/">c6216455-f8ed-4e8a-9533-e6fce37bfef8</a></td><td>Timber</td><td>May 19, 2017</td><td>—</td><td>Mandalay</td><td>—</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/da257fb9-6b90-49b6-a6cf-284a189eaad8/">da257fb9-6b90-49b6-a6cf-284a189eaad8</a></td><td>Wildlife</td><td>May 10, 2017</td><td>—</td><td>Bago</td><td>Elephant</td><td>Reported</td><td>1</td></tr><tr><td><a href="/myanmar-environmental-crime-watch-overview/incident/71f11c28-4a0f-4274-8642-6737ddd6e6c6/">71f11c28-4a0f-4274-8642-6737ddd6e6c6</a></td><td>Timber</td><td>May 8, 2017</td><td>—</td><td>—</td><td>—</td><td>Reported</td><td>1</td></tr></table></div><div class="foot">Exports omit titles, links and precise locations. <a href="/myanmar-environmental-crime-watch-overview/about/">Data dictionary</a></div></section>
+
+
+<div class="pager"><a href="/myanmar-environmental-crime-watch-overview/explorer/?&amp;page=3">← Previous</a> Page 4 / 6 <a href="/myanmar-environmental-crime-watch-overview/explorer/?&amp;page=5">Next →</a></div>
+
+<script id="charts" type="application/json">{"Publication year": {"2015": 8, "2016": 7, "2017": 11, "2018": 6, "2019": 5, "2020": 3, "2021": 8, "2022": 8, "2023": 5, "2025": 2, "2026": 4}, "Categories": {"Timber": 52, "Wildlife": 15}, "States and regions": {"Unassigned": 46, "Ayeyarwady": 4, "Kayah": 3, "Bago": 3, "Kachin": 3, "Mandalay": 2, "Yangon": 2, "Sagaing": 1, "Magway": 1, "Tanintharyi": 1, "Rakhine": 1}, "Review status": {"Reported": 67}, "Reporting timeline": {"2015-01": 3, "2015-03": 1, "2015-07": 1, "2015-09": 2, "2015-12": 1, "2016-03": 1, "2016-06": 1, "2016-09": 3, "2016-11": 1, "2016-12": 1, "2017-01": 1, "2017-02": 1, "2017-04": 1, "2017-05": 4, "2017-06": 2, "2017-11": 2, "2018-02": 1, "2018-03": 1, "2018-04": 1, "2018-07": 1, "2018-10": 1, "2018-12": 1, "2019-03": 1, "2019-04": 2, "2019-06": 1, "2019-11": 1, "2020-04": 1, "2020-05": 1, "2020-06": 1, "2021-02": 1, "2021-03": 1, "2021-05": 2, "2021-06": 1, "2021-07": 1, "2021-08": 1, "2021-09": 1, "2022-01": 1, "2022-02": 1, "2022-04": 1, "2022-05": 1, "2022-06": 2, "2022-07": 1, "2022-08": 1, "2023-02": 1, "2023-05": 2, "2023-07": 2, "2025-02": 1, "2025-09": 1, "2026-05": 2, "2026-08": 1, "2026-10": 1}, "Articles by year": {"2015": 8, "2016": 7, "2017": 11, "2018": 6, "2019": 5, "2020": 3, "2021": 8, "2022": 8, "2023": 5, "2025": 2, "2026": 4}, "Articles by publisher": {"Mongabay": 24, "The Irrawaddy": 22, "Democratic Voice of Burma": 4, "Zalen Media": 3, "Kantarawaddy Times": 3, "Ayeyarwaddy Times": 3, "Global New Light of Myanmar": 3, "Network Media Group": 2, "Kachin News Group": 1, "Myaelatt Athan English": 1, "Myitkyina Journal": 1}, "Wildlife mentions": {"Elephant": 9}}</script>
+
+<footer>Myanmar Environmental Crime Watch <span>Public snapshot · unreviewed records are hidden · 2026-12-23 00:08 MMT</span></footer>
+</main>
+</div>
+
+</body></html>

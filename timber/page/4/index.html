@@ -1,0 +1,369 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timber · Myanmar Environmental Crime Watch</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="timber">
+
+<a class="skip" href="#main">Skip navigation</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>Myanmar<span>Environmental<br>Crime Watch</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/overview/"><i data-lucide="layout-dashboard"></i>Overview</a>
+<a aria-current="page" href="/myanmar-environmental-crime-watch-overview/timber/"><i data-lucide="trees"></i>Timber</a><a  href="/myanmar-environmental-crime-watch-overview/wildlife/"><i data-lucide="paw-print"></i>Wildlife</a>
+<a  href="/myanmar-environmental-crime-watch-overview/gallery/"><i data-lucide="images"></i>Tree photos</a>
+<small>Research</small>
+<a  href="/myanmar-environmental-crime-watch-overview/news/"><i data-lucide="newspaper"></i>News feed</a><a  href="/myanmar-environmental-crime-watch-overview/map/"><i data-lucide="map"></i>Incident map</a><a  href="/myanmar-environmental-crime-watch-overview/analytics/"><i data-lucide="chart-no-axes-column"></i>Analytics</a><a  href="/myanmar-environmental-crime-watch-overview/explorer/"><i data-lucide="database"></i>Data explorer</a>
+<small>Workspace</small>
+<a  href="/myanmar-environmental-crime-watch-overview/sources/"><i data-lucide="radio-tower"></i>Sources</a><a  href="/myanmar-environmental-crime-watch-overview/about/"><i data-lucide="book-open"></i>Methodology</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>Guest</strong><span>Read only</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="Menu" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> Public read-only view</div>
+<form action="/myanmar-environmental-crime-watch-overview/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="Search all reports" placeholder="Search reports…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/my/timber/"><button type="submit" class="plain"><i data-lucide="languages"></i>မြန်မာ</button></form>
+<button class="plain" aria-label="Switch color theme" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{}</script>
+
+
+<div class="pagehead"><div>
+<h1>Timber</h1>
+<p>52 articles · 52 incident candidates · 0 verified</p>
+</div>
+<a class="btn secondary" href="/myanmar-environmental-crime-watch-overview/explorer/?category=timber&amp;column=id&amp;column=published&amp;column=region&amp;column=timber_names&amp;column=timber_burmese&amp;column=timber_botanical_reference&amp;column=timber_forms&amp;column=timber_evidence&amp;column=timber_items&amp;column=status&amp;column=sources"><i data-lucide="download"></i> Timber data</a></div>
+
+<section class="status-summary" aria-label="Visible review status">
+<span>Visible review status</span>
+<span class="status Unverified">Unverified <b>0</b></span><span class="status Reported">Reported <b>52</b></span><span class="status Corroborated">Corroborated <b>0</b></span><span class="status Verified">Verified <b>0</b></span><span class="status Disputed">Disputed <b>0</b></span>
+
+<p>Reported means a reviewer checked that the linked source supports the attributed account. Verified requires a lead reviewer to check primary evidence. Neither status establishes criminal liability.</p>
+</section>
+
+
+
+<form class="filters card">
+<input type="search" name="q" aria-label="Search" placeholder="Keywords or resource" value="">
+
+<select aria-label="Tree or wood group" name="tree"><option value="">All trees & wood groups</option><option value="teak" >Teak · ကျွန်း</option><option value="padauk" >Padauk · ပိတောက်</option><option value="tamalan" >Tamalan · တမလန်း</option><option value="pyinkado" >Pyinkado · ပျဉ်းကတိုး</option><option value="yemane" >Yemane · ယမနေ</option><option value="pyinma" >Pyinma · ပျဉ်းမ</option><option value="kanyin" >Kanyin · ကညင်</option><option value="rosewood" >Rosewood</option><option value="ironwood" >Ironwood</option><option value="hardwood" >Hardwood · သစ်မာ</option><option value="mangrove" >Mangrove · ဒီရေတော</option><option value="unknown" >Tree unspecified</option><option value="mixed" >Mixed timber</option></select>
+<select aria-label="Wood form" name="wood_form"><option value="">All wood forms</option><option value="logs" >Logs</option><option value="sawn" >Sawn wood</option><option value="veneer" >Veneer</option><option value="plywood" >Plywood</option><option value="charcoal" >Charcoal</option><option value="fuelwood" >Fuelwood</option><option value="standing" >Standing trees</option><option value="finished" >Finished products</option></select>
+<select name="region" aria-label="Region"><option value="">All regions</option><option value="Rakhine" >Rakhine</option><option value="Chin" >Chin</option><option value="Kachin" >Kachin</option><option value="Sagaing" >Sagaing</option><option value="Shan" >Shan</option><option value="Kayah" >Kayah</option><option value="Naypyidaw" >Naypyidaw</option><option value="Kayin" >Kayin</option><option value="Mon" >Mon</option><option value="Tanintharyi" >Tanintharyi</option><option value="Ayeyarwady" >Ayeyarwady</option><option value="Yangon" >Yangon</option><option value="Bago" >Bago</option><option value="Magway" >Magway</option><option value="Mandalay" >Mandalay</option></select>
+<details class="more-filters" ><summary>More filters</summary><div class="extra-filters">
+<select name="status" aria-label="Verification"><option value="">All statuses</option><option value="Unverified" >Unverified</option><option value="Reported" >Reported</option><option value="Corroborated" >Corroborated</option><option value="Verified" >Verified</option><option value="Disputed" >Disputed</option></select>
+<select name="source" aria-label="Publisher"><option value="">All publishers</option><option >Ayeyarwaddy Times</option><option >Democratic Voice of Burma</option><option >Global New Light of Myanmar</option><option >Kachin News Group</option><option >Kantarawaddy Times</option><option >Mongabay</option><option >Myaelatt Athan English</option><option >Myitkyina Journal</option><option >Network Media Group</option><option >The Irrawaddy</option><option >Zalen Media</option></select>
+<select name="evidence_type" aria-label="Source type">
+<option value="">All source types</option>
+<option value="unclassified" >Unclassified</option><option value="primary" >Primary source</option><option value="secondary" >Secondary source</option><option value="other" >Other source</option>
+</select>
+<select name="language" aria-label="Language"><option value="">All languages</option><option value="en" >en</option><option value="my" >my</option></select>
+<label>From <input name="from" type="date" value=""></label><label>To <input name="to" type="date" value=""></label>
+<select name="sort" aria-label="Sort"><option value="-published">Latest first</option><option value="published">Oldest first</option><option value="category__name">Category</option><option value="status">Status</option><option value="-collected">Recently added</option><option value="location__name">Region</option></select>
+</div></details>
+
+<button>Apply filters</button><a href="/myanmar-environmental-crime-watch-overview/timber/">Reset</a></form>
+
+
+
+<section class="photo-strip">
+<div class="photo-title"><h2>Tree photos</h2><a href="/myanmar-environmental-crime-watch-overview/gallery/">View all <i data-lucide="arrow-right"></i></a></div>
+<div class="photo-links">
+<a href="/myanmar-environmental-crime-watch-overview/gallery/#teak"><img src="/myanmar-environmental-crime-watch-overview/static/trees/teak-leaves.jpg" alt="Broad leaves of teak"><span>Teak <small lang="my">ကျွန်း</small></span></a><a href="/myanmar-environmental-crime-watch-overview/gallery/#padauk"><img src="/myanmar-environmental-crime-watch-overview/static/trees/padauk-flowers.jpg" alt="Padauk leaflets and yellow flowers"><span>Padauk <small lang="my">ပိတောက်</small></span></a><a href="/myanmar-environmental-crime-watch-overview/gallery/#tamalan"><img src="/myanmar-environmental-crime-watch-overview/static/trees/tamalan-canopy.jpg" alt="Sunlight through tamalan leaves"><span>Tamalan <small lang="my">တမလန်း</small></span></a><a href="/myanmar-environmental-crime-watch-overview/gallery/#pyinkado"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinkado-bark.jpg" alt="Deep grooves in pyinkado bark"><span>Pyinkado <small lang="my">ပျဉ်းကတိုး</small></span></a>
+</div>
+</section>
+<section class="card wood-panel" id="tree-guide">
+<div class="head"><h2><i data-lucide="trees"></i> Trees in the reports · 4 named</h2>
+<a href="#timber-items">Reported amounts <i data-lucide="arrow-down"></i></a></div>
+<div class="wood-stats">
+
+<div><b>21</b>Reports naming trees</div>
+<div><b>2</b>Broad group only</div><div><b>29</b>No type recorded</div>
+<div><b>8</b>Seizure mentions</div>
+</div>
+<p class="wood-help">Select a name to filter the reports. A report can name several trees. Botanical names are reference matches. A reference match does not verify a specimen.</p>
+
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=teak#tree-guide">Teak <i data-lucide="arrow-up-right"></i></a><small lang="my">ကျွန်း</small></div>
+<div><em>Tectona grandis</em><small>Botanical reference</small></div>
+<div class="wood-meter"><meter min="0" max="52" value="20" aria-label="Teak"></meter><span>20 reports</span></div>
+<details ><summary>Identification</summary>
+<div class="tree-profile">
+<a class="profile-image" href="/myanmar-environmental-crime-watch-overview/gallery/#teak"><img src="/myanmar-environmental-crime-watch-overview/static/trees/teak-leaves.jpg" alt="Broad leaves of teak" loading="lazy">View photo ↗</a>
+<span>Family</span> Lamiaceae
+<span>Typical biome</span> Wet tropical
+<span>Native range</span> India to mainland Southeast Asia
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A864923-1" rel="noreferrer" target="_blank">Kew · Plant profile ↗</a>
+</div>
+<p>Teakwood and Burmese teak are common labels. A teak mention alone cannot establish the wood’s origin or whether it came from a plantation. <a href="https://www.fao.org/4/i3825e/i3825e46.pdf#page=10" target="_blank" rel="noreferrer">FAO · Myanmar country report ↗</a></p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=padauk#tree-guide">Padauk <i data-lucide="arrow-up-right"></i></a><small lang="my">ပိတောက်</small></div>
+<div><em>Pterocarpus macrocarpus</em><small>Botanical reference</small></div>
+<div class="wood-meter"><meter min="0" max="52" value="1" aria-label="Padauk"></meter><span>1 report</span></div>
+<details ><summary>Identification</summary>
+<div class="tree-profile">
+<a class="profile-image" href="/myanmar-environmental-crime-watch-overview/gallery/#padauk"><img src="/myanmar-environmental-crime-watch-overview/static/trees/padauk-flowers.jpg" alt="Padauk leaflets and yellow flowers" loading="lazy">View photo ↗</a>
+<span>Family</span> Fabaceae
+<span>Typical biome</span> Seasonally dry tropical
+<span>Native range</span> Mainland Southeast Asia
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A516502-1" rel="noreferrer" target="_blank">Kew · Plant profile ↗</a>
+</div>
+<p>Padauk is a trade name used for several species. Check whether the source identifies Myanmar padauk or gives a botanical name. <a href="https://www.fao.org/4/i3825e/i3825e46.pdf#page=10" target="_blank" rel="noreferrer">FAO · Myanmar country report ↗</a></p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=pyinkado#tree-guide">Pyinkado <i data-lucide="arrow-up-right"></i></a><small lang="my">ပျဉ်းကတိုး</small></div>
+<div><em>Xylia xylocarpa</em><small>Botanical reference</small></div>
+<div class="wood-meter"><meter min="0" max="52" value="1" aria-label="Pyinkado"></meter><span>1 report</span></div>
+<details ><summary>Identification</summary>
+<div class="tree-profile">
+<a class="profile-image" href="/myanmar-environmental-crime-watch-overview/gallery/#pyinkado"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinkado-bark.jpg" alt="Deep grooves in pyinkado bark" loading="lazy">View photo ↗</a>
+<span>Family</span> Fabaceae
+<span>Typical biome</span> Wet tropical
+<span>Native range</span> India to mainland Southeast Asia
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A941653-1" rel="noreferrer" target="_blank">Kew · Plant profile ↗</a>
+</div>
+<p>A Myanmar timber also called ironwood. The term ironwood alone is ambiguous. Older forestry records may use Xylia dolabriformis. <a href="https://www.fao.org/4/i3825e/i3825e46.pdf#page=10" target="_blank" rel="noreferrer">FAO · Myanmar country report ↗</a></p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=tamalan#tree-guide">Tamalan <i data-lucide="arrow-up-right"></i></a><small lang="my">တမလန်း</small></div>
+<div><em>Dalbergia oliveri</em><small>Botanical reference</small></div>
+<div class="wood-meter"><meter min="0" max="52" value="1" aria-label="Tamalan"></meter><span>1 report</span></div>
+<details ><summary>Identification</summary>
+<div class="tree-profile">
+<a class="profile-image" href="/myanmar-environmental-crime-watch-overview/gallery/#tamalan"><img src="/myanmar-environmental-crime-watch-overview/static/trees/tamalan-canopy.jpg" alt="Sunlight through tamalan leaves" loading="lazy">View photo ↗</a>
+<span>Family</span> Fabaceae
+<span>Typical biome</span> Seasonally dry tropical
+<span>Native range</span> Northeastern India through Yunnan and peninsular Malaysia
+<a href="https://powo.science.kew.org/taxon/490372-1" rel="noreferrer" target="_blank">Kew · Plant profile ↗</a>
+</div>
+<p>Sometimes traded as rosewood. Keep a generic rosewood report separate unless the source names Tamalan or gives its botanical name. <a href="https://forestdepartment.gov.mm/sites/default/files/dmp/Detkhina_Vol_2.pdf#page=7" target="_blank" rel="noreferrer">Forest Department · Detkhina ↗</a></p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=hardwood#tree-guide">Hardwood <i data-lucide="arrow-up-right"></i></a><small lang="my">သစ်မာ</small></div>
+<div>Group or broad term</div>
+<div class="wood-meter"><meter min="0" max="52" value="4" aria-label="Hardwood"></meter><span>4 reports</span></div>
+<details ><summary>Identification</summary>
+<p>A broad wood class. A shipment can contain several types of hardwood. </p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=mangrove#tree-guide">Mangrove <i data-lucide="arrow-up-right"></i></a><small lang="my">ဒီရေတော</small></div>
+<div>Group or broad term</div>
+<div class="wood-meter"><meter min="0" max="52" value="2" aria-label="Mangrove"></meter><span>2 reports</span></div>
+<details ><summary>Identification</summary>
+<p>A forest or habitat description. Its presence does not identify a tree species. </p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=rosewood#tree-guide">Rosewood <i data-lucide="arrow-up-right"></i></a></div>
+<div>Group or broad term</div>
+<div class="wood-meter"><meter min="0" max="52" value="2" aria-label="Rosewood"></meter><span>2 reports</span></div>
+<details ><summary>Identification</summary>
+<p>A trade name that can describe several trees. Keep the source wording until a specific tree is named. </p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=mixed#tree-guide">Mixed timber <i data-lucide="arrow-up-right"></i></a></div>
+<div>Group or broad term</div>
+<div class="wood-meter"><meter min="0" max="52" value="1" aria-label="Mixed timber"></meter><span>1 report</span></div>
+<details ><summary>Identification</summary>
+<p>A combined figure covers several woods. Do not assign it to any one tree or add it to component weights. </p></details>
+</div>
+<div class="wood-row">
+<div><a class="wood-name" href="/myanmar-environmental-crime-watch-overview/timber/?tree=unknown#tree-guide">Tree unspecified <i data-lucide="arrow-up-right"></i></a></div>
+<div>Unspecified</div>
+<div class="wood-meter"><meter min="0" max="52" value="29" aria-label="Tree unspecified"></meter><span>29 reports</span></div>
+<details ><summary>Identification</summary>
+<p>No specific tree or wood group has been recorded. Check the original article or an identification document. </p></details>
+</div>
+
+<details class="wood-extra"><summary>More tree and wood references (4)</summary><div class="wood-row">
+<div><strong>Pyinma</strong><small lang="my">ပျဉ်းမ</small></div>
+<div><em>Lagerstroemia speciosa</em><small>Botanical reference</small></div>
+<div class="wood-meter"><span>0 reports</span></div>
+<details ><summary>Identification</summary>
+<div class="tree-profile">
+<a class="profile-image" href="/myanmar-environmental-crime-watch-overview/gallery/#pyinma"><img src="/myanmar-environmental-crime-watch-overview/static/trees/pyinma-flowers.jpg" alt="Pink pyinma flowers and leaves" loading="lazy">View photo ↗</a>
+<span>Family</span> Lythraceae
+<span>Typical biome</span> Wet tropical
+<span>Native range</span> Yunnan and tropical Asia
+<a href="https://powo.science.kew.org/taxon/553618-1" rel="noreferrer" target="_blank">Kew · Plant profile ↗</a>
+</div>
+<p>Pyinma and Pyinkado have similar names but refer to different trees. Check the spelling in the source language. <a href="https://forestdepartment.gov.mm/sites/default/files/dmp/Kyauk%20Pyu_Vol_2.pdf#page=8" target="_blank" rel="noreferrer">Forest Department · Kyauk Pyu ↗</a></p></details>
+</div>
+<div class="wood-row">
+<div><strong>Yemane</strong><small lang="my">ယမနေ</small></div>
+<div><em>Gmelina arborea</em><small>Botanical reference</small></div>
+<div class="wood-meter"><span>0 reports</span></div>
+<details ><summary>Identification</summary>
+<div class="tree-profile">
+<a class="profile-image" href="/myanmar-environmental-crime-watch-overview/gallery/#yemane"><img src="/myanmar-environmental-crime-watch-overview/static/trees/yemane-flower.jpg" alt="A yellow and orange yemane flower" loading="lazy">View photo ↗</a>
+<span>Family</span> Lamiaceae
+<span>Typical biome</span> Seasonally dry tropical
+<span>Native range</span> Pakistan through southern Yunnan and northern mainland Southeast Asia
+<a href="https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77159191-1" rel="noreferrer" target="_blank">Kew · Plant profile ↗</a>
+</div>
+<p>Also written Yamane. Check for the full scientific name when a report says only Gmelina. <a href="https://forestdepartment.gov.mm/sites/default/files/dmp/Kyauk%20Pyu_Vol_2.pdf#page=8" target="_blank" rel="noreferrer">Forest Department · Kyauk Pyu ↗</a></p></details>
+</div>
+<div class="wood-row">
+<div><strong>Ironwood</strong></div>
+<div>Group or broad term</div>
+<div class="wood-meter"><span>0 reports</span></div>
+<details ><summary>Identification</summary>
+<p>Several different trees share this name. Do not infer Pyinkado from this term alone. </p></details>
+</div>
+<div class="wood-row">
+<div><strong>Kanyin</strong><small lang="my">ကညင်</small></div>
+<div>Group or broad term</div>
+<div class="wood-meter"><span>0 reports</span></div>
+<details ><summary>Identification</summary>
+<p>A group of Dipterocarpus species. A species determination needs more than this group name. <a href="https://forestdepartment.gov.mm/sites/default/files/dmp/Kyauk%20Pyu_Vol_2.pdf#page=8" target="_blank" rel="noreferrer">Forest Department · Kyauk Pyu ↗</a></p></details>
+</div>
+</details>
+</section>
+<section class="card wood-panel" id="timber-items">
+<div class="head"><h2><i data-lucide="scale"></i> Reported amounts</h2><a href="/myanmar-environmental-crime-watch-overview/timber/?&amp;timber_items=xlsx">Item spreadsheet <i data-lucide="download"></i></a></div>
+
+<div class="scroll"><table><thead><tr><th>Tree or group</th><th>Form</th><th>Reported amount</th><th>Context</th><th>Publisher · Published</th><th>Review</th></tr></thead>
+<tbody><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/07f9d6ed-f9b9-4c0d-b7b5-817f1d68e635/#timber-evidence">Teak ↗</a><small lang="my">ကျွန်း</small></td>
+<td>Unspecified</td><td><b>More than 85 တန်</b></td><td>Seizure</td>
+<td><a href="https://ayartimes.com?p=21297" rel="noreferrer" target="_blank">Ayeyarwaddy Times ↗</a><small>7 Jul 2023 · Headline</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/98223da9-80ae-4e2e-a916-6aa45c63b69c/#timber-evidence">Teak ↗</a><small lang="my">ကျွန်း</small></td>
+<td>Unspecified</td><td><b>47.5822 tonnes</b></td><td>Seizure</td>
+<td><a href="https://www.gnlm.com.mm/over-49-tonnes-of-illegal-timber-seized-in-bago" rel="noreferrer" target="_blank">Global New Light of Myanmar ↗</a><small>18 Jan 2022 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/98223da9-80ae-4e2e-a916-6aa45c63b69c/#timber-evidence">Hardwood ↗</a><small lang="my">သစ်မာ</small></td>
+<td>Unspecified</td><td><b>2.3162 tonnes</b></td><td>Seizure</td>
+<td><a href="https://www.gnlm.com.mm/over-49-tonnes-of-illegal-timber-seized-in-bago" rel="noreferrer" target="_blank">Global New Light of Myanmar ↗</a><small>18 Jan 2022 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/e4a1b4f0-ba56-4d8c-890f-880aaa79bb96/#timber-evidence">Teak ↗</a><small lang="my">ကျွန်း</small></td>
+<td>Logs</td><td><b>1500 tons</b></td><td>Auction</td>
+<td><a href="https://www.irrawaddy.com/news/burma/myanmar-junta-to-auction-over-12000-tons-of-illegal-timber.html" rel="noreferrer" target="_blank">The Irrawaddy ↗</a><small>10 Sep 2021 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/e4a1b4f0-ba56-4d8c-890f-880aaa79bb96/#timber-evidence">Teak ↗</a><small lang="my">ကျွန်း</small></td>
+<td>Sawn wood</td><td><b>1000 tons</b></td><td>Auction</td>
+<td><a href="https://www.irrawaddy.com/news/burma/myanmar-junta-to-auction-over-12000-tons-of-illegal-timber.html" rel="noreferrer" target="_blank">The Irrawaddy ↗</a><small>10 Sep 2021 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/c62231d4-f0c8-43eb-a2e8-d8cfb2c4a830/#timber-evidence">Teak ↗</a><small lang="my">ကျွန်း</small></td>
+<td>Unspecified</td><td><b>390 tons</b></td><td>Auction</td>
+<td><a href="https://www.irrawaddy.com/news/burma/myanmar-junta-auctions-illegal-timber-for-hard-currency-eia.html" rel="noreferrer" target="_blank">The Irrawaddy ↗</a><small>27 May 2021 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/c62231d4-f0c8-43eb-a2e8-d8cfb2c4a830/#timber-evidence">Hardwood ↗</a><small lang="my">သစ်မာ</small></td>
+<td>Unspecified</td><td><b>4030 tons</b></td><td>Auction</td>
+<td><a href="https://www.irrawaddy.com/news/burma/myanmar-junta-auctions-illegal-timber-for-hard-currency-eia.html" rel="noreferrer" target="_blank">The Irrawaddy ↗</a><small>27 May 2021 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/9b2a2e42-8bf4-4104-92ea-5b1984632a17/#timber-evidence">Pyinkado ↗</a><small lang="my">ပျဉ်းကတိုး</small></td>
+<td>Sawn wood</td><td><b>11.1354 tonnes</b></td><td>Seizure</td>
+<td><a href="https://www.gnlm.com.mm/padaung-seizes-illegal-pyinkado-lumber-from-vehicle" rel="noreferrer" target="_blank">Global New Light of Myanmar ↗</a><small>28 Feb 2021 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/d9c25ac0-e96c-4c62-8ec2-bddf385a8412/#timber-evidence">Mixed timber ↗</a><small lang="my"></small></td>
+<td>Unspecified</td><td><b>850 tons</b></td><td>Seizure</td>
+<td><a href="https://news.mongabay.com/2020/04/campaigners-call-for-transparency-in-myanmar-timber-trade-after-850-tons-of-teak-seized" rel="noreferrer" target="_blank">Mongabay ↗</a><small>28 Apr 2020 · Headline</small></td>
+<td><span class="status Reported">Reported</span></td></tr><tr>
+<td><a href="/myanmar-environmental-crime-watch-overview/incident/177ccb72-a0bb-4247-898a-1a24fbeefbef/#timber-evidence">Teak ↗</a><small lang="my">ကျွန်း</small></td>
+<td>Unspecified</td><td><b>More than 30 tons</b></td><td>Seizure</td>
+<td><a href="https://www.irrawaddy.com/news/burma/huge-haul-smuggled-teak-seized-southern-rakhine.html" rel="noreferrer" target="_blank">The Irrawaddy ↗</a><small>3 Apr 2018 · Article text</small></td>
+<td><span class="status Reported">Reported</span></td></tr></tbody></table></div>
+<div class="foot">Amounts belong to individual source reports and can overlap. Original units are preserved.</div>
+
+</section>
+
+
+
+
+<section class="card"><div class="head"><h2>Reports</h2><span>52 candidates</span></div>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/8401ab9b-2fce-4a14-99bd-07a715a520b8/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>7 Apr 2017</span></div>
+<strong>World’s Biggest Yacht Said to be Made With Illegal Burmese Teak</strong><div class="wood-label"><i data-lucide="trees"></i> Teak</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/02a5b739-8ce7-4985-b86d-6efe0c5b0b50/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>12 Feb 2017</span></div>
+<strong>Chain saw injuries in Myanmar tied to illegal logging</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/6b7c6eb9-0844-46ae-8a75-7b0ccaa75751/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>13 Dec 2016</span></div>
+<strong>Journalist murdered while investigating illegal logging in Myanmar</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/38216c2e-1ba5-4855-9920-08a07e6910a4/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>16 Nov 2016</span></div>
+<strong>Illegal logging ‘ravaging’ Myanmar’s Indawgyi Lake Wildlife Reserve</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/319fe65a-51e2-4f43-969b-0ea4672d9d79/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>21 Sep 2016</span></div>
+<strong>Lawmaker Calls For Action Against Illegal Logging in Kachin State</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy · Kachin <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/bd5bab83-0bd3-41cf-80b3-df46bf045a53/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>20 Sep 2016</span></div>
+<strong>Burma army to assist in tackling illegal logging in Kachin</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Democratic Voice of Burma · Kachin <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/22dec46e-ac41-460d-b208-394a3d045919/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>12 Sep 2016</span></div>
+<strong>Deforestation puts lives on the line in rural Myanmar</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/5ac4d758-a4f9-4083-b345-a2442db34047/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>10 Mar 2016</span></div>
+<strong>Drop in timber smuggling gives ‘breathing space’ to Myanmar’s forests</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/4fd732c4-e981-4ab3-a252-98ac01b53349/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>8 Dec 2015</span></div>
+<strong>Illegal Timber Trade Still Bedevils in ‘Balding’ Burma</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/3b53156a-6ea5-41ca-bcfc-1493423c9a17/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>18 Sep 2015</span></div>
+<strong>Report: Illegal Timber Trade From Burma to China Growing</strong><div class="wood-label"><i data-lucide="trees"></i> Teak, Rosewood</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/adb2e347-8973-4889-843f-7c19dc1575af/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>18 Sep 2015</span></div>
+<strong>Illegal timber trade destroying Myanmar’s forests uncovered in new report</strong><div class="wood-label"><i data-lucide="trees"></i> Rosewood, Teak · Logs</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/ebb30237-a41e-428e-b639-44a4bff8ecf8/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>23 Jul 2015</span></div>
+<strong>Burma Sentences Chinese Nationals to Life for Illegal Logging</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+</section>
+
+<details class="trend-panel"><summary>Reporting trends</summary><div class="grid"><section class="card chart"><div class="head"><h2>Publication year</h2></div><div class="plot"><canvas data-chart="Publication year" aria-label="Publication year"></canvas></div><details class="numbers"><summary>View values</summary><p>2015 · 8</p><p>2016 · 6</p><p>2017 · 6</p><p>2018 · 2</p><p>2019 · 5</p><p>2020 · 3</p><p>2021 · 8</p><p>2022 · 6</p><p>2023 · 3</p><p>2025 · 2</p><p>2026 · 3</p></details></section><section class="card chart"><div class="head"><h2>States and regions</h2></div><div class="plot"><canvas data-chart="States and regions" aria-label="States and regions"></canvas></div><details class="numbers"><summary>View values</summary><p>Unassigned · 37</p><p>Kayah · 3</p><p>Kachin · 3</p><p>Ayeyarwady · 2</p><p>Bago · 2</p><p>Sagaing · 1</p><p>Magway · 1</p><p>Tanintharyi · 1</p><p>Rakhine · 1</p><p>Mandalay · 1</p></details></section><section class="card chart"><div class="head"><h2>Reporting timeline</h2></div><div class="plot"><canvas data-chart="Reporting timeline" aria-label="Reporting timeline"></canvas></div><details class="numbers"><summary>View values</summary><p>2015-01 · 3</p><p>2015-03 · 1</p><p>2015-07 · 1</p><p>2015-09 · 2</p><p>2015-12 · 1</p><p>2016-03 · 1</p><p>2016-09 · 3</p><p>2016-11 · 1</p><p>2016-12 · 1</p><p>2017-02 · 1</p><p>2017-04 · 1</p><p>2017-05 · 3</p><p>2017-11 · 1</p><p>2018-04 · 1</p><p>2018-07 · 1</p><p>2019-03 · 1</p><p>2019-04 · 2</p><p>2019-06 · 1</p><p>2019-11 · 1</p><p>2020-04 · 1</p><p>2020-05 · 1</p><p>2020-06 · 1</p><p>2021-02 · 1</p><p>2021-03 · 1</p><p>2021-05 · 2</p><p>2021-06 · 1</p><p>2021-07 · 1</p><p>2021-08 · 1</p><p>2021-09 · 1</p><p>2022-01 · 1</p><p>2022-02 · 1</p><p>2022-05 · 1</p><p>2022-06 · 2</p><p>2022-08 · 1</p><p>2023-02 · 1</p><p>2023-07 · 2</p><p>2025-02 · 1</p><p>2025-09 · 1</p><p>2026-05 · 2</p><p>2026-08 · 1</p></details></section><section class="card chart"><div class="head"><h2>Articles by publisher</h2></div><div class="plot"><canvas data-chart="Articles by publisher" aria-label="Articles by publisher"></canvas></div><details class="numbers"><summary>View values</summary><p>Mongabay · 21</p><p>The Irrawaddy · 14</p><p>Kantarawaddy Times · 3</p><p>Democratic Voice of Burma · 3</p><p>Global New Light of Myanmar · 3</p><p>Ayeyarwaddy Times · 2</p><p>Zalen Media · 2</p><p>Network Media Group · 1</p><p>Kachin News Group · 1</p><p>Myaelatt Athan English · 1</p><p>Myitkyina Journal · 1</p></details></section></div></details>
+<div class="pager"><a href="/myanmar-environmental-crime-watch-overview/timber/?&amp;page=3">← Previous</a> Page 4 / 5 <a href="/myanmar-environmental-crime-watch-overview/timber/?&amp;page=5">Next →</a></div>
+
+<script id="charts" type="application/json">{"Publication year": {"2015": 8, "2016": 6, "2017": 6, "2018": 2, "2019": 5, "2020": 3, "2021": 8, "2022": 6, "2023": 3, "2025": 2, "2026": 3}, "States and regions": {"Unassigned": 37, "Kayah": 3, "Kachin": 3, "Ayeyarwady": 2, "Bago": 2, "Sagaing": 1, "Magway": 1, "Tanintharyi": 1, "Rakhine": 1, "Mandalay": 1}, "Reporting timeline": {"2015-01": 3, "2015-03": 1, "2015-07": 1, "2015-09": 2, "2015-12": 1, "2016-03": 1, "2016-09": 3, "2016-11": 1, "2016-12": 1, "2017-02": 1, "2017-04": 1, "2017-05": 3, "2017-11": 1, "2018-04": 1, "2018-07": 1, "2019-03": 1, "2019-04": 2, "2019-06": 1, "2019-11": 1, "2020-04": 1, "2020-05": 1, "2020-06": 1, "2021-02": 1, "2021-03": 1, "2021-05": 2, "2021-06": 1, "2021-07": 1, "2021-08": 1, "2021-09": 1, "2022-01": 1, "2022-02": 1, "2022-05": 1, "2022-06": 2, "2022-08": 1, "2023-02": 1, "2023-07": 2, "2025-02": 1, "2025-09": 1, "2026-05": 2, "2026-08": 1}, "Articles by publisher": {"Mongabay": 21, "The Irrawaddy": 14, "Kantarawaddy Times": 3, "Democratic Voice of Burma": 3, "Global New Light of Myanmar": 3, "Ayeyarwaddy Times": 2, "Zalen Media": 2, "Network Media Group": 1, "Kachin News Group": 1, "Myaelatt Athan English": 1, "Myitkyina Journal": 1}}</script>
+
+<footer>Myanmar Environmental Crime Watch <span>Public snapshot · unreviewed records are hidden · 2026-12-23 00:08 MMT</span></footer>
+</main>
+</div>
+
+</body></html>

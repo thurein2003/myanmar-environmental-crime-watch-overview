@@ -1,0 +1,166 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News feed · Myanmar Environmental Crime Watch</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="news">
+
+<a class="skip" href="#main">Skip navigation</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>Myanmar<span>Environmental<br>Crime Watch</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/overview/"><i data-lucide="layout-dashboard"></i>Overview</a>
+<a  href="/myanmar-environmental-crime-watch-overview/timber/"><i data-lucide="trees"></i>Timber</a><a  href="/myanmar-environmental-crime-watch-overview/wildlife/"><i data-lucide="paw-print"></i>Wildlife</a>
+<a  href="/myanmar-environmental-crime-watch-overview/gallery/"><i data-lucide="images"></i>Tree photos</a>
+<small>Research</small>
+<a aria-current="page" href="/myanmar-environmental-crime-watch-overview/news/"><i data-lucide="newspaper"></i>News feed</a><a  href="/myanmar-environmental-crime-watch-overview/map/"><i data-lucide="map"></i>Incident map</a><a  href="/myanmar-environmental-crime-watch-overview/analytics/"><i data-lucide="chart-no-axes-column"></i>Analytics</a><a  href="/myanmar-environmental-crime-watch-overview/explorer/"><i data-lucide="database"></i>Data explorer</a>
+<small>Workspace</small>
+<a  href="/myanmar-environmental-crime-watch-overview/sources/"><i data-lucide="radio-tower"></i>Sources</a><a  href="/myanmar-environmental-crime-watch-overview/about/"><i data-lucide="book-open"></i>Methodology</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>Guest</strong><span>Read only</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="Menu" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> Public read-only view</div>
+<form action="/myanmar-environmental-crime-watch-overview/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="Search all reports" placeholder="Search reports…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/my/news/"><button type="submit" class="plain"><i data-lucide="languages"></i>မြန်မာ</button></form>
+<button class="plain" aria-label="Switch color theme" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{}</script>
+
+
+<div class="pagehead"><div>
+<h1>News feed</h1>
+<p>67 articles · 67 incident candidates · 0 verified</p>
+</div>
+<a class="btn secondary" href="/myanmar-environmental-crime-watch-overview/news/?language=my" lang="my"><i data-lucide="newspaper"></i> မြန်မာသတင်းများ</a></div>
+
+<section class="status-summary" aria-label="Visible review status">
+<span>Visible review status</span>
+<span class="status Unverified">Unverified <b>0</b></span><span class="status Reported">Reported <b>67</b></span><span class="status Corroborated">Corroborated <b>0</b></span><span class="status Verified">Verified <b>0</b></span><span class="status Disputed">Disputed <b>0</b></span>
+
+<p>Reported means a reviewer checked that the linked source supports the attributed account. Verified requires a lead reviewer to check primary evidence. Neither status establishes criminal liability.</p>
+</section>
+
+
+
+<form class="filters card">
+<input type="search" name="q" aria-label="Search" placeholder="Keywords or resource" value="">
+<select name="category" aria-label="Category"><option value="">All categories</option><option value="timber" >Timber</option><option value="wildlife" >Wildlife</option></select>
+
+<select name="region" aria-label="Region"><option value="">All regions</option><option value="Rakhine" >Rakhine</option><option value="Chin" >Chin</option><option value="Kachin" >Kachin</option><option value="Sagaing" >Sagaing</option><option value="Shan" >Shan</option><option value="Kayah" >Kayah</option><option value="Naypyidaw" >Naypyidaw</option><option value="Kayin" >Kayin</option><option value="Mon" >Mon</option><option value="Tanintharyi" >Tanintharyi</option><option value="Ayeyarwady" >Ayeyarwady</option><option value="Yangon" >Yangon</option><option value="Bago" >Bago</option><option value="Magway" >Magway</option><option value="Mandalay" >Mandalay</option></select>
+<details class="more-filters" ><summary>More filters</summary><div class="extra-filters">
+<select name="status" aria-label="Verification"><option value="">All statuses</option><option value="Unverified" >Unverified</option><option value="Reported" >Reported</option><option value="Corroborated" >Corroborated</option><option value="Verified" >Verified</option><option value="Disputed" >Disputed</option></select>
+<select name="source" aria-label="Publisher"><option value="">All publishers</option><option >Ayeyarwaddy Times</option><option >Democratic Voice of Burma</option><option >Global New Light of Myanmar</option><option >Kachin News Group</option><option >Kantarawaddy Times</option><option >Mongabay</option><option >Myaelatt Athan English</option><option >Myitkyina Journal</option><option >Network Media Group</option><option >The Irrawaddy</option><option >Zalen Media</option></select>
+<select name="evidence_type" aria-label="Source type">
+<option value="">All source types</option>
+<option value="unclassified" >Unclassified</option><option value="primary" >Primary source</option><option value="secondary" >Secondary source</option><option value="other" >Other source</option>
+</select>
+<select name="language" aria-label="Language"><option value="">All languages</option><option value="en" >en</option><option value="my" >my</option></select>
+<label>From <input name="from" type="date" value=""></label><label>To <input name="to" type="date" value=""></label>
+<select name="sort" aria-label="Sort"><option value="-published">Latest first</option><option value="published">Oldest first</option><option value="category__name">Category</option><option value="status">Status</option><option value="-collected">Recently added</option><option value="location__name">Region</option></select>
+</div></details>
+
+<button>Apply filters</button><a href="/myanmar-environmental-crime-watch-overview/news/">Reset</a></form>
+
+
+
+
+
+
+<section class="card"><div class="head"><h2>Reports</h2><span>67 candidates</span></div>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/caa97bf2-70f1-41a8-8c79-2303c760415e/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>7 Jul 2022</span></div>
+<strong>Myanmar wildlife trade remains opaque, despite focus on border hubs</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/449073d8-4082-4ecf-867c-f6145060db8e/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>30 Jun 2022</span></div>
+<strong>Timber report · Myaelatt Athan English</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Myaelatt Athan English · Magway <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/9d01c9e5-5f43-4105-ba52-bcad7fc2009d/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>27 Jun 2022</span></div>
+<strong>Timber report · Kantarawaddy Times</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Kantarawaddy Times · Kayah <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/5ad94263-5ac4-4bd6-a66d-6f416547a714/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>9 May 2022</span></div>
+<strong>Timber report · Zalen Media</strong><div class="wood-label"><i data-lucide="trees"></i> Teak</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Zalen Media <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/07b79545-0bc1-42aa-8d4b-8fdc135caf75/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>Wildlife</span><span>4 Apr 2022</span></div>
+<strong>‘A risky business’: Online illegal wildlife trade continues to soar in Myanmar</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/e9fd934c-8e6d-40cc-b881-b860a7c815c7/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>4 Feb 2022</span></div>
+<strong>Illegal timber, motorcycle and spare parts seized in Ayeyawady, Bago, Sagaing, Yangon regions</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Global New Light of Myanmar <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/98223da9-80ae-4e2e-a916-6aa45c63b69c/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>18 Jan 2022</span></div>
+<strong>Over 49 tonnes of illegal timber seized in Bago</strong><div class="wood-label"><i data-lucide="trees"></i> Teak, Hardwood · 2 measured items</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Global New Light of Myanmar · Bago <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/e4a1b4f0-ba56-4d8c-890f-880aaa79bb96/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>10 Sep 2021</span></div>
+<strong>Myanmar Junta to Auction Over 12,000 Tons of Illegal Timber</strong><div class="wood-label"><i data-lucide="trees"></i> Teak · Logs, Sawn wood · 2 measured items</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/e7bc7e51-608f-49cc-8c9e-ec9889f891fa/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>23 Aug 2021</span></div>
+<strong>Deforestation surge continues amid deepening uncertainty in Myanmar</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/bcd48e9a-5951-4015-9f50-61cb6800be26/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>22 Jul 2021</span></div>
+<strong>EU sanctions no ‘silver bullet’ against Myanmar’s illegal timber trade, experts say</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/8c99eb20-74da-40ee-befe-ef3a4e8256af/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>25 Jun 2021</span></div>
+<strong>Deforestation of endangered wildlife habitat continues to surge in southern Myanmar</strong><div class="wood-label"><i data-lucide="trees"></i> Tree unspecified</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">Reported</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/incident/c62231d4-f0c8-43eb-a2e8-d8cfb2c4a830/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>Timber</span><span>27 May 2021</span></div>
+<strong>Myanmar Junta Auctions Illegal Timber for Hard Currency: EIA</strong><div class="wood-label"><i data-lucide="trees"></i> Teak, Hardwood · 2 measured items</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">Reported</span></div>
+</a>
+</section>
+
+
+<div class="pager"><a href="/myanmar-environmental-crime-watch-overview/news/?&amp;page=1">← Previous</a> Page 2 / 6 <a href="/myanmar-environmental-crime-watch-overview/news/?&amp;page=3">Next →</a></div>
+
+<script id="charts" type="application/json">{"Publication year": {"2015": 8, "2016": 7, "2017": 11, "2018": 6, "2019": 5, "2020": 3, "2021": 8, "2022": 8, "2023": 5, "2025": 2, "2026": 4}, "Categories": {"Timber": 52, "Wildlife": 15}, "States and regions": {"Unassigned": 46, "Ayeyarwady": 4, "Kayah": 3, "Bago": 3, "Kachin": 3, "Mandalay": 2, "Yangon": 2, "Sagaing": 1, "Magway": 1, "Tanintharyi": 1, "Rakhine": 1}, "Review status": {"Reported": 67}, "Reporting timeline": {"2015-01": 3, "2015-03": 1, "2015-07": 1, "2015-09": 2, "2015-12": 1, "2016-03": 1, "2016-06": 1, "2016-09": 3, "2016-11": 1, "2016-12": 1, "2017-01": 1, "2017-02": 1, "2017-04": 1, "2017-05": 4, "2017-06": 2, "2017-11": 2, "2018-02": 1, "2018-03": 1, "2018-04": 1, "2018-07": 1, "2018-10": 1, "2018-12": 1, "2019-03": 1, "2019-04": 2, "2019-06": 1, "2019-11": 1, "2020-04": 1, "2020-05": 1, "2020-06": 1, "2021-02": 1, "2021-03": 1, "2021-05": 2, "2021-06": 1, "2021-07": 1, "2021-08": 1, "2021-09": 1, "2022-01": 1, "2022-02": 1, "2022-04": 1, "2022-05": 1, "2022-06": 2, "2022-07": 1, "2022-08": 1, "2023-02": 1, "2023-05": 2, "2023-07": 2, "2025-02": 1, "2025-09": 1, "2026-05": 2, "2026-08": 1, "2026-10": 1}, "Articles by year": {"2015": 8, "2016": 7, "2017": 11, "2018": 6, "2019": 5, "2020": 3, "2021": 8, "2022": 8, "2023": 5, "2025": 2, "2026": 4}, "Articles by publisher": {"Mongabay": 24, "The Irrawaddy": 22, "Democratic Voice of Burma": 4, "Zalen Media": 3, "Kantarawaddy Times": 3, "Ayeyarwaddy Times": 3, "Global New Light of Myanmar": 3, "Network Media Group": 2, "Kachin News Group": 1, "Myaelatt Athan English": 1, "Myitkyina Journal": 1}, "Wildlife mentions": {"Elephant": 9}}</script>
+
+<footer>Myanmar Environmental Crime Watch <span>Public snapshot · unreviewed records are hidden · 2026-12-23 00:08 MMT</span></footer>
+</main>
+</div>
+
+</body></html>

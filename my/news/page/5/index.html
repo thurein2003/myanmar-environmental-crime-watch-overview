@@ -1,0 +1,166 @@
+<!-- Public guest snapshot. Credentials and private review/import pages are not exported. -->
+<!doctype html>
+<html lang="my"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>သတင်းများ · မြန်မာ့ပတ်ဝန်းကျင်ဆိုင်ရာ မှုခင်းစောင့်ကြည့်ရေး</title>
+<link rel="icon" href="/myanmar-environmental-crime-watch-overview/static/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/myanmar-environmental-crime-watch-overview/static/watch.css">
+<script src="/myanmar-environmental-crime-watch-overview/static/theme.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/lucide.min.js"></script>
+
+<script defer src="/myanmar-environmental-crime-watch-overview/static/vendor/chart.umd.min.js"></script>
+<script defer src="/myanmar-environmental-crime-watch-overview/static/watch.js"></script><script>window.MEW_STATIC_ROOT = "/myanmar-environmental-crime-watch-overview";</script></head>
+<body class="news">
+
+<a class="skip" href="#main">အကြောင်းအရာသို့ သွားရန်</a>
+<div id="veil"></div><aside>
+<a href="/myanmar-environmental-crime-watch-overview/my/overview/" class="brand"><img alt="" src="/myanmar-environmental-crime-watch-overview/static/mark.svg" width="39" height="39"><strong>မြန်မာ<span>ပတ်ဝန်းကျင်ဆိုင်ရာ<br>မှုခင်းစောင့်ကြည့်ရေး</span></strong></a>
+<nav>
+<a  href="/myanmar-environmental-crime-watch-overview/my/overview/"><i data-lucide="layout-dashboard"></i>ခြုံငုံကြည့်ရန်</a>
+<a  href="/myanmar-environmental-crime-watch-overview/my/timber/"><i data-lucide="trees"></i>သစ်</a><a  href="/myanmar-environmental-crime-watch-overview/my/wildlife/"><i data-lucide="paw-print"></i>တောရိုင်းတိရစ္ဆာန်</a>
+<a  href="/myanmar-environmental-crime-watch-overview/my/gallery/"><i data-lucide="images"></i>သစ်ပင်ဓာတ်ပုံများ</a>
+<small>သုတေသန</small>
+<a aria-current="page" href="/myanmar-environmental-crime-watch-overview/my/news/"><i data-lucide="newspaper"></i>သတင်းများ</a><a  href="/myanmar-environmental-crime-watch-overview/my/map/"><i data-lucide="map"></i>ဖြစ်ရပ်မြေပုံ</a><a  href="/myanmar-environmental-crime-watch-overview/my/analytics/"><i data-lucide="chart-no-axes-column"></i>ခွဲခြမ်းစိတ်ဖြာမှု</a><a  href="/myanmar-environmental-crime-watch-overview/my/explorer/"><i data-lucide="database"></i>ဒေတာကြည့်ရန်</a>
+<small>လုပ်ငန်းခွင်</small>
+<a  href="/myanmar-environmental-crime-watch-overview/my/sources/"><i data-lucide="radio-tower"></i>ရင်းမြစ်များ</a><a  href="/myanmar-environmental-crime-watch-overview/my/about/"><i data-lucide="book-open"></i>လုပ်ဆောင်ပုံ</a>
+</nav>
+<div class="profile"><span class="avatar">G</span><div><strong>ဧည့်သည်</strong><span>ကြည့်ရှုရန်သာ</span></div></div>
+</aside>
+<div class="workspace">
+<header>
+<button class="mobile plain" aria-label="မီနူး" id="menu"><i data-lucide="menu"></i></button>
+<div class="secure"><i data-lucide="lock-keyhole"></i> အများပြည်သူ ကြည့်ရှုရန်သာ</div>
+<form action="/myanmar-environmental-crime-watch-overview/my/news/" class="search"><i data-lucide="search"></i><input name="q" aria-label="သတင်းအားလုံးတွင် ရှာရန်" placeholder="သတင်းရှာရန်…" autocomplete="off"><kbd>⌘ K</kbd></form>
+<form class="locale" method="get" action="/myanmar-environmental-crime-watch-overview/news/"><button type="submit" class="plain"><i data-lucide="languages"></i>English</button></form>
+<button class="plain" aria-label="အရောင်ပြောင်းရန်" id="theme"><i data-lucide="moon"></i></button>
+</header>
+<main id="main">
+<script id="labels" type="application/json">{"Kachin": "\u1000\u1001\u103b\u1004\u103a", "Shan": "\u101b\u103e\u1019\u103a\u1038", "Rakhine": "\u101b\u1001\u102d\u102f\u1004\u103a", "Kayin": "\u1000\u101b\u1004\u103a", "Chin": "\u1001\u103b\u1004\u103a\u1038", "Kayah": "\u1000\u101a\u102c\u1038", "Mon": "\u1019\u103d\u1014\u103a", "Magway": "\u1019\u1000\u103d\u1031\u1038", "Sagaing": "\u1005\u1005\u103a\u1000\u102d\u102f\u1004\u103a\u1038", "Bago": "\u1015\u1032\u1001\u1030\u1038", "Yangon": "\u101b\u1014\u103a\u1000\u102f\u1014\u103a", "Tanintharyi": "\u1010\u1014\u1004\u103a\u1039\u101e\u102c\u101b\u102e", "Mandalay": "\u1019\u1014\u1039\u1010\u101c\u1031\u1038", "Ayeyarwady": "\u1027\u101b\u102c\u101d\u1010\u102e", "Naypyidaw": "\u1014\u1031\u1015\u103c\u100a\u103a\u1010\u1031\u102c\u103a", "Naypyitaw": "\u1014\u1031\u1015\u103c\u100a\u103a\u1010\u1031\u102c\u103a", "Unassigned": "\u1019\u101e\u1010\u103a\u1019\u103e\u1010\u103a\u101b\u101e\u1031\u1038", "Myanmar connection": "\u1019\u103c\u1014\u103a\u1019\u102c\u1014\u103e\u1004\u1037\u103a\u1006\u1000\u103a\u1005\u1015\u103a", "Timber": "\u101e\u1005\u103a", "Wildlife": "\u1010\u1031\u102c\u101b\u102d\u102f\u1004\u103a\u1038\u1010\u102d\u101b\u1005\u1039\u1006\u102c\u1014\u103a", "China": "\u1010\u101b\u102f\u1010\u103a", "India": "\u1021\u102d\u1014\u1039\u1012\u102d\u101a", "Thailand": "\u1011\u102d\u102f\u1004\u103a\u1038", "Laos": "\u101c\u102c\u1021\u102d\u102f", "Bangladesh": "\u1018\u1004\u103a\u1039\u1002\u101c\u102c\u1038\u1012\u1031\u1037\u101b\u103e\u103a", "Bay of Bengal": "\u1018\u1004\u103a\u1039\u1002\u101c\u102c\u1038\u1015\u1004\u103a\u101c\u101a\u103a\u1021\u1031\u102c\u103a", "Andaman Sea": "\u1000\u1015\u1039\u1015\u101c\u102e\u1015\u1004\u103a\u101c\u101a\u103a", "Unverified": "\u1021\u1010\u100a\u103a\u1019\u1015\u103c\u102f\u101b\u101e\u1031\u1038", "Verified": "\u1021\u1010\u100a\u103a\u1015\u103c\u102f\u1015\u103c\u102e\u1038", "Corroborated": "\u1011\u1015\u103a\u1006\u1004\u1037\u103a\u1021\u1010\u100a\u103a\u1015\u103c\u102f\u1015\u103c\u102e\u1038", "Disputed": "\u1000\u103d\u1032\u101c\u103d\u1032\u1014\u1031\u101e\u100a\u103a", "Reported": "\u101e\u1010\u1004\u103a\u1038\u1016\u1031\u102c\u103a\u1015\u103c\u1015\u103c\u102e\u1038", "Read more \u2192": "\u1006\u1000\u103a\u1016\u1010\u103a\u101b\u1014\u103a \u2192", "Map unavailable": "\u1019\u103c\u1031\u1015\u102f\u1036\u1000\u103c\u100a\u1037\u103a\u104d \u1019\u101b\u1015\u102b", "Categories": "\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103b\u102c\u1038", "Review status": "\u1005\u102d\u1005\u1005\u103a\u1019\u103e\u102f\u1021\u1001\u103c\u1031\u1021\u1014\u1031", "Publication year": "\u1011\u102f\u1010\u103a\u101d\u1031\u101e\u100a\u1037\u103a\u1014\u103e\u1005\u103a", "States and regions": "\u1015\u103c\u100a\u103a\u1014\u101a\u103a\u1014\u103e\u1004\u1037\u103a \u1010\u102d\u102f\u1004\u103a\u1038\u1012\u1031\u101e\u1000\u103c\u102e\u1038\u1019\u103b\u102c\u1038", "Reporting timeline": "\u101e\u1010\u1004\u103a\u1038\u1016\u1031\u102c\u103a\u1015\u103c\u1001\u103b\u102d\u1014\u103a", "Articles by year": "\u1014\u103e\u1005\u103a\u1021\u101c\u102d\u102f\u1000\u103a\u101e\u1010\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "Articles by publisher": "\u1011\u102f\u1010\u103a\u101d\u1031\u101e\u1030\u1021\u101c\u102d\u102f\u1000\u103a \u101e\u1010\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "Wildlife mentions": "\u1010\u1031\u102c\u101b\u102d\u102f\u1004\u103a\u1038\u1010\u102d\u101b\u1005\u1039\u1006\u102c\u1014\u103a \u1016\u1031\u102c\u103a\u1015\u103c\u1019\u103e\u102f\u1019\u103b\u102c\u1038", "Undated": "\u101b\u1000\u103a\u1005\u103d\u1032\u1019\u1015\u102b", "Elephant": "\u1006\u1004\u103a", "Pangolin": "\u101e\u1004\u103a\u1038\u1001\u103d\u1031\u1001\u103b\u1015\u103a", "Tiger": "\u1000\u103b\u102c\u1038", "Primary source": "\u1019\u1030\u101b\u1004\u103a\u1038\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a", "Secondary source": "\u1012\u102f\u1010\u102d\u101a\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a", "Other source": "\u1021\u1001\u103c\u102c\u1038\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a", "Unclassified": "\u1019\u1001\u103d\u1032\u101b\u101e\u1031\u1038", "All source types": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1021\u102c\u1038\u101c\u102f\u1036\u1038", "Source type": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038", "Linked material by source type": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1021\u101c\u102d\u102f\u1000\u103a \u1001\u103b\u102d\u1010\u103a\u1006\u1000\u103a\u1011\u102c\u1038\u101e\u100a\u1037\u103a \u1021\u1000\u103c\u1031\u102c\u1004\u103a\u1038\u1021\u101b\u102c", "FAO FRA / WDI annual forest-area estimates": "FAO FRA / WDI \u1014\u103e\u1005\u103a\u1005\u1009\u103a \u101e\u1005\u103a\u1010\u1031\u102c\u1027\u101b\u102d\u101a\u102c \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "Historical benchmarks \u00b7 mixed methods": "\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a\u1019\u103b\u102c\u1038 \u00b7 \u1014\u100a\u103a\u1038\u101c\u1019\u103a\u1038\u1021\u1019\u103b\u102d\u102f\u1038\u1019\u103b\u102d\u102f\u1038", "Annual estimate": "\u1014\u103e\u1005\u103a\u1005\u1009\u103a \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "million hectares": "\u101f\u1000\u103a\u1010\u102c\u101e\u1014\u103a\u1038", "No satellite data": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c \u1019\u101b\u103e\u102d\u1015\u102b", "Satellite map: cumulative loss through": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1019\u103c\u1031\u1015\u102f\u1036\u1010\u103d\u1004\u103a \u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f\u1000\u102c\u101c \u2014", "Regional table: annual loss in": "\u1012\u1031\u101e\u1007\u101a\u102c\u1038\u101b\u103e\u102d \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f\u1014\u103e\u1005\u103a \u2014", "Latest complete satellite data is": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1014\u103e\u1005\u103a\u1015\u103c\u100a\u1037\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c\u1014\u103e\u1005\u103a\u1019\u103e\u102c \u2014", "No complete annual satellite data are available for": "\u1024\u1014\u103e\u1005\u103a\u1021\u1010\u103d\u1000\u103a \u1014\u103e\u1005\u103a\u1015\u103c\u100a\u1037\u103a\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c \u1019\u101b\u101b\u103e\u102d\u101e\u1031\u1038\u1015\u102b \u2014", "There is no annual spatial satellite tree-cover loss layer before 2001. Historical points below are national benchmarks, not mapped incident locations.": "\u1042\u1040\u1040\u1041 \u1019\u1010\u102d\u102f\u1004\u103a\u1019\u102e \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u1014\u1031\u101b\u102c\u1021\u101c\u102d\u102f\u1000\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1021\u101c\u103d\u103e\u102c\u1019\u101b\u103e\u102d\u1015\u102b\u104b \u1021\u1031\u102c\u1000\u103a\u1015\u102b\u1021\u1001\u103b\u1000\u103a\u1019\u103b\u102c\u1038\u1019\u103e\u102c \u1014\u102d\u102f\u1004\u103a\u1004\u1036\u1021\u1006\u1004\u1037\u103a\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a\u1019\u103b\u102c\u1038\u1016\u103c\u1005\u103a\u1015\u103c\u102e\u1038 \u1019\u103c\u1031\u1015\u102f\u1036\u1015\u1031\u102b\u103a\u1016\u103c\u1005\u103a\u1005\u1009\u103a\u1014\u1031\u101b\u102c\u1019\u103b\u102c\u1038 \u1019\u101f\u102f\u1010\u103a\u1015\u102b\u104b", "Satellite tree-cover loss layer is turned off. Historical points below are national benchmarks, not mapped incident locations.": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1021\u101c\u103d\u103e\u102c\u1000\u102d\u102f \u1015\u102d\u1010\u103a\u1011\u102c\u1038\u101e\u100a\u103a\u104b \u1021\u1031\u102c\u1000\u103a\u1015\u102b\u1021\u1001\u103b\u1000\u103a\u1019\u103b\u102c\u1038\u1019\u103e\u102c \u1014\u102d\u102f\u1004\u103a\u1004\u1036\u1021\u1006\u1004\u1037\u103a\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a\u1019\u103b\u102c\u1038\u1016\u103c\u1005\u103a\u1015\u103c\u102e\u1038 \u1019\u103c\u1031\u1015\u102f\u1036\u1015\u1031\u102b\u103a\u1016\u103c\u1005\u103a\u1005\u1009\u103a\u1014\u1031\u101b\u102c\u1019\u103b\u102c\u1038 \u1019\u101f\u102f\u1010\u103a\u1015\u102b\u104b", "Annual regional satellite loss is available from 2001.": "\u1015\u103c\u100a\u103a\u1014\u101a\u103a/\u1010\u102d\u102f\u1004\u103a\u1038\u1021\u101c\u102d\u102f\u1000\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1019\u103e\u1010\u103a\u1010\u1019\u103a\u1038\u1000\u102d\u102f \u1042\u1040\u1040\u1041 \u1001\u102f\u1014\u103e\u1005\u103a\u1019\u103e \u101b\u101b\u103e\u102d\u1014\u102d\u102f\u1004\u103a\u101e\u100a\u103a\u104b", "Myanmar total": "\u1019\u103c\u1014\u103a\u1019\u102c\u1014\u102d\u102f\u1004\u103a\u1004\u1036 \u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038", "Forest area": "\u101e\u1005\u103a\u1010\u1031\u102c\u1027\u101b\u102d\u101a\u102c", "Annual tree-cover loss": "\u1014\u103e\u1005\u103a\u1005\u1009\u103a\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f", "Historical benchmark": "\u101e\u1019\u102d\u102f\u1004\u103a\u1038\u101d\u1004\u103a \u1019\u103e\u1010\u103a\u1010\u102d\u102f\u1004\u103a", "FAO estimate": "FAO \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "Latest estimate": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038 \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a", "No annual forest-area estimate for this year": "\u1024\u1014\u103e\u1005\u103a\u1021\u1010\u103d\u1000\u103a \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u101e\u1005\u103a\u1010\u1031\u102c\u1027\u101b\u102d\u101a\u102c \u1001\u1014\u1037\u103a\u1019\u103e\u1014\u103a\u1038\u1001\u103b\u1000\u103a \u1019\u101b\u103e\u102d\u1015\u102b\u104b", "No satellite data before 2001": "\u1042\u1040\u1040\u1041 \u1019\u1010\u102d\u102f\u1004\u103a\u1019\u102e \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1012\u1031\u1010\u102c \u1019\u101b\u103e\u102d\u1015\u102b\u104b", "Latest complete annual loss": "\u1014\u1031\u102c\u1000\u103a\u1006\u102f\u1036\u1038\u1014\u103e\u1005\u103a\u1015\u103c\u100a\u1037\u103a \u1014\u103e\u1005\u103a\u1005\u1009\u103a\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f", "Annual satellite loss": "\u1014\u103e\u1005\u103a\u1005\u1009\u103a \u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f", "Pink shows cumulative tree-cover loss from 2001": "\u1015\u1014\u103a\u1038\u101b\u1031\u102c\u1004\u103a\u101e\u100a\u103a \u1042\u1040\u1040\u1041 \u1019\u103e \u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038\u1000\u102d\u102f \u1015\u103c\u101e\u100a\u103a\u104b", "Forest map layer": "\u101e\u1005\u103a\u1010\u1031\u102c\u1019\u103c\u1031\u1015\u102f\u1036\u1021\u101c\u103d\u103e\u102c", "Forest change classes \u00b7 2002\u20132014": "\u101e\u1005\u103a\u1010\u1031\u102c\u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u1019\u103e\u102f \u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103b\u102c\u1038 \u00b7 \u1042\u1040\u1040\u1042\u2013\u1042\u1040\u1041\u1044", "Cumulative tree-cover loss \u00b7 2001\u20132025": "\u1005\u102f\u1005\u102f\u1015\u1031\u102b\u1004\u103a\u1038\u101e\u1005\u103a\u1016\u102f\u1036\u1038\u1006\u102f\u1036\u1038\u101b\u103e\u102f\u1036\u1038\u1019\u103e\u102f \u00b7 \u1042\u1040\u1040\u1041\u2013\u1042\u1040\u1042\u1045", "No satellite overlay": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1019\u103c\u1031\u1015\u102f\u1036\u1021\u101c\u103d\u103e\u102c \u1019\u1015\u103c\u101b\u1014\u103a", "Intact forest": "\u1019\u1015\u103b\u1000\u103a\u1005\u102e\u1038\u101e\u1031\u1038\u101e\u1031\u102c \u101e\u1005\u103a\u1010\u1031\u102c", "Degraded forest": "\u1015\u103b\u1000\u103a\u1005\u102e\u1038\u101a\u102d\u102f\u101a\u103d\u1004\u103a\u1038\u101e\u1031\u102c \u101e\u1005\u103a\u1010\u1031\u102c", "New degraded forest": "\u1021\u101e\u1005\u103a\u101a\u102d\u102f\u101a\u103d\u1004\u103a\u1038\u101c\u102c\u101e\u1031\u102c \u101e\u1005\u103a\u1010\u1031\u102c", "Non-forest": "\u101e\u1005\u103a\u1010\u1031\u102c\u1019\u101f\u102f\u1010\u103a\u101e\u1031\u102c\u1019\u103c\u1031", "New non-forest": "\u101e\u1005\u103a\u1010\u1031\u102c\u1019\u103e \u1021\u1001\u103c\u102c\u1038\u1019\u103c\u1031\u1021\u1016\u103c\u1005\u103a \u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u101e\u100a\u1037\u103a\u1014\u1031\u101b\u102c", "Plantations": "\u101e\u1005\u103a\u1010\u1031\u102c\u1005\u102d\u102f\u1000\u103a\u1001\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "New plantations": "\u1021\u101e\u1005\u103a\u1010\u100a\u103a\u1011\u1031\u102c\u1004\u103a\u101e\u1031\u102c \u1005\u102d\u102f\u1000\u103a\u1001\u1004\u103a\u1038\u1019\u103b\u102c\u1038", "Water": "\u101b\u1031\u1011\u102f", "New water": "\u1021\u101e\u1005\u103a\u1015\u1031\u102b\u103a\u101c\u102c\u101e\u1031\u102c \u101b\u1031\u1011\u102f", "Snow or ice": "\u1014\u103e\u1004\u103a\u1038 \u101e\u102d\u102f\u1037\u1019\u101f\u102f\u1010\u103a \u101b\u1031\u1001\u1032", "Forest classes show a fixed 2002\u20132014 assessment. Shifting cultivation is not a separate class; related changes are grouped under degraded forest.": "\u101e\u1005\u103a\u1010\u1031\u102c\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103c\u1031\u1015\u102f\u1036\u101e\u100a\u103a \u1042\u1040\u1040\u1042\u2013\u1042\u1040\u1041\u1044 \u1005\u1005\u103a\u1010\u1019\u103a\u1038\u1000\u102d\u102f\u101e\u102c \u1015\u103c\u101e\u100a\u103a\u104b \u101b\u103d\u103e\u1031\u1037\u1015\u103c\u1031\u102c\u1004\u103a\u1038\u1010\u1031\u102c\u1004\u103a\u101a\u102c\u1000\u102d\u102f \u101e\u102e\u1038\u1001\u103c\u102c\u1038\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1021\u1016\u103c\u1005\u103a \u1019\u1001\u103d\u1032\u1011\u102c\u1038\u1018\u1032 \u1006\u1000\u103a\u1005\u1015\u103a\u1015\u103c\u1031\u102c\u1004\u103a\u1038\u101c\u1032\u1019\u103e\u102f\u1019\u103b\u102c\u1038\u1000\u102d\u102f \u101a\u102d\u102f\u101a\u103d\u1004\u103a\u1038\u101e\u1031\u102c\u101e\u1005\u103a\u1010\u1031\u102c\u1021\u102f\u1015\u103a\u1005\u102f\u1010\u103d\u1004\u103a \u1011\u100a\u1037\u103a\u1011\u102c\u1038\u101e\u100a\u103a\u104b", "No satellite overlay selected.": "\u1002\u103c\u102d\u102f\u101f\u103a\u1010\u102f\u1019\u103c\u1031\u1015\u102f\u1036\u1021\u101c\u103d\u103e\u102c\u1000\u102d\u102f \u1019\u101b\u103d\u1031\u1038\u1011\u102c\u1038\u1015\u102b\u104b", "Source types in reports": "\u101e\u1010\u1004\u103a\u1038\u1015\u102b \u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038", "Classify the linked item": "\u101c\u1004\u1037\u103a\u1001\u103a\u1001\u103b\u102d\u1010\u103a\u1011\u102c\u1038\u101e\u100a\u1037\u103a \u1021\u1000\u103c\u1031\u102c\u1004\u103a\u1038\u1021\u101b\u102c\u1000\u102d\u102f \u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1001\u103d\u1032\u101b\u1014\u103a", "Save source type": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038 \u101e\u102d\u1019\u103a\u1038\u101b\u1014\u103a", "Source types": "\u101b\u1004\u103a\u1038\u1019\u103c\u1005\u103a\u1021\u1019\u103b\u102d\u102f\u1038\u1021\u1005\u102c\u1038\u1019\u103b\u102c\u1038"}</script>
+
+
+<div class="pagehead"><div>
+<h1>သတင်းများ</h1>
+<p>67 ပုဒ် · 67 ဖြစ်ရပ် · 0 ခု အတည်ပြုပြီး</p>
+</div>
+<a class="btn secondary" href="/myanmar-environmental-crime-watch-overview/my/news/?language=my" lang="my"><i data-lucide="newspaper"></i> မြန်မာသတင်းများ</a></div>
+
+<section class="status-summary" aria-label="ပြသထားသော စိစစ်မှုအခြေအနေ">
+<span>ပြသထားသော စိစစ်မှုအခြေအနေ</span>
+<span class="status Unverified">အတည်မပြုရသေး <b>0</b></span><span class="status Reported">သတင်းဖော်ပြပြီး <b>67</b></span><span class="status Corroborated">ထပ်ဆင့်အတည်ပြုပြီး <b>0</b></span><span class="status Verified">အတည်ပြုပြီး <b>0</b></span><span class="status Disputed">ကွဲလွဲနေသည် <b>0</b></span>
+
+<p>Reported ဆိုသည်မှာ ချိတ်ဆက်ထားသောရင်းမြစ်က ဖော်ပြချက်ကို ထောက်ခံကြောင်း စိစစ်သူက စစ်ဆေးထားခြင်း ဖြစ်သည်။ Verified အတွက် ဦးဆောင်စိစစ်သူက မူရင်းအထောက်အထားကို စစ်ဆေးရသည်။ မည်သည့်အခြေအနေမှ ပြစ်မှုကျူးလွန်ကြောင်း သတ်မှတ်ခြင်း မဟုတ်ပါ။</p>
+</section>
+
+
+
+<form class="filters card">
+<input type="search" name="q" aria-label="ရှာရန်" placeholder="စကားလုံး သို့မဟုတ် သယံဇာတ" value="">
+<select name="category" aria-label="အမျိုးအစား"><option value="">အမျိုးအစားအားလုံး</option><option value="timber" >သစ်</option><option value="wildlife" >တောရိုင်းတိရစ္ဆာန်</option></select>
+
+<select name="region" aria-label="ဒေသ"><option value="">ဒေသအားလုံး</option><option value="Rakhine" >ရခိုင်</option><option value="Chin" >ချင်း</option><option value="Kachin" >ကချင်</option><option value="Sagaing" >စစ်ကိုင်း</option><option value="Shan" >ရှမ်း</option><option value="Kayah" >ကယား</option><option value="Naypyidaw" >နေပြည်တော်</option><option value="Kayin" >ကရင်</option><option value="Mon" >မွန်</option><option value="Tanintharyi" >တနင်္သာရီ</option><option value="Ayeyarwady" >ဧရာဝတီ</option><option value="Yangon" >ရန်ကုန်</option><option value="Bago" >ပဲခူး</option><option value="Magway" >မကွေး</option><option value="Mandalay" >မန္တလေး</option></select>
+<details class="more-filters" ><summary>ထပ်မံရွေးရန်</summary><div class="extra-filters">
+<select name="status" aria-label="စိစစ်အတည်ပြုမှု"><option value="">အခြေအနေအားလုံး</option><option value="Unverified" >အတည်မပြုရသေး</option><option value="Reported" >သတင်းဖော်ပြပြီး</option><option value="Corroborated" >ထပ်ဆင့်အတည်ပြုပြီး</option><option value="Verified" >အတည်ပြုပြီး</option><option value="Disputed" >ကွဲလွဲနေသည်</option></select>
+<select name="source" aria-label="ထုတ်ဝေသူ"><option value="">ထုတ်ဝေသူအားလုံး</option><option >Ayeyarwaddy Times</option><option >Democratic Voice of Burma</option><option >Global New Light of Myanmar</option><option >Kachin News Group</option><option >Kantarawaddy Times</option><option >Mongabay</option><option >Myaelatt Athan English</option><option >Myitkyina Journal</option><option >Network Media Group</option><option >The Irrawaddy</option><option >Zalen Media</option></select>
+<select name="evidence_type" aria-label="ရင်းမြစ်အမျိုးအစား">
+<option value="">ရင်းမြစ်အမျိုးအစားအားလုံး</option>
+<option value="unclassified" >မခွဲရသေး</option><option value="primary" >မူရင်းရင်းမြစ်</option><option value="secondary" >ဒုတိယရင်းမြစ်</option><option value="other" >အခြားရင်းမြစ်</option>
+</select>
+<select name="language" aria-label="ဘာသာစကား"><option value="">ဘာသာစကားအားလုံး</option><option value="en" >အင်္ဂလိပ်</option><option value="my" >မြန်မာ</option></select>
+<label>စတင်ရက် <input name="from" type="date" value=""></label><label>နောက်ဆုံးရက် <input name="to" type="date" value=""></label>
+<select name="sort" aria-label="စီရန်"><option value="-published">အသစ်မှအဟောင်း</option><option value="published">အဟောင်းမှအသစ်</option><option value="category__name">အမျိုးအစား</option><option value="status">အခြေအနေ</option><option value="-collected">အသစ်ထည့်ထားသော</option><option value="location__name">ဒေသ</option></select>
+</div></details>
+
+<button>ရွေးချယ်ပြရန်</button><a href="/myanmar-environmental-crime-watch-overview/my/news/">ပြန်စရန်</a></form>
+
+
+
+
+
+
+<section class="card"><div class="head"><h2>သတင်းများ</h2><span>67 ခု</span></div>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/d06427e3-69e3-4441-ba68-609c1a792c70/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>4 May 2017</span></div>
+<strong>တရားမဝင် သစ်ခုတ်မှု သတင်း · Mongabay</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/8401ab9b-2fce-4a14-99bd-07a715a520b8/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>7 Apr 2017</span></div>
+<strong>သစ်တောနှင့် သစ်ကုန်သွယ်မှု သတင်း · The Irrawaddy</strong><div class="wood-label"><i data-lucide="trees"></i> ကျွန်း</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/02a5b739-8ce7-4985-b86d-6efe0c5b0b50/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>12 Feb 2017</span></div>
+<strong>တရားမဝင် သစ်ခုတ်မှု သတင်း · Mongabay</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/039fb4f7-929f-4c97-9081-2a326a303340/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>တောရိုင်းတိရစ္ဆာန်</span><span>17 Jan 2017</span></div>
+<strong>တရားမဝင် အမဲလိုက်မှု သတင်း · The Irrawaddy</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/6b7c6eb9-0844-46ae-8a75-7b0ccaa75751/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>13 Dec 2016</span></div>
+<strong>တရားမဝင် သစ်ခုတ်မှု သတင်း · Mongabay</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/38216c2e-1ba5-4855-9920-08a07e6910a4/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>16 Nov 2016</span></div>
+<strong>တရားမဝင် သစ်ခုတ်မှု သတင်း · Mongabay</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/319fe65a-51e2-4f43-969b-0ea4672d9d79/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>21 Sep 2016</span></div>
+<strong>တရားမဝင် သစ်ခုတ်မှု သတင်း · The Irrawaddy</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy · ကချင် <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/bd5bab83-0bd3-41cf-80b3-df46bf045a53/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>20 Sep 2016</span></div>
+<strong>တရားမဝင် သစ်ခုတ်မှု သတင်း · Democratic Voice of Burma</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Democratic Voice of Burma · ကချင် <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/22dec46e-ac41-460d-b208-394a3d045919/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>12 Sep 2016</span></div>
+<strong>သစ်တောပြုန်းတီးမှု သတင်း · Mongabay</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/c3c90c8a-01f2-4a1b-9434-040140a20349/">
+<div class="meta"><span class="topic wildlife"><i data-lucide="paw-print"></i>တောရိုင်းတိရစ္ဆာန်</span><span>6 Jun 2016</span></div>
+<strong>တောရိုင်းတိရစ္ဆာန် မှောင်ခိုမှု သတင်း · Democratic Voice of Burma</strong>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Democratic Voice of Burma <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/5ac4d758-a4f9-4083-b345-a2442db34047/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>10 Mar 2016</span></div>
+<strong>သစ်မှောင်ခိုမှု သတင်း · Mongabay</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">Mongabay <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+<a class="story" href="/myanmar-environmental-crime-watch-overview/my/incident/4fd732c4-e981-4ab3-a252-98ac01b53349/">
+<div class="meta"><span class="topic timber"><i data-lucide="trees"></i>သစ်</span><span>8 Dec 2015</span></div>
+<strong>တရားမဝင် သစ် သတင်း · The Irrawaddy</strong><div class="wood-label"><i data-lucide="trees"></i> သစ်အမည်မဖော်ပြ</div>
+<div class="source-types"><span>unclassified</span></div>
+<div class="byline">The Irrawaddy <span class="status Reported">သတင်းဖော်ပြပြီး</span></div>
+</a>
+</section>
+
+
+<div class="pager"><a href="/myanmar-environmental-crime-watch-overview/my/news/?&amp;page=4">← ရှေ့သို့</a> စာမျက်နှာ 5 / 6 <a href="/myanmar-environmental-crime-watch-overview/my/news/?&amp;page=6">နောက်သို့ →</a></div>
+
+<script id="charts" type="application/json">{"Publication year": {"2015": 8, "2016": 7, "2017": 11, "2018": 6, "2019": 5, "2020": 3, "2021": 8, "2022": 8, "2023": 5, "2025": 2, "2026": 4}, "Categories": {"Timber": 52, "Wildlife": 15}, "States and regions": {"Unassigned": 46, "Ayeyarwady": 4, "Kayah": 3, "Bago": 3, "Kachin": 3, "Mandalay": 2, "Yangon": 2, "Sagaing": 1, "Magway": 1, "Tanintharyi": 1, "Rakhine": 1}, "Review status": {"Reported": 67}, "Reporting timeline": {"2015-01": 3, "2015-03": 1, "2015-07": 1, "2015-09": 2, "2015-12": 1, "2016-03": 1, "2016-06": 1, "2016-09": 3, "2016-11": 1, "2016-12": 1, "2017-01": 1, "2017-02": 1, "2017-04": 1, "2017-05": 4, "2017-06": 2, "2017-11": 2, "2018-02": 1, "2018-03": 1, "2018-04": 1, "2018-07": 1, "2018-10": 1, "2018-12": 1, "2019-03": 1, "2019-04": 2, "2019-06": 1, "2019-11": 1, "2020-04": 1, "2020-05": 1, "2020-06": 1, "2021-02": 1, "2021-03": 1, "2021-05": 2, "2021-06": 1, "2021-07": 1, "2021-08": 1, "2021-09": 1, "2022-01": 1, "2022-02": 1, "2022-04": 1, "2022-05": 1, "2022-06": 2, "2022-07": 1, "2022-08": 1, "2023-02": 1, "2023-05": 2, "2023-07": 2, "2025-02": 1, "2025-09": 1, "2026-05": 2, "2026-08": 1, "2026-10": 1}, "Articles by year": {"2015": 8, "2016": 7, "2017": 11, "2018": 6, "2019": 5, "2020": 3, "2021": 8, "2022": 8, "2023": 5, "2025": 2, "2026": 4}, "Articles by publisher": {"Mongabay": 24, "The Irrawaddy": 22, "Democratic Voice of Burma": 4, "Zalen Media": 3, "Kantarawaddy Times": 3, "Ayeyarwaddy Times": 3, "Global New Light of Myanmar": 3, "Network Media Group": 2, "Kachin News Group": 1, "Myaelatt Athan English": 1, "Myitkyina Journal": 1}, "Wildlife mentions": {"Elephant": 9}}</script>
+
+<footer>မြန်မာ့ပတ်ဝန်းကျင်ဆိုင်ရာ မှုခင်းစောင့်ကြည့်ရေး <span>အများပြည်သူကြည့်ရှုမှု · မစိစစ်ရသေးသော မှတ်တမ်းများကို ဖျောက်ထားသည်</span></footer>
+</main>
+</div>
+
+</body></html>
