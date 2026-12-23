@@ -24,6 +24,137 @@ document.addEventListener("keydown", (e) => {
     document.querySelector(".search input")?.focus();
   }
 });
+async function bindStaticFilters() {
+  if (!window.MEW_STATIC_ROOT) return;
+  const form = document.querySelector("form.filters");
+  if (!form || location.pathname.includes("/explorer/")) return;
+  const filterNames = [
+    "q", "category", "region", "status", "source", "evidence_type",
+    "language", "from", "to", "sort", "tree", "wood_form",
+  ];
+  const params = new URLSearchParams(location.search);
+  for (const control of form.elements) {
+    if (control.name && params.has(control.name) && control.type !== "checkbox")
+      control.value = params.get(control.name);
+  }
+  const panel = document.createElement("section");
+  panel.className = "card static-results";
+  panel.hidden = true;
+  panel.setAttribute("aria-live", "polite");
+  form.insertAdjacentElement("afterend", panel);
+  let records;
+  try {
+    const response = await fetch(
+      window.MEW_STATIC_ROOT + "/static/filter-reports-" +
+        (my ? "my" : "en") + ".json",
+    );
+    if (!response.ok) throw new Error("Public filter index unavailable");
+    records = await response.json();
+  } catch {
+    form.addEventListener("submit", (event) => event.preventDefault());
+    panel.hidden = true;
+    return;
+  }
+
+  function apply(values) {
+    panel.hidden = false;
+    for (const card of document.querySelectorAll("a.story")) card.hidden = true;
+    for (const pager of document.querySelectorAll(".pager")) pager.hidden = true;
+    const term = (values.get("q") || "").trim().toLocaleLowerCase();
+    const selectedCategory = values.get("category") || "";
+    const currentPath = location.pathname;
+    const fixedTopic = currentPath.includes("/timber/")
+      ? "timber"
+      : currentPath.includes("/wildlife/") ? "wildlife" : "";
+    let matches = records.filter((item) => {
+      if (fixedTopic && item.category_key !== fixedTopic) return false;
+      if (selectedCategory && item.category_key !== selectedCategory) return false;
+      if (term && !item.search.toLocaleLowerCase().includes(term)) return false;
+      if (values.get("region") && item.region_key !== values.get("region")) return false;
+      if (values.get("status") && item.status_key !== values.get("status")) return false;
+      if (values.get("source") && !item.sources.includes(values.get("source"))) return false;
+      if (values.get("evidence_type") && !item.source_types.includes(values.get("evidence_type"))) return false;
+      if (values.get("language") && item.language !== values.get("language")) return false;
+      if (values.get("from") && (!item.published || item.published < values.get("from"))) return false;
+      if (values.get("to") && (!item.published || item.published > values.get("to"))) return false;
+      if (values.get("tree") && !item.trees.includes(values.get("tree"))) return false;
+      if (values.get("wood_form") && !item.wood_forms.includes(values.get("wood_form"))) return false;
+      return true;
+    });
+    const sort = values.get("sort") || "-published";
+    if (sort === "published") matches.sort((a, b) => a.published.localeCompare(b.published));
+    else if (sort === "category__name") matches.sort((a, b) => a.category.localeCompare(b.category));
+    else if (sort === "status") matches.sort((a, b) => a.status.localeCompare(b.status));
+    else if (sort === "location__name") matches.sort((a, b) => a.region.localeCompare(b.region));
+    else if (sort === "-collected") matches.sort((a, b) => b.collected.localeCompare(a.collected));
+    else matches.sort((a, b) => b.published.localeCompare(a.published));
+
+    panel.replaceChildren();
+    const head = document.createElement("div");
+    head.className = "head";
+    const heading = document.createElement("h2");
+    heading.textContent = tr("Reports");
+    const count = document.createElement("span");
+    count.textContent = String(matches.length);
+    head.append(heading, count);
+    panel.append(head);
+    if (!matches.length) {
+      const empty = document.createElement("div");
+      empty.className = "empty";
+      empty.textContent = tr("No matching reports");
+      panel.append(empty);
+      return;
+    }
+    for (const item of matches) {
+      const card = document.createElement("a");
+      card.className = "story";
+      card.href = window.MEW_STATIC_ROOT + (my ? "/my" : "") +
+        "/incident/" + encodeURIComponent(item.id) + "/";
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      const category = document.createElement("span");
+      category.className = "topic " + item.category_key;
+      category.textContent = item.category;
+      const date = document.createElement("span");
+      date.textContent = item.published || tr("Undated");
+      meta.append(category, date);
+      const title = document.createElement("strong");
+      title.textContent = item.title;
+      const byline = document.createElement("div");
+      byline.className = "byline";
+      byline.textContent = [item.sources.join(" · "), item.region, item.status]
+        .filter(Boolean).join(" · ");
+      card.append(meta, title, byline);
+      panel.append(card);
+    }
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const values = new URLSearchParams(new FormData(form));
+    const query = new URLSearchParams();
+    for (const name of filterNames)
+      if (values.get(name)) query.set(name, values.get(name));
+    const queryString = query.toString();
+    history.pushState({}, "", location.pathname + (queryString ? "?" + queryString : ""));
+    apply(query);
+  });
+  if (filterNames.some((name) => params.has(name))) apply(params);
+  window.addEventListener("popstate", () => {
+    const current = new URLSearchParams(location.search);
+    for (const control of form.elements) {
+      if (control.name && control.type !== "checkbox")
+        control.value = current.get(control.name) || "";
+    }
+    if (filterNames.some((name) => current.has(name))) apply(current);
+    else {
+      panel.replaceChildren();
+      panel.hidden = true;
+      document.querySelectorAll("a.story, .pager").forEach((item) => { item.hidden = false; });
+    }
+  });
+}
+bindStaticFilters();
 if ($("next")) {
   function tick() {
     let t = Math.ceil((new Date($("next").dataset.next) - Date.now()) / 60000);
