@@ -146,7 +146,7 @@ textarea {
 input[type="range"] {
   accent-color: var(--green);
 }
-aside {
+body > aside {
   position: fixed;
   inset: 0 auto 0 0;
   width: var(--rail);
@@ -1120,7 +1120,7 @@ footer {
   :root {
     --rail: 198px;
   }
-  aside {
+  body > aside {
     padding: 0 10px;
   }
   .split {
@@ -1151,12 +1151,12 @@ footer {
   :root {
     --rail: 0px;
   }
-  aside {
+  body > aside {
     width: 232px;
     transform: translateX(-100%);
     transition: transform 0.2s;
   }
-  .expanded aside {
+  .expanded > aside {
     transform: translateX(0);
   }
   .expanded #veil {
