@@ -1,0 +1,106 @@
+{
+  "document": "CSO Myanmar Statistical Yearbook 2023, Part 3",
+  "source_url": "https://monpifer.gov.mm/sites/default/files/upload_pdf/2024/12/SYB%202023%20%28Part-3%29_0.pdf",
+  "source_organization": "Central Statistical Organization; Myanma Timber Enterprise; Forest Department; Dry Zone Greening Department; Department of Co-operative; Department of Agriculture",
+  "transcribed_utc": "2026-12-24T13:55:14+00:00",
+  "rows": 1816,
+  "tables": {
+    "10.05": {
+      "title": "Processing of teak and hardwood logs extraction",
+      "printed_pages": "383"
+    },
+    "10.06": {
+      "title": "Production and distribution of teak",
+      "printed_pages": "383–384"
+    },
+    "10.07": {
+      "title": "Production and distribution of hardwood",
+      "printed_pages": "384–385"
+    },
+    "10.08": {
+      "title": "Teak and hardwood milling throughput and outturn by states and regions",
+      "printed_pages": "385–386"
+    },
+    "10.09": {
+      "title": "Local distribution of teak and hardwood",
+      "printed_pages": "387"
+    },
+    "10.10": {
+      "title": "Establishment of forest plantation",
+      "printed_pages": "388"
+    },
+    "10.11": {
+      "title": "Establishment of plantation in Dry Zone by region",
+      "printed_pages": "388"
+    },
+    "10.12": {
+      "title": "Dry Zone plantation by purpose",
+      "printed_pages": "389"
+    },
+    "10.13": {
+      "title": "Conservation of natural forest in Dry Zone",
+      "printed_pages": "389–390"
+    },
+    "10.14": {
+      "title": "Utilization of fuel wood substitute energy in Dry Zone",
+      "printed_pages": "390"
+    },
+    "10.15": {
+      "title": "Plantation of teak trees",
+      "printed_pages": "390–391"
+    },
+    "10.16": {
+      "title": "Plantation of hardwood trees",
+      "printed_pages": "391"
+    },
+    "10.17": {
+      "title": "Girdling and green teak marking by states and regions",
+      "printed_pages": "392"
+    },
+    "10.18": {
+      "title": "Forest operations",
+      "printed_pages": "392–393"
+    },
+    "10.19": {
+      "title": "Production of minor forest products",
+      "printed_pages": "394"
+    }
+  },
+  "fiscal_years": [
+    "2010-2011",
+    "2015-2016",
+    "2017-2018",
+    "2018-2019",
+    "2019-2020",
+    "2020-2021",
+    "2021-2022",
+    "2022-2023"
+  ],
+  "limitations": [
+    "These tables are forestry and timber-sector context, not verified incidents or proof of illegal activity.",
+    "The CSO source prints units such as Cubic Ton, Acre, (000) Cu-Ton and Thousand No.; values and units are preserved as printed.",
+    "A (000) prefix is not multiplied into numeric_value. Preserve reported_value_raw and reported_unit when interpreting or converting.",
+    "Source dashes mean no value is printed and are not converted to zero. They do not prove no activity occurred.",
+    "Some table rows labelled US$ appear under a Cubic Ton table heading. They are retained with the row-label conflict documented; scale is unspecified.",
+    "The 2023 Yearbook uses selected fiscal years, with 2021-2022 and 2022-2023 identified as Apr-Mar. Not every year is present.",
+    "Hardwood is a broad source category, not a botanical species. Plantation species names are not a list of wild-tree composition.",
+    "Source table transcription has not been independently validated against original administrative records."
+  ],
+  "quality_checks": [
+    {
+      "check": "Teak plantation tree count: beginning + planted = end",
+      "result": "2018-2019 differs by one thousand trees: 43,954 + 561 = 44,515; reported end count is 44,516.",
+      "action": "Keep the source values unchanged."
+    },
+    {
+      "check": "Hardwood plantation tree count: beginning + planted = end",
+      "result": "Differences of one thousand trees appear in 2017-2018, 2018-2019, 2019-2020, 2020-2021 and 2021-2022; see the underlying rows. The 2020-2021 and 2021-2022 beginning/planted/end counts repeat in the source.",
+      "action": "Keep the source values unchanged; do not reconcile the printed totals."
+    },
+    {
+      "check": "Teak/hardwood extraction regional arithmetic",
+      "result": "The new 2017-2018 and 2018-2019 state/region rows reconcile to their printed total rows. The 2020-2021 Shan mismatch is listed in the separate regional-extraction metadata.",
+      "action": "No values changed."
+    }
+  ]
+}

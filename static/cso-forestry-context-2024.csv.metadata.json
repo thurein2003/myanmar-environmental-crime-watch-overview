@@ -1,0 +1,147 @@
+{
+  "document": "CSO Myanmar Statistical Yearbook 2024, Part 2",
+  "source_url": "https://www.csostat.gov.mm/FileUpload/cso/FileDownload/MSYB%202024%20-%20Part-2.pdf",
+  "source_organization": "Central Statistical Organization; Forest Department; Myanma Timber Enterprise",
+  "transcribed_utc": "2026-12-24T14:10:32+00:00",
+  "rows": 1279,
+  "tables": {
+    "10.01": {
+      "title": "Permanent forest estate by states and regions",
+      "printed_pages": "376–378",
+      "rows": 336
+    },
+    "10.02": {
+      "title": "Reserved forest and protected public forest area",
+      "printed_pages": "379",
+      "rows": 28
+    },
+    "10.03": {
+      "title": "Forest cover status in Myanmar",
+      "printed_pages": "379",
+      "rows": 14
+    },
+    "10.05": {
+      "title": "Processing of teak and hardwood log extraction",
+      "printed_pages": "382–383",
+      "rows": 8
+    },
+    "10.06": {
+      "title": "Production and distribution of teak",
+      "printed_pages": "383–384",
+      "rows": 25
+    },
+    "10.07": {
+      "title": "Production and distribution of hardwood",
+      "printed_pages": "384–385",
+      "rows": 26
+    },
+    "10.08": {
+      "title": "Teak and hardwood milling throughput and outturn by states and regions",
+      "printed_pages": "385–386",
+      "rows": 64
+    },
+    "10.09": {
+      "title": "Local distribution of teak and hardwood",
+      "printed_pages": "387",
+      "rows": 5
+    },
+    "10.10": {
+      "title": "Establishment of forest plantation",
+      "printed_pages": "388",
+      "rows": 21
+    },
+    "10.11": {
+      "title": "Establishment of plantation in Dry Zone by region",
+      "printed_pages": "388",
+      "rows": 4
+    },
+    "10.12": {
+      "title": "Dry Zone plantation by purpose",
+      "printed_pages": "389",
+      "rows": 6
+    },
+    "10.13": {
+      "title": "Conservation of natural forest in Dry Zone",
+      "printed_pages": "389",
+      "rows": 4
+    },
+    "10.14": {
+      "title": "Utilization of fuelwood substitute energy in Dry Zone",
+      "printed_pages": "389",
+      "rows": 3
+    },
+    "10.15": {
+      "title": "Plantation of teak trees",
+      "printed_pages": "390",
+      "rows": 6
+    },
+    "10.16": {
+      "title": "Plantation of hardwood trees",
+      "printed_pages": "391",
+      "rows": 6
+    },
+    "10.17": {
+      "title": "Girdling and green teak marking by states and regions",
+      "printed_pages": "392",
+      "rows": 14
+    },
+    "10.18": {
+      "title": "Forest operations",
+      "printed_pages": "392–393",
+      "rows": 13
+    },
+    "10.19": {
+      "title": "Production of minor forest products",
+      "printed_pages": "394",
+      "rows": 24
+    },
+    "10.21": {
+      "title": "Saw mills by states and regions",
+      "printed_pages": "398–399",
+      "rows": 336
+    },
+    "10.22": {
+      "title": "Working elephants used in timber extraction by states and regions",
+      "printed_pages": "400",
+      "rows": 336
+    }
+  },
+  "fiscal_years": [
+    "2010-2011",
+    "2015-2016",
+    "2019-2020",
+    "2020-2021",
+    "2021-2022",
+    "2022-2023",
+    "2023-2024"
+  ],
+  "regions": [
+    "Union",
+    "Kachin State",
+    "Kayah State",
+    "Kayin State",
+    "Chin State",
+    "Sagaing Region",
+    "Taninthayi Region",
+    "Bago Region",
+    "Magway Region",
+    "Mandalay Region",
+    "Mon State",
+    "Rakhine State",
+    "Yangon Region",
+    "Shan State",
+    "Ayeyawady Region",
+    "Nay Pyi Taw"
+  ],
+  "limitations": [
+    "Permanent forest estate and reserved/public forest area are legal or administrative designations; they are not a direct measure of intact natural forest or tree-cover loss.",
+    "CSO Table 10.03 is national forest-cover area. The source says the 2020 measure was estimated from 2010 and 2015; 2021-2024 entries are marked provisional in the table.",
+    "The 2023-2024(p.a) rows in Table 10.01 and Table 10.02 are identified by the source as provisional annual data.",
+    "Parenthetical (r) and (p) markers remain in reported_value_raw. numeric_value strips these markers for arithmetic while data_note describes their meaning.",
+    "A dash is no value printed by the source. It is not converted to zero and does not demonstrate no activity.",
+    "Table 10.22 counts working elephants used in timber extraction, not wild elephant populations, timber volume or illegal activity.",
+    "Table 10.21 counts saw mills, recutting mills and domestic industrial mills; counts do not establish operating status or legality.",
+    "The yearbook uses selected years, not annual observations for every year.",
+    "Tables 10.05-10.19 include only 2023-2024 current-year additions. For earlier selected years, use the separate CSO 2023 Yearbook extract so its source edition remains explicit."
+  ]
+}
