@@ -1,0 +1,80 @@
+{
+  "source_url": "https://comtrade.un.org/en/api-docs",
+  "api_endpoint": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+  "retrieved_utc": "2026-12-24T13:24:03+00:00",
+  "reporter": "Myanmar",
+  "reporter_code": 104,
+  "partner": "World",
+  "partner_code": 0,
+  "period_range_requested": [
+    2015,
+    2025
+  ],
+  "products": {
+    "4403": "Wood in the rough",
+    "4407": "Wood sawn or chipped lengthwise",
+    "4409": "Wood continuously shaped",
+    "4412": "Plywood and veneered panels"
+  },
+  "flows_requested": [
+    "M",
+    "X"
+  ],
+  "queries_attempted": 44,
+  "rows_returned": 81,
+  "empty_queries": [],
+  "failed_queries": [],
+  "note": "Trade context only, not an incident or proof of illegal activity. Values, units, classification and estimation/reporting flags are preserved from the public preview response. Missing or empty queries are not interpreted as zero. Product codes are a selected subset of timber-related HS headings, not all wood products. The current rows include API non-reported and estimated values; use the flag_counts and row-level flags before interpretation.",
+  "flag_counts": {
+    "isReported": {
+      "False": 81
+    },
+    "isQtyEstimated": {
+      "False": 31,
+      "True": 50
+    },
+    "isNetWgtEstimated": {
+      "False": 18,
+      "True": 63
+    }
+  },
+  "flow_combinations_requested": 88,
+  "flow_combinations_returned": 81,
+  "missing_flow_combinations": [
+    {
+      "year": 2020,
+      "cmd_code": "4403",
+      "flow": "M"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4409",
+      "flow": "X"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4403",
+      "flow": "M"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4403",
+      "flow": "M"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4403",
+      "flow": "M"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4407",
+      "flow": "M"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4403",
+      "flow": "M"
+    }
+  ]
+}
