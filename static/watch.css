@@ -2155,6 +2155,14 @@ body:has(.lightbox[open]) {
 .import-row-summary{display:flex;flex-wrap:wrap;gap:7px;padding:0 18px 13px;color:var(--muted);font-size:11px}
 .import-row-summary span{display:inline-flex;gap:5px;border:1px solid var(--line);border-radius:20px;padding:3px 9px}
 .import-grid .card{margin:0}
+.contributor-evidence{margin-top:8px;max-width:760px}
+.contributor-evidence summary{cursor:pointer;color:var(--green);font-weight:600}
+.contributor-evidence dl{display:grid;grid-template-columns:minmax(125px,180px) minmax(0,1fr);gap:5px 12px;margin:12px 0}
+.contributor-evidence dl>div{display:contents}
+.contributor-evidence dt{color:var(--muted);font-size:12px}
+.contributor-evidence dd{margin:0;overflow-wrap:anywhere;font-size:13px}
+.contributor-evidence>p{margin:8px 0 0;color:var(--muted);font-size:12px}
+@media(max-width:640px){.contributor-evidence dl{grid-template-columns:1fr;gap:2px}.contributor-evidence dd{margin-bottom:7px}}
 .import-upload .inner{display:grid;gap:14px}
 .import-form{display:grid;gap:12px;padding-top:8px}
 .import-form label{display:grid;gap:7px;font-weight:600}
