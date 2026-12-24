@@ -1,0 +1,52 @@
+{
+  "source_url": "https://bulks-faostat.fao.org/production/Forestry_E_All_Data_(Normalized).zip",
+  "source_file": "Forestry_E_All_Data_(Normalized).csv",
+  "retrieved_utc": "2026-12-24T08:34:39+00:00",
+  "area": "Myanmar",
+  "rows": 3105,
+  "year_min": 1961,
+  "year_max": 2025,
+  "items_present": [
+    "Further processed sawnwood (export/import)",
+    "Further processed sawnwood, coniferous (export/import)",
+    "Further processed sawnwood, non-coniferous (export/import)",
+    "Industrial roundwood",
+    "Industrial roundwood, coniferous",
+    "Industrial roundwood, coniferous (export/import)",
+    "Industrial roundwood, non-coniferous",
+    "Industrial roundwood, non-coniferous (export/import)",
+    "Laminated Veneer Lumber (LVL)",
+    "Other industrial roundwood",
+    "Other industrial roundwood, non-coniferous (removals)",
+    "Roundwood",
+    "Roundwood, coniferous",
+    "Roundwood, non-coniferous",
+    "Sawlogs and veneer logs",
+    "Sawlogs and veneer logs, coniferous",
+    "Sawlogs and veneer logs, non-coniferous",
+    "Sawnwood",
+    "Sawnwood, coniferous",
+    "Sawnwood, non-coniferous",
+    "Veneer sheets",
+    "Wood chips and particles",
+    "Wood chips, particles and residues",
+    "Wood residues",
+    "Wood-based panels"
+  ],
+  "items_requested_but_absent": [],
+  "elements": {
+    "Export quantity": 675,
+    "Export value": 753,
+    "Import quantity": 369,
+    "Import value": 447,
+    "Production": 294,
+    "Removals quantity": 567
+  },
+  "flags": {
+    "A": 941,
+    "E": 1150,
+    "I": 83,
+    "X": 931
+  },
+  "note": "Source values, units, flags and notes are preserved. This is national forest-products context, not an incident dataset or species-level timber record."
+}

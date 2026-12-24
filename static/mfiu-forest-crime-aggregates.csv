@@ -1,0 +1,30 @@
+record_type,year,period,organization,timber_amount,timber_unit,car_count,source_url,source_page,quality_note
+monthly,2021,January,,2977.3280,Ton,95,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,February,,528.9370,Ton,32,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,March,,302.7619,Ton,32,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,April,,1172.1301,Ton,61,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,May,,936.1016,Ton,74,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,June,,698.0280,Ton,89,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,July,,410.9713,Ton,46,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,August,,718.0047,Ton,43,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,September,,479.7032,Ton,51,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,October,,414.0954,Ton,52,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,November,,490.8765,Ton,51,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2021,December,,555.1333,Ton,48,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+reported_total,2021,year total,,9684.0710,Ton,674,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,Source-reported total; monthly values sum to this value
+monthly,2022,January,,2066.8702,Ton,69,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,February,,1391.6462,Ton,51,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,March,,1355.6069,Ton,51,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,April,,1391.0409,Ton,66,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,May,,753.1471,Ton,50,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,June,,478.3475,Ton,35,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,July,,1037.3680,Ton,41,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,August,,615.4022,Ton,52,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,September,,536.7943,Ton,58,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,As printed in the monthly table; no region or tree-level breakdown
+monthly,2022,October,,624.1977,Ton,23,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,Table includes October even though the narrative says January to September
+reported_total,2022,year total,,10178.4156,Ton,496,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,4,Retained as printed; report narrative says through September while table includes October; monthly timber values sum to 9626.2233 through September and 10250.4210 through October
+organization_total,2022,April-October,Army,656.5296,Ton,,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,3,Organization breakdown as printed
+organization_total,2022,April-October,Myanmar Police Force,106.4224,Ton,,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,3,Organization breakdown as printed
+organization_total,2022,April-October,Custom,0.3860,Ton,,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,3,Organization breakdown as printed
+organization_total,2022,April-October,Forest Department,4600.9543,Ton,,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,3,Organization breakdown as printed
+organization_total,2022,April-October,Total,5364.2923,Ton,,https://mfiu.gov.mm/sites/default/files/document/files/Forest%20Typology%20%28english%29.pdf,3,Source-reported aggregate total; differs from the sum of Apr-Oct monthly rows
