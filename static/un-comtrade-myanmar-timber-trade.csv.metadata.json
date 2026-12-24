@@ -1,80 +1,1370 @@
 {
   "source_url": "https://comtrade.un.org/en/api-docs",
   "api_endpoint": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
-  "retrieved_utc": "2026-12-24T13:24:03+00:00",
+  "retrieved_utc": "2026-12-24T15:53:42+00:00",
   "reporter": "Myanmar",
   "reporter_code": 104,
-  "partner": "World",
-  "partner_code": 0,
+  "partner_filter": null,
+  "partner_scope": "All partner rows returned by the public preview. partnerCode 0 is the World aggregate and overlaps country partner rows; never sum World and country rows together.",
+  "partner_reference_url": "https://comtradeapi.un.org/files/v1/app/reference/partnerAreas.json",
+  "partner_reference_rows": 310,
+  "partner_reference_error": "",
   "period_range_requested": [
-    2015,
+    2010,
     2025
   ],
   "products": {
+    "4401": "Fuel wood, chips, residues and wood waste",
+    "4402": "Wood charcoal",
     "4403": "Wood in the rough",
+    "4404": "Hoopwood, poles, stakes and similar wood",
+    "4405": "Wood wool and wood flour",
+    "4406": "Railway or tramway sleepers of wood",
     "4407": "Wood sawn or chipped lengthwise",
+    "4408": "Veneer sheets and sheets for plywood",
     "4409": "Wood continuously shaped",
-    "4412": "Plywood and veneered panels"
+    "4410": "Particle board and similar board",
+    "4411": "Fibreboard of wood",
+    "4412": "Plywood and veneered panels",
+    "4413": "Densified wood",
+    "4414": "Wooden frames for paintings and similar objects",
+    "4415": "Wooden packing cases, pallets and cable-drums",
+    "4416": "Casks, barrels, vats and coopers' products",
+    "4417": "Tools, tool bodies and handles of wood",
+    "4418": "Builders' joinery and carpentry of wood",
+    "4419": "Tableware and kitchenware of wood",
+    "4420": "Wood marquetry, caskets and ornaments",
+    "4421": "Other articles of wood"
   },
   "flows_requested": [
     "M",
     "X"
   ],
-  "queries_attempted": 44,
-  "rows_returned": 81,
-  "empty_queries": [],
-  "failed_queries": [],
-  "note": "Trade context only, not an incident or proof of illegal activity. Values, units, classification and estimation/reporting flags are preserved from the public preview response. Missing or empty queries are not interpreted as zero. Product codes are a selected subset of timber-related HS headings, not all wood products. The current rows include API non-reported and estimated values; use the flag_counts and row-level flags before interpretation.",
+  "queries_attempted": 336,
+  "rows_returned": 1725,
+  "returned_rows_by_flow": {
+    "M": 837,
+    "X": 888
+  },
+  "partner_codes_by_flow": {
+    "M": [
+      "0",
+      "100",
+      "120",
+      "124",
+      "156",
+      "16",
+      "191",
+      "208",
+      "251",
+      "268",
+      "276",
+      "344",
+      "36",
+      "360",
+      "380",
+      "392",
+      "410",
+      "418",
+      "458",
+      "490",
+      "528",
+      "554",
+      "56",
+      "586",
+      "642",
+      "654",
+      "682",
+      "699",
+      "702",
+      "704",
+      "724",
+      "748",
+      "752",
+      "757",
+      "764",
+      "784",
+      "788",
+      "792",
+      "826",
+      "842",
+      "862"
+    ],
+    "X": [
+      "0",
+      "100",
+      "104",
+      "116",
+      "124",
+      "144",
+      "156",
+      "170",
+      "188",
+      "191",
+      "192",
+      "196",
+      "20",
+      "208",
+      "212",
+      "218",
+      "246",
+      "251",
+      "268",
+      "276",
+      "288",
+      "300",
+      "344",
+      "352",
+      "36",
+      "360",
+      "364",
+      "368",
+      "372",
+      "376",
+      "380",
+      "392",
+      "404",
+      "410",
+      "414",
+      "418",
+      "422",
+      "430",
+      "440",
+      "446",
+      "458",
+      "48",
+      "480",
+      "484",
+      "490",
+      "50",
+      "504",
+      "512",
+      "524",
+      "528",
+      "554",
+      "56",
+      "562",
+      "579",
+      "586",
+      "598",
+      "608",
+      "616",
+      "620",
+      "634",
+      "642",
+      "643",
+      "659",
+      "682",
+      "699",
+      "702",
+      "703",
+      "704",
+      "724",
+      "740",
+      "752",
+      "757",
+      "76",
+      "760",
+      "764",
+      "784",
+      "788",
+      "792",
+      "804",
+      "818",
+      "826",
+      "842",
+      "862",
+      "899",
+      "90",
+      "96"
+    ]
+  },
   "flag_counts": {
     "isReported": {
-      "False": 81
+      "False": 1199,
+      "True": 526
     },
     "isQtyEstimated": {
-      "False": 31,
-      "True": 50
+      "False": 836,
+      "True": 889
     },
     "isNetWgtEstimated": {
-      "False": 18,
-      "True": 63
+      "False": 874,
+      "True": 851
     }
   },
-  "flow_combinations_requested": 88,
-  "flow_combinations_returned": 81,
-  "missing_flow_combinations": [
+  "empty_queries": [
+    {
+      "year": 2010,
+      "cmd_code": "4401"
+    },
+    {
+      "year": 2010,
+      "cmd_code": "4406"
+    },
+    {
+      "year": 2010,
+      "cmd_code": "4413"
+    },
+    {
+      "year": 2010,
+      "cmd_code": "4414"
+    },
+    {
+      "year": 2011,
+      "cmd_code": "4405"
+    },
+    {
+      "year": 2011,
+      "cmd_code": "4406"
+    },
+    {
+      "year": 2011,
+      "cmd_code": "4413"
+    },
+    {
+      "year": 2012,
+      "cmd_code": "4406"
+    },
+    {
+      "year": 2016,
+      "cmd_code": "4406"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4406"
+    }
+  ],
+  "failed_queries": [
+    {
+      "year": 2017,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2017,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2017&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4403",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2018,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2018&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4403",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2019,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2019&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
     {
       "year": 2020,
       "cmd_code": "4403",
-      "flow": "M"
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
     },
     {
       "year": 2020,
       "cmd_code": "4409",
-      "flow": "X"
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2020,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2020&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
     },
     {
       "year": 2021,
       "cmd_code": "4403",
-      "flow": "M"
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2021,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2021&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
     },
     {
       "year": 2022,
       "cmd_code": "4403",
-      "flow": "M"
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2022,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2022&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4403",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2023,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2023&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
     },
     {
       "year": 2024,
       "cmd_code": "4403",
-      "flow": "M"
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
     },
     {
       "year": 2024,
       "cmd_code": "4407",
-      "flow": "M"
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2024,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2024&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4401",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4401&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4402",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4402&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
     },
     {
       "year": 2025,
       "cmd_code": "4403",
-      "flow": "M"
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4403&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4404",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4404&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4405",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4405&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4406",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4406&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4407",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4407&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4408",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4408&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4409",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4409&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4410",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4410&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4411",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4411&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4412",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4412&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4413",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4413&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4414",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4414&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4415",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4415&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4416",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4416&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4417",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4417&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4418",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4418&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4419",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4419&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4420",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4420&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
+    },
+    {
+      "year": 2025,
+      "cmd_code": "4421",
+      "query_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=104&period=2025&cmdCode=4421&flowCode=M%2CX&maxRecords=500",
+      "error": "HTTP 403: Quota Exceeded"
     }
+  ],
+  "note": "Trade context only, not an incident or proof of illegal activity. Covers all 21 four-digit headings in HS Chapter 44. Partner-level responses are partial because the public API quota was reached; prior World aggregate rows were retained for the previous four-heading extract. Values, units, classification and estimation/reporting flags are preserved. Partner descriptions and ISO codes are filled from the official partnerAreas reference. Missing or empty queries are not interpreted as zero. PartnerCode 0 is a World aggregate and overlaps country partner rows. Each preview query is capped at 500 returned records; inspect failed queries, empty queries and row flags.",
+  "api_rows_returned": 1662,
+  "world_rows_restored_from_previous_snapshot": 63,
+  "partner_level_coverage_note": "The public preview returned HTTP 403 Quota Exceeded for 182 year/product requests. Current all-partner query results cover 2010–2016 and part of 2017. Prior World aggregate rows were kept for the four-heading extract through 2025; those rows do not include country-level partner detail for failed queries. Retry the saved failures after the public quota resets.",
+  "source_snapshot_merged_utc": "2026-12-24",
+  "successful_queries": 144,
+  "successful_queries_with_rows": 144,
+  "year_product_queries_requested_this_run": 336,
+  "year_product_queries_with_rows_in_merged_file": 179,
+  "previous_rows_retained_after_failed_or_unattempted_queries": 63,
+  "partner_level_years_with_rows": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+  ],
+  "world_aggregate_years_with_rows": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
   ]
 }

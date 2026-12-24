@@ -1,0 +1,24 @@
+{
+  "document": "Forest Trends, An Update on the Impact of International Sanctions on Myanmar's Forest Sector: Four Years Since the Coup",
+  "source_date": "February 2026",
+  "source_url": "https://www.forest-trends.org/wp-content/uploads/2026/03/An-Update-on-the-Impact-of-International-Sanctions-on-Myanmars-Forest-Sector-Four-Years-Since-the-Coup.pdf",
+  "source_organization": "Forest Trends",
+  "transcribed_utc": "2026-12-24T15:29:31+00:00",
+  "rows": 48,
+  "limitations": [
+    "This file transcribes selected published summary claims, not raw UN Comtrade rows or a complete underlying dataset.",
+    "Forest Trends says its trade summaries use importing-country reports for all HS/HTS Chapter 44 products; these miss unreported trade and may not align with Myanmar's own export reports.",
+    "The report gives conflicting Myanmar-reported export totals: US$855 million in the abstract and US$822 million in section 2.1. It also states an approximately US$633 million discrepancy that does not exactly reconcile with those rounded figures. All claims are retained separately and flagged.",
+    "Values are rounded, approximate or bounded as indicated in reported_value_raw and precision. numeric_value is a convenience parse and does not override the original text.",
+    "Potential re-export values for sawn teak from China and India do not establish Myanmar origin.",
+    "Shipment examples are report summaries, not verified bills of lading, customs entries or incident records.",
+    "The report cites Bangladesh data from Export Genius/C4ADS that it says is absent from UN Comtrade; that amount is not part of Comtrade totals."
+  ],
+  "quality_checks": [
+    {
+      "check": "Myanmar export totals and stated discrepancy",
+      "result": "Abstract: imports US$1.45 billion, Myanmar exports US$855 million, difference about US$633 million. Section 2.1: Myanmar exports US$822 million. These figures do not reconcile exactly.",
+      "action": "Preserve each published claim and do not calculate a replacement total."
+    }
+  ]
+}
