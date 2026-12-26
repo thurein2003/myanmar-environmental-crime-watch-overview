@@ -1,0 +1,55 @@
+{
+  "title": "Myanmar News Agency regional timber seizure report extracts, 2025",
+  "transcribed_utc": "2026-12-26T14:14:32Z",
+  "rows": 10,
+  "source_organizations": [
+    "Ministry of Information / Myanmar News Agency",
+    "Illegal Trade Eradication Steering Committee",
+    "Bago Region Illegal Trade Eradication Task Force"
+  ],
+  "source_reports": [
+    {
+      "published": "2025-04-21",
+      "url": "https://www.moi.gov.mm/moi:eng/news/17530",
+      "scope": "Bago, Toungoo and Thayawady districts; source does not allocate product categories by district"
+    },
+    {
+      "published": "2025-05-13",
+      "url": "https://www.moi.gov.mm/moi:eng/news/17898",
+      "scope": "Taungdwingyi Township; and a separate grouped report for Bago and Nyaunglebin districts"
+    },
+    {
+      "published": "2025-06-02",
+      "url": "https://www.moi.gov.mm/moi:eng/news/18058",
+      "scope": "Toungoo District"
+    },
+    {
+      "published": "2025-07-14",
+      "url": "https://www.moi.gov.mm/moi:eng/news/18390",
+      "scope": "Bago Region; Toungoo District"
+    }
+  ],
+  "coverage": {
+    "first_event_date": "2025-04-20",
+    "last_event_date": "2025-07-11",
+    "source_articles": 4,
+    "reported_wood_labels": [
+      "Teak",
+      "Hardwood",
+      "Other timber",
+      "Timber (type unspecified)",
+      "Ironwood"
+    ]
+  },
+  "unit": "tonnes as reported by source",
+  "review_status": "Government-reported press data; not independently verified",
+  "limitations": [
+    "This extract records quantities stated in four public press reports. It is not a complete national or regional seizure registry.",
+    "Rows are report-level category mentions and may cover a group of districts. The source does not allocate grouped quantities among the listed localities.",
+    "Wood names and categories are transcribed as the source's labels. Hardwood, other timber and ironwood are not specimen-level botanical identifications; teak labels are also not independently confirmed.",
+    "A reported seizure does not by itself establish criminal liability, conviction, timber origin or the legal status of a specific tree specimen.",
+    "Group-level estimated values appear on one row per group only. Do not sum them with quantity rows or interpret them as category-specific valuations.",
+    "No exact coordinates are provided because the articles do not identify a precise event point."
+  ],
+  "source_attribution": "Myanmar News Agency articles hosted by the Ministry of Information; amounts are attributed in those reports to named task forces or the Illegal Trade Eradication Steering Committee."
+}
